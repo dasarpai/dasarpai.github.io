@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Mixed State on dasarpAI</title><link>https://dasarpai.github.io/tags/mixed-state/</link><description>Recent content in Mixed State on dasarpAI</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>hari@dasarpai.com (Dr. Hari Thapliyaal)</managingEditor><webMaster>hari@dasarpai.com (Dr. Hari Thapliyaal)</webMaster><copyright>© 2026 Dr. Hari Thapliyaal</copyright><lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://dasarpai.github.io/tags/mixed-state/index.xml" rel="self" type="application/rss+xml"/><item><title>How Many Ways Can We Write a Quantum State?</title><link>https://dasarpai.github.io/dsblog/quantum-states-explained/</link><pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/quantum-states-explained/</guid><description>&lt;p>
+&lt;figure>
+&lt;img class="my-0 rounded-md" loading="lazy" src="https://dasarpai.github.io/assets/images/dspost/dsp6347-quantum-states-explained.jpg" alt="How Many Ways Can We Write a Quantum State?" />
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">How Many Ways Can We Write a Quantum State?
+&lt;div id="how-many-ways-can-we-write-a-quantum-state" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#how-many-ways-can-we-write-a-quantum-state" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>&lt;strong>Part 34 of the &lt;em>Learning Quantum Physics&lt;/em> series.&lt;/strong> Continues from &lt;a href="https://dasarpai.github.io/dsblog/black-holes-are-the-ultimate-hard-drives">Part 33 — black holes as hard drives&lt;/a>.&lt;/p>
+&lt;p>State vector, density matrix, pure, mixed, Bell—how many names does one qubit need? This article maps each label to the question it answers, with tables and worked examples.&lt;/p>
+&lt;style>
+.quantum-states-table-scroll{overflow-x:auto;max-width:100%;margin:1.25rem 0;-webkit-overflow-scrolling:touch}
+.quantum-states-table-scroll table{width:100%;margin:0;border-collapse:collapse;font-size:.92em;line-height:1.47}
+.quantum-states-table-scroll th,.quantum-states-table-scroll td{text-align:left;padding:.65em;vertical-align:top;border-bottom:1px solid #c6dad7}
+/* Beat .prose thead th { color: headings } in light theme */
+.article-content .quantum-states-table-scroll thead th{background-color:#15485a;color:#f8fbfa;font-weight:650;border-bottom:1px solid #0a3340}
+.article-content .quantum-states-table-scroll tbody th{background-color:#d8ebe7;color:#0d2f3a;font-weight:600}
+.quantum-states-table-scroll tbody tr:nth-child(odd){background:#edf6f4}
+.quantum-states-table-scroll tbody tr:nth-child(odd) th{background-color:#cce0db}
+html.dark .quantum-states-table-scroll th,html.dark .quantum-states-table-scroll td{border-bottom-color:#2c4a54}
+html.dark .article-content .quantum-states-table-scroll thead th{background-color:#0d3a48;color:#f0faf8;border-bottom-color:#1a5568}
+html.dark .article-content .quantum-states-table-scroll tbody th{background-color:#1e3a42;color:#e8f4f2}
+html.dark .quantum-states-table-scroll tbody tr:nth-child(odd){background:#152a2f}
+html.dark .quantum-states-table-scroll tbody tr:nth-child(odd) th{background-color:#243f48}
+.quantum-states-aside{border-left:4px solid #b66731;padding:.8em 1em;background:#fff4e6;margin:1.25rem 0;line-height:1.55}
+html.dark .quantum-states-aside{background:#2a2218;border-left-color:#d97706;color:#f5f0e8}
+.quantum-states-eq{text-align:center;background:#f1f5f8;padding:.5em .3em;color:#143f58;margin:.75rem 0;border-radius:.25rem;overflow-x:auto}
+html.dark .quantum-states-eq{background:#1a2830;color:#d8e8f0}
+.quantum-states-toc details{padding:1em;margin:1em 0;background:#edf6f4;border-radius:.35rem}
+html.dark .quantum-states-toc details{background:#152a2f}
+.quantum-states-toc summary{cursor:pointer;font-weight:650;color:#08675f}
+html.dark .quantum-states-toc summary{color:#5ec4b8}
+.quantum-states-toc nav{columns:2;column-gap:1.5rem;font-size:.9em}
+.quantum-states-toc nav a{display:block;margin:.45em 0;color:#00665f;text-decoration:none}
+html.dark .quantum-states-toc nav a{color:#5ec4b8}
+.quantum-states-toc nav a:hover{text-decoration:underline}
+@media(max-width:680px){.quantum-states-toc nav{columns:1}}
+&lt;/style>
+&lt;p>When I started reading about quantum computing, I learnt to write the state of a qubit as $|\psi\rangle$. A few chapters later, the same qubit appeared as a square matrix called $\rho$. Then came pure states, mixed states, reduced states, Bell states and eigenstates. Every few pages I had one more state to understand.&lt;/p>
+&lt;p>I had two questions. How many mathematical objects do I need to learn to write all these states? And what additional information does each new name give me?&lt;/p>
+&lt;h2 class="relative group">What you will learn in this article
+&lt;div id="what-you-will-learn-in-this-article" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-you-will-learn-in-this-article" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>When you finish reading, you should be able to do the following.&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>Compare state vector and density matrix&lt;/strong> — what each can represent, and when to use which (&lt;a href="#the-state-vector">opening tables&lt;/a>, &lt;a href="#s28">§28&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Distinguish pure, mixed, and maximally mixed&lt;/strong> — including purity $\mathrm{Tr}(\rho^2)$ and the Bloch picture (&lt;a href="#s3">§3&lt;/a>–&lt;a href="#s7">§7&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Tell superposition from a classical mixture&lt;/strong> — same Z statistics, different interference (&lt;a href="#s5">§5&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Name composition types&lt;/strong> — product, separable, and entangled (&lt;a href="#s10">§10&lt;/a>–&lt;a href="#s12">§12&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Use reduced states and the partial trace&lt;/strong> — including why a Bell half looks like $I/2$ (&lt;a href="#s13">§13&lt;/a>–&lt;a href="#s14">§14&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Follow measurement and purification&lt;/strong> — what changes when Bob knows Alice’s result (&lt;a href="#s15">§15&lt;/a>–&lt;a href="#s16">§16&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Identify a state step by step&lt;/strong> — validity, purity, product test, entanglement witness (&lt;a href="#s29">§29&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Read one circuit with many labels&lt;/strong> — when a gate acts versus when we change the question (&lt;a href="#s30">§30&lt;/a>).&lt;/li>
+&lt;/ul>
+&lt;aside class="quantum-states-aside">
+For ordinary qubit calculations, start with two representations. A state vector describes a pure state. A density matrix describes every state, pure or mixed. Other representations exist, and we will see where they fit.
+&lt;/aside></description></item></channel></rss>

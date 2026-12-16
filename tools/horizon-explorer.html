@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Hole Horizon Explorer</title>
+<style>
+  :root { color-scheme: dark; font: 16px/1.55 system-ui, sans-serif; background: #101520; color: #f5f4ef; }
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  main { max-width: 55rem; margin: auto; padding: clamp(1rem, 4vw, 2.5rem); }
+  h1 { font: 500 clamp(2.1rem, 6vw, 3.4rem)/1.1 Georgia, serif; margin: 0 0 .65rem; }
+  p { margin: .65rem 0; }
+  .muted, dt { color: #c2cad9; }
+  .controls { margin: 1.3rem 0; }
+  label { display: block; font-weight: 650; }
+  input { display: block; width: 100%; margin: .65rem 0; accent-color: #ffbf82; }
+  .buttons { display: flex; flex-wrap: wrap; gap: .5rem; }
+  button { font: inherit; min-height: 44px; padding: .35rem .8rem; border: 1px solid #65718b; border-radius: .45rem; color: inherit; background: #232e44; cursor: pointer; }
+  button:disabled { opacity: .55; cursor: default; }
+  :focus-visible { outline: 3px solid #ffbf82; outline-offset: 3px; }
+  #mass-value, dd { color: #ffcb99; font-variant-numeric: tabular-nums; }
+  .results { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr)); gap: .65rem; margin: 0; }
+  .results div { padding: .75rem; border: 1px solid #44506b; background: #192133; border-radius: .5rem; }
+  dd { margin: .15rem 0 0; font-weight: 650; }
+  figure { margin: 1rem 0 0; }
+  canvas { display: block; width: 100%; height: 210px; }
+  figcaption { font-size: .9rem; }
+</style>
+<main>
+  <h1>Black Hole Horizon Explorer</h1>
+  <p class="muted">Change the mass of a nonrotating, uncharged black hole and compare it with one solar mass.</p>
+  <div class="controls">
+    <label for="mass">Mass <span id="mass-value">1 solar mass</span></label>
+    <input id="mass" type="range" min="0" max="10" value="0" step="any" aria-describedby="scale">
+    <p id="scale" class="muted">Logarithmic scale from 1 to 10 billion solar masses</p>
+    <div class="buttons">
+      <button id="double" type="button">Double mass</button>
+      <button id="million" type="button">Set to 1 million</button>
+      <button id="reset" type="button">Reset</button>
+    </div>
+  </div>
+  <dl class="results">
+    <div><dt>Horizon radius</dt><dd id="radius">2.95 km</dd></div>
+    <div><dt>Horizon area</dt><dd id="area">1.10 × 10² km²</dd></div>
+    <div><dt>Entropy in bits</dt><dd id="entropy">1.51 × 10⁷⁷ bits</dd></div>
+  </dl>
+  <p id="comparison" class="muted" aria-live="polite" aria-atomic="true"></p>
+  <figure>
+    <canvas id="chart" aria-hidden="true"></canvas>
+    <figcaption class="muted">Each row shows how many powers of ten the value has gained since one solar mass. Radius grows with mass. Area and entropy grow with mass squared.</figcaption>
+  </figure>
+  <noscript><p>Enable JavaScript to change the mass. Doubling the mass doubles the radius and quadruples the area and entropy.</p></noscript>
+</main>
+<script>
+  const G = 6.67430e-11;
+  const c = 299792458;
+  const hbar = 1.054571817e-34;
+  const solarMass = 1.98847e30;
+  const planckArea = G * hbar / c ** 3;
+  const maxExponent = 10;
+  const slider = document.querySelector('#mass');
+  const doubleButton = document.querySelector('#double');
+  const chart = document.querySelector('#chart');
+  const context = chart.getContext('2d');
+  const superscripts = '⁰¹²³⁴⁵⁶⁷⁸⁹';
+
+  function scientific(value) {
+    const [coefficient, exponent] = value.toExponential(2).split('e');
+    const power = String(Number(exponent)).replace(/[0-9]/g, digit => superscripts[Number(digit)]);
+    return coefficient + ' × 10' + power;
+  }
+
+  function drawChart(exponent) {
+    if (!context) return;
+    const width = chart.clientWidth;
+    const height = chart.clientHeight;
+    const ratio = window.devicePixelRatio || 1;
+    chart.width = Math.round(width * ratio);
+    chart.height = Math.round(height * ratio);
+    context.scale(ratio, ratio);
+    const chartWidth = width - 16;
+    context.font = '14px system-ui';
+    context.textBaseline = 'middle';
+    const rows = [['Radius', exponent], ['Area', 2 * exponent], ['Entropy', 2 * exponent]];
+    rows.forEach(([label, gain], index) => {
+      const y = 18 + index * 53;
+      context.fillStyle = '#f5f4ef';
+      context.fillText(label + ' · +' + gain.toFixed(2), 8, y);
+      context.fillStyle = '#29354d';
+      context.fillRect(8, y + 14, chartWidth, 9);
+      context.fillStyle = '#ffbf82';
+      context.fillRect(8, y + 14, chartWidth * gain / 20, 9);
+    });
+    for (let tick = 0; tick <= 20; tick += 5) {
+      context.textAlign = tick === 0 ? 'left' : tick === 20 ? 'right' : 'center';
+      context.fillStyle = '#c2cad9';
+      context.fillText('+' + tick, 8 + chartWidth * tick / 20, 172);
+    }
+    context.textAlign = 'left';
+    context.fillText('Powers of ten above the baseline', 8, 196);
+  }
+
+  function render() {
+    const exponent = Number(slider.value);
+    const mass = 10 ** exponent;
+    const radius = 2 * G * solarMass * mass / c ** 2;
+    const area = 4 * Math.PI * radius ** 2;
+    const entropyBits = area / (4 * planckArea * Math.LN2);
+    const massLabel = mass.toLocaleString('en', { maximumSignificantDigits: 4 }) +
+      (mass === 1 ? ' solar mass' : ' solar masses');
+    document.querySelector('#mass-value').textContent = massLabel;
+    slider.setAttribute('aria-valuetext', massLabel);
+    document.querySelector('#radius').textContent = (radius / 1000 < 1000 ? (radius / 1000).toFixed(2) : scientific(radius / 1000)) + ' km';
+    document.querySelector('#area').textContent = scientific(area / 1e6) + ' km²';
+    document.querySelector('#entropy').textContent = scientific(entropyBits) + ' bits';
+    const formatMultiple = value => value < 1000 ? Number(value.toPrecision(4)).toString() : scientific(value);
+    document.querySelector('#comparison').textContent =
+      'Relative to one solar mass · Radius ×' + formatMultiple(mass) +
+      ' · Area and entropy ×' + formatMultiple(mass ** 2);
+    doubleButton.disabled = exponent + Math.log10(2) > maxExponent + 1e-12;
+    drawChart(exponent);
+  }
+
+  function setMassExponent(exponent) {
+    slider.value = Math.min(exponent, maxExponent);
+    render();
+  }
+
+  slider.addEventListener('input', render);
+  doubleButton.addEventListener('click', () => setMassExponent(Number(slider.value) + Math.log10(2)));
+  document.querySelector('#million').addEventListener('click', () => setMassExponent(6));
+  document.querySelector('#reset').addEventListener('click', () => setMassExponent(0));
+  window.addEventListener('resize', () => drawChart(Number(slider.value)));
+  render();
+</script>
+</html>

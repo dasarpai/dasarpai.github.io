@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trefoil surface-area laboratory</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f8fafc,#15171b);--fg:light-dark(#20242b,#f1f3f6);--line:light-dark(#bdc3cc,#59616e);--card:light-dark(#fff,#1c2128)}
+*{box-sizing:border-box}
+body{margin:0;padding:16px;max-width:900px;margin:auto;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif}
+canvas{width:100%;height:min(60vw,460px);min-height:240px;background:#101923;border-radius:12px;touch-action:none;display:block}
+fieldset{border:1px solid var(--line);border-radius:10px;margin:12px 0;padding:12px;display:grid;gap:10px}
+label{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+input[type=range]{flex:1;min-width:120px}
+button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:8px 12px;min-height:44px;cursor:pointer}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px}
+dl div{border:1px solid var(--line);background:var(--card);padding:10px;border-radius:8px}
+dt{font-size:.85rem}dd{margin:5px 0;font-size:1.3rem;font-weight:600;font-variant-numeric:tabular-nums}
+p{line-height:1.5}h1{font-size:1.4rem;margin:0 0 8px}
+</style>
+</head>
+<body>
+<h1>Trefoil surface-area laboratory</h1>
+<p>Drag the model to rotate it, or use the arrow keys when the canvas is focused. Change the radius and mesh resolution to compare two methods of measuring the surface.</p>
+<canvas id="view" tabindex="0" aria-label="Rotatable trefoil knot. Use arrow keys to rotate."></canvas>
+<fieldset>
+<legend>Geometry controls</legend>
+<label>Tube radius <input id="radius" type="range" min="0.08" max="0.35" step="0.01" value="0.24"><output id="rv"></output></label>
+<label>Centerline segments <input id="segments" type="range" min="24" max="240" step="12" value="72"><output id="sv"></output></label>
+<label>Cross-section segments <input id="sides" type="range" min="6" max="48" step="2" value="12"><output id="cv"></output></label>
+<label><input id="wire" type="checkbox" checked> Show triangle edges</label>
+<div><button id="reset" type="button">Reset view and controls</button></div>
+</fieldset>
+<dl aria-live="polite">
+<div><dt>Centerline length (units)</dt><dd id="length"></dd></div>
+<div><dt>Tube formula (units²)</dt><dd id="exact"></dd></div>
+<div><dt>Mesh area (units²)</dt><dd id="mesh"></dd></div>
+<div><dt>Relative error</dt><dd id="error"></dd></div>
+<div><dt>Triangles</dt><dd id="count"></dd></div>
+<div><dt>Solid volume (units³)</dt><dd id="volume"></dd></div>
+</dl>
+<p>The tube formula uses a numerically integrated centerline length. The mesh area sums flat triangle areas. Its error is relative to the tube formula. Triangle count is 2 × centerline segments × cross-section segments. The picture is the equations from the article. It is not fitted to a photograph. The radius stays in a small range so this model does not cross itself.</p>
+<noscript>Enable JavaScript to rotate the trefoil and compare the two areas.</noscript>
+<script>
+'use strict';
+function siteIsDark(){try{if(window.parent&&window.parent!==window)return window.parent.document.documentElement.classList.contains('dark');}catch(e){}return window.matchMedia('(prefers-color-scheme: dark)').matches;}
+function applyTheme(){document.documentElement.style.colorScheme=siteIsDark()?'dark':'light';}
+applyTheme();
+try{if(window.parent&&window.parent!==window)new MutationObserver(applyTheme).observe(window.parent.document.documentElement,{attributes:true,attributeFilter:['class']});}catch(e){}
+const $=id=>document.getElementById(id), tau=2*Math.PI, add=(a,b)=>a.map((x,i)=>x+b[i]), sub=(a,b)=>a.map((x,i)=>x-b[i]), mul=(a,s)=>a.map(x=>x*s), dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0), cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]], norm=a=>Math.hypot(...a), unit=a=>mul(a,1/norm(a));
+function center(t){let q=2+Math.cos(3*t);return [q*Math.cos(2*t),q*Math.sin(2*t),Math.sin(3*t)]}
+function tangent(t){let q=2+Math.cos(3*t),d=-3*Math.sin(3*t);return [d*Math.cos(2*t)-2*q*Math.sin(2*t),d*Math.sin(2*t)+2*q*Math.cos(2*t),3*Math.cos(3*t)]}
+let L=0;for(let i=0;i<16384;i++)L+=norm(tangent((i+.5)*tau/16384))*tau/16384;
+let vertices=[], faces=[], ax=.55,ay=.15;const canvas=$('view'),ctx=canvas.getContext('2d');
+function build(){let r=+$('radius').value,n=+$('segments').value,m=+$('sides').value;vertices=[];faces=[];let area=0;for(let i=0;i<n;i++){let t=tau*i/n,C=center(t),T=unit(tangent(t)),N=unit(cross(T,[0,0,1])),B=cross(T,N);for(let j=0;j<m;j++){let v=tau*j/m;vertices.push(add(C,add(mul(N,r*Math.cos(v)),mul(B,r*Math.sin(v)))));}}function tri(a,b,c){faces.push([a,b,c]);area+=norm(cross(sub(vertices[b],vertices[a]),sub(vertices[c],vertices[a])))/2;}for(let i=0;i<n;i++)for(let j=0;j<m;j++){let a=i*m+j,b=((i+1)%n)*m+j,c=((i+1)%n)*m+(j+1)%m,d=i*m+(j+1)%m;tri(a,b,c);tri(a,c,d)}let exact=tau*r*L;$('rv').textContent=r.toFixed(2);$('sv').textContent=n;$('cv').textContent=m;$('length').textContent=L.toFixed(4);$('exact').textContent=exact.toFixed(4);$('mesh').textContent=area.toFixed(4);$('error').textContent=(100*Math.abs(area-exact)/exact).toFixed(3)+'%';$('count').textContent=faces.length.toLocaleString();$('volume').textContent=(Math.PI*r*r*L).toFixed(4);draw();}
+function rotate(p){let [x,y,z]=p,c=Math.cos(ay),s=Math.sin(ay),X=x*c+z*s,Z=-x*s+z*c;c=Math.cos(ax);s=Math.sin(ax);return [X,y*c-Z*s,y*s+Z*c]}
+function draw(){let w=canvas.clientWidth,h=canvas.clientHeight,d=Math.min(devicePixelRatio||1,2);if(!w||!h)return;canvas.width=w*d;canvas.height=h*d;ctx.setTransform(d,0,0,d,0,0);ctx.fillStyle='#101923';ctx.fillRect(0,0,w,h);let scale=Math.min(w,h)/7.6,p=vertices.map(rotate),project=q=>[w/2+q[0]*scale,h/2-q[1]*scale];let sorted=faces.map(f=>({f,z:f.reduce((a,i)=>a+p[i][2],0)/3})).sort((a,b)=>a.z-b.z);for(let {f} of sorted){let a=p[f[0]],b=p[f[1]],c=p[f[2]],nn=unit(cross(sub(b,a),sub(c,a))),light=.4+.6*Math.abs(dot(nn,unit([-.4,.6,1]))),pts=f.map(i=>project(p[i]));ctx.beginPath();ctx.moveTo(...pts[0]);ctx.lineTo(...pts[1]);ctx.lineTo(...pts[2]);ctx.closePath();ctx.fillStyle=`hsl(${165+30*light} 55% ${24+39*light}%)`;ctx.fill();ctx.strokeStyle=$('wire').checked?'rgba(230,248,255,.35)':ctx.fillStyle;ctx.lineWidth=$('wire').checked?.55:1;ctx.stroke();}}
+for(let id of ['radius','segments','sides'])$(id).addEventListener('input',build);$('wire').addEventListener('change',draw);$('reset').addEventListener('click',()=>{$('radius').value=.24;$('segments').value=72;$('sides').value=12;$('wire').checked=true;ax=.55;ay=.15;build()});let drag=null;canvas.addEventListener('pointerdown',e=>{drag=[e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId)});canvas.addEventListener('pointermove',e=>{if(!drag)return;ay+=(e.clientX-drag[0])*.012;ax+=(e.clientY-drag[1])*.012;drag=[e.clientX,e.clientY];draw()});for(let event of ['pointerup','pointercancel','lostpointercapture'])canvas.addEventListener(event,()=>drag=null);canvas.addEventListener('keydown',e=>{if(!['ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(e.key))return;e.preventDefault();if(e.key==='ArrowUp')ax-=.12;if(e.key==='ArrowDown')ax+=.12;if(e.key==='ArrowLeft')ay-=.12;if(e.key==='ArrowRight')ay+=.12;draw()});window.addEventListener('resize',draw);build();
+</script>
+</body>
+</html>
