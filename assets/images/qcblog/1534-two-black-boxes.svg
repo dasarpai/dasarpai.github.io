@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 640" role="img" aria-labelledby="title desc">
+  <title id="title">Two black boxes and one entangled pair</title>
+  <desc id="desc">Alice's inputs a and a-prime sit as red and green buttons above her sealed box. Below the box, output A is marked plus one and output A-prime is marked minus one. Bob's outputs follow the same pattern: B is plus one and B-prime is minus one. A source sends one particle to each box. The boxes exchange no message during the measurement.</desc>
+  <rect width="920" height="640" rx="16" fill="#f4f7fb"/>
+  <text x="460" y="34" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#142033">Two black boxes, one shared pair</text>
+  <text x="460" y="56" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#334155">Inputs sit above each sealed box. Outputs sit below: A and B are +1, A' and B' are -1.</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0 0 L6 3 L0 6 Z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <!-- Alice -->
+  <rect x="36" y="76" width="250" height="368" rx="14" fill="#dbeafe" stroke="#1d4e89" stroke-width="2"/>
+  <text x="161" y="104" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#1d4e89">Alice</text>
+  <text x="161" y="126" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1e3a5f">input: press one button</text>
+  <rect x="70" y="138" width="70" height="36" rx="8" fill="#b91c1c"/>
+  <text x="105" y="162" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">a</text>
+  <rect x="182" y="138" width="70" height="36" rx="8" fill="#15803d"/>
+  <text x="217" y="162" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">a'</text>
+  <rect x="78" y="190" width="166" height="118" rx="10" fill="#142033"/>
+  <text x="161" y="240" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#e2e8f0">sealed box</text>
+  <text x="161" y="264" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#94a3b8">one particle inside</text>
+  <text x="161" y="332" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1e3a5f">output</text>
+  <rect x="62" y="344" width="86" height="52" rx="8" fill="#c2410c"/>
+  <text x="105" y="366" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">A</text>
+  <text x="105" y="386" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffedd5">+1</text>
+  <rect x="174" y="344" width="86" height="52" rx="8" fill="#6d28d9"/>
+  <text x="217" y="366" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">A'</text>
+  <text x="217" y="386" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#ede9fe">-1</text>
+
+  <!-- Source -->
+  <rect x="360" y="204" width="200" height="88" rx="12" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+  <text x="460" y="240" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#142033">Pair source</text>
+  <text x="460" y="264" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#334155">one entangled pair</text>
+  <path d="M360 248 H292" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M560 248 H628" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="326" y="236" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#475569">particle</text>
+  <text x="594" y="236" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#475569">particle</text>
+
+  <!-- Bob -->
+  <rect x="634" y="76" width="250" height="368" rx="14" fill="#d1fae5" stroke="#0f6e56" stroke-width="2"/>
+  <text x="759" y="104" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#0f6e56">Bob</text>
+  <text x="759" y="126" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#14532d">input: press one button</text>
+  <rect x="668" y="138" width="70" height="36" rx="8" fill="#b91c1c"/>
+  <text x="703" y="162" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">b</text>
+  <rect x="780" y="138" width="70" height="36" rx="8" fill="#15803d"/>
+  <text x="815" y="162" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">b'</text>
+  <rect x="676" y="190" width="166" height="118" rx="10" fill="#142033"/>
+  <text x="759" y="240" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#e2e8f0">sealed box</text>
+  <text x="759" y="264" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#94a3b8">one particle inside</text>
+  <text x="759" y="332" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#14532d">output</text>
+  <rect x="660" y="344" width="86" height="52" rx="8" fill="#c2410c"/>
+  <text x="703" y="366" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">B</text>
+  <text x="703" y="386" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffedd5">+1</text>
+  <rect x="772" y="344" width="86" height="52" rx="8" fill="#6d28d9"/>
+  <text x="815" y="366" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">B'</text>
+  <text x="815" y="386" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#ede9fe">-1</text>
+
+  <!-- No message during measurement -->
+  <line x1="120" y1="464" x2="800" y2="464" stroke="#9f1239" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="460" y="486" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#9f1239">no message during the measurement</text>
+
+  <!-- Later comparison -->
+  <rect x="160" y="504" width="600" height="108" rx="12" fill="#fff7ed" stroke="#b45309" stroke-width="2"/>
+  <text x="460" y="536" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#9a3412">After many trials</text>
+  <text x="460" y="564" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#142033">Bring the two notebooks together on an ordinary channel.</text>
+  <text x="460" y="588" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#142033">Group shots by button pair. Then test whether |S| stays at or below 2.</text>
+</svg>

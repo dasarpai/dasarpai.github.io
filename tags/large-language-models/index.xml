@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Large Language Models on dasarpAI</title><link>https://dasarpai.github.io/tags/large-language-models/</link><description>Recent content in Large Language Models on dasarpAI</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>hari@dasarpai.com (Dr. Hari Thapliyaal)</managingEditor><webMaster>hari@dasarpai.com (Dr. Hari Thapliyaal)</webMaster><copyright>© 2026 Dr. Hari Thapliyaal</copyright><lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://dasarpai.github.io/tags/large-language-models/index.xml" rel="self" type="application/rss+xml"/><item><title>AI Models Are Getting Better. Is Your AI Product Getting Better Too?</title><link>https://dasarpai.github.io/dsblog/ai-models-getting-better-is-your-product/</link><pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/ai-models-getting-better-is-your-product/</guid><description>&lt;p>
+&lt;figure>
+&lt;img class="my-0 rounded-md" loading="lazy" src="https://dasarpai.github.io/assets/images/dspost/dsp6323-ai-models-getting-better-is-your-product.jpg" alt="AI Models Are Getting Better" />
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">AI Models Are Getting Better. Is Your AI Product Getting Better Too?
+&lt;div id="ai-models-are-getting-better-is-your-ai-product-getting-better-too" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#ai-models-are-getting-better-is-your-ai-product-getting-better-too" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>A new model can make last year&amp;rsquo;s AI product slow, costly, and less accurate even when every test still passes. That risk is Intelligence Maintenance.&lt;/p>
+&lt;p>This article is summary from the Chapter 29 of the book &lt;a href="https://dasarpai.github.io/projects/building-enterprise-ai-document-processing-system/">Building Enterprise AI Document Processing System&lt;/a>. The Kindle edition is on &lt;a href="https://www.amazon.in/dp/B0GHZN6BS7?th=1" target="_blank">Amazon India&lt;/a>.&lt;/p>
+&lt;p>Every few weeks a new AI model appears. One model reasons better. Another writes code better. Another reads a much longer input. Another does the same job at a lower price.&lt;/p>
+&lt;p>Teams share the scores. They try the new model. They talk about how fast the field is moving.&lt;/p>
+&lt;p>Product managers, architects, engineering heads, and business owners need a second question.&lt;/p>
+&lt;p>&lt;strong>If the models in the market improve every month, at what rate is the intelligence of our product improving?&lt;/strong>&lt;/p>
+&lt;p>This question matters for new developers and for experienced developers. A new developer often treats a model change as a one-line config edit. An experienced developer often treats a quiet product as a healthy product. Both views miss the same fact: in an AI product, a large part of the decision-making can go stale while the code, the servers, and the test suite stay the same.&lt;/p>
+&lt;h2 class="relative group">What you will learn in this article
+&lt;div id="what-you-will-learn-in-this-article" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-you-will-learn-in-this-article" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>When you finish reading, you should be able to do the following.&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>See silent obsolescence&lt;/strong> — a product can fall behind even when no bug was added and every test still passes (&lt;a href="#s1">§1&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Name Intelligence Maintenance&lt;/strong> — the work of keeping the AI capability in a product current (&lt;a href="#s2">§2&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Separate a model swap from a product improvement&lt;/strong> — a new model can fix some cases and break others (&lt;a href="#s3">§3&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Judge &amp;ldquo;better&amp;rdquo; with business cost&lt;/strong> — accuracy, time, price, human review, and error cost together (&lt;a href="#s4">§4&lt;/a>–&lt;a href="#s5">§5&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Build a golden dataset&lt;/strong> — keep the hard cases your team already solved (&lt;a href="#s6">§6&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Match the tool to the job&lt;/strong> — use the cheapest reliable method for each step (&lt;a href="#s7">§7&lt;/a>–&lt;a href="#s8">§8&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Upgrade on evidence&lt;/strong> — evaluate often, adopt when the business gain is clear, and keep a rollback path (&lt;a href="#s9">§9&lt;/a>–&lt;a href="#s11">§11&lt;/a>).&lt;/li>
+&lt;/ul>
+&lt;p>&lt;a href="#s12">§12&lt;/a> restates these outcomes in a short checklist.&lt;/p></description></item><item><title>AI Agent Building</title><link>https://dasarpai.github.io/dscourses/ai-agent-building/</link><pubDate>Tue, 28 Apr 2026 12:00:00 -0400</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dscourses/ai-agent-building/</guid><description>&lt;p>
+&lt;figure>
+&lt;img class="my-0 rounded-md" loading="lazy" src="https://dasarpai.github.io/assets/images/dscourses/dsc334-ai-agent-building.jpg" alt="AI Agent Building Course" />
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">AI Agent Building Course
+&lt;div id="ai-agent-building-course" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#ai-agent-building-course" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>Everyone can say “we should build AI agents.” Very few teams can define what that means operationally, architect it responsibly, and ship something that survives real users, budget pressure, and production failures.&lt;/p>
+&lt;p>An AI agent is not just a chatbot with a new label. It is a system that can &lt;strong>reason, use tools, retrieve knowledge, make bounded decisions, trigger workflows, and collaborate with humans&lt;/strong> toward a goal.&lt;/p></description></item><item><title>Ollama Setup and Running Models</title><link>https://dasarpai.github.io/dsblog/ollama-setup-and-running-models/</link><pubDate>Sat, 19 Apr 2025 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/ollama-setup-and-running-models/</guid><description>&lt;p>
+&lt;figure>
+&lt;img class="my-0 rounded-md" loading="lazy" src="https://dasarpai.github.io/assets/images/dspost/dsp6262-Ollama-Setup-and-Running-Models.jpg" alt="Ollama Setup and Running Models" />
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Ollama: Running Large Language Models Locally
+&lt;div id="ollama-running-large-language-models-locally" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#ollama-running-large-language-models-locally" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>The landscape of Artificial Intelligence (AI) and Large Language Models (LLMs) has traditionally been dominated by cloud-based services. While powerful, these often come with costs, privacy concerns, and require constant internet connectivity. Ollama emerges as a compelling open-source solution, designed to simplify the process of downloading, managing, and running LLMs directly on your local machine. This approach offers significant advantages, including enhanced privacy, cost savings, offline capability, and greater control over the models you use.&lt;/p></description></item><item><title>Panel Discussion: Global India AI Summit 2024: Large Language Models by IndiaAI</title><link>https://dasarpai.github.io/booksummary/panel-discussion-global-indiaai-summit-2024-llm-by-indiaai/</link><pubDate>Sun, 08 Dec 2024 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/booksummary/panel-discussion-global-indiaai-summit-2024-llm-by-indiaai/</guid><description>&lt;p>
+&lt;figure>
+&lt;img class="my-0 rounded-md" loading="lazy" src="https://dasarpai.github.io/assets/images/booksummary/7534-Global-IndiaAI-Summit-2024-LLM-by-IndiaAI.jpg" alt="Global India AI Summit 2024: Panel Discussion on Large Language Models by IndiaAI" />
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Summary of the Panel Discussion: India AI Large Language Models
+&lt;div id="summary-of-the-panel-discussion-india-ai-large-language-models" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#summary-of-the-panel-discussion-india-ai-large-language-models" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>The session was about&lt;/p>
+&lt;ul>
+&lt;li>Larning and sharing knowledge on Large Language Models (LLMs) and Large Multimodal Models (LMMs), with the aim to understand the unique linguistic and cultural diversity inherent to India,&lt;/li>
+&lt;li>Examining how LLMs can effectively address challenges associated with multilingualism.&lt;/li>
+&lt;li>The ethical considerations and biases linked to these models,&lt;/li>
+&lt;li>Promoting a discussion on responsible AI practices, including fairness, inclusiveness, misinformation mitigation, and intellectual property rights within diverse cultural contexts.&lt;/li>
+&lt;li>Collaborative opportunities among indigenous communities, academia, industry, and startups in the creation of indigenous foundational models.&lt;/li>
+&lt;/ul>
+&lt;p>The discussion highlighted India’s unique challenges and opportunities in building a comprehensive AI ecosystem, underscoring the need for collaboration, innovation, and inclusivity.&lt;/p></description></item></channel></rss>

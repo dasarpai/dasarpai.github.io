@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Probability on dasarpAI</title><link>https://dasarpai.github.io/tags/probability/</link><description>Recent content in Probability on dasarpAI</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>hari@dasarpai.com (Dr. Hari Thapliyaal)</managingEditor><webMaster>hari@dasarpai.com (Dr. Hari Thapliyaal)</webMaster><copyright>© 2026 Dr. Hari Thapliyaal</copyright><lastBuildDate>Sat, 22 Aug 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://dasarpai.github.io/tags/probability/index.xml" rel="self" type="application/rss+xml"/><item><title>Bell's Inequality: What It Actually Tests About Reality</title><link>https://dasarpai.github.io/qcblog/bells-inequality-what-it-actually-tests-about-reality/</link><pubDate>Sat, 22 Aug 2026 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/qcblog/bells-inequality-what-it-actually-tests-about-reality/</guid><description>&lt;p>
+&lt;figure>
+&lt;img class="my-0 rounded-md" loading="lazy" src="https://dasarpai.github.io/assets/images/qcblog/1516-bells-inequality-what-it-tests-about-reality.jpg" alt="Bell&amp;rsquo;s Inequality: What It Actually Tests About Reality" />
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Bell&amp;rsquo;s Inequality
+&lt;div id="bells-inequality" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#bells-inequality" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">What it actually tests about reality — explained step by step
+&lt;div id="what-it-actually-tests-about-reality--explained-step-by-step" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-it-actually-tests-about-reality--explained-step-by-step" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>&lt;strong>Part 18 of the &lt;em>Learning Quantum Physics&lt;/em> series.&lt;/strong>&lt;/p>
+&lt;p>Bell&amp;rsquo;s inequality tests one picture: each particle carries a local, pre-written answer for every measurement, and Alice&amp;rsquo;s distant choice does not change Bob&amp;rsquo;s result. Experiments rule that picture out. They do not prove a usable faster-than-light phone, and they do not pick one interpretation of quantum mechanics.&lt;/p>
+&lt;p>The test has a scoreboard. A referee gives Alice an input bit $x$ and Bob an input bit $y$. Alice returns an output bit $a$. Bob returns an output bit $b$. The round is a win when the XOR of the outputs equals the AND of the inputs. Local instruction sheets win at most 3 of the 4 input pairs, which is 75% of rounds when the referee picks the input at random. Entangled pairs, measured along the four directions in &lt;a href="#s9">§9&lt;/a>, win about 85.4% of rounds.&lt;/p>
+&lt;h2 class="relative group">What you will learn in this article
+&lt;div id="what-you-will-learn-in-this-article" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-you-will-learn-in-this-article" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>When you finish reading, you should be able to do the following.&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>Name one round&lt;/strong> — source, Alice, Bob, and the referee (&lt;a href="#s1">§1&lt;/a>–&lt;a href="#s4">§4&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Grade any round&lt;/strong> — compute $x \cdot y$ and $a \oplus b$, and mark win or lose for all 16 input-output pairs (&lt;a href="#s4">§4&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>See why $(1,1)$ is special&lt;/strong> — that input is a win only when Alice and Bob disagree (&lt;a href="#s4">§4&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Build the score $S$&lt;/strong> — turn bits into $+1$ and $-1$, then add three correlators and subtract the fourth (&lt;a href="#s6">§6&lt;/a>–&lt;a href="#s7">§7&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Cap classical play&lt;/strong> — show that instruction sheets give $|S| \le 2$ and at most a 75% win rate (&lt;a href="#s8">§8&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Compute the quantum score&lt;/strong> — four angles, four cosines, $|S| = 2\sqrt{2}$, and a win rate of about 85.4% (&lt;a href="#s9">§9&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>State the limit of the result&lt;/strong> — what the experiments rule out, and what they leave open (&lt;a href="#s11">§11&lt;/a>).&lt;/li>
+&lt;/ul>
+&lt;p>&lt;a href="#s13">§13&lt;/a> restates these outcomes in a short checklist.&lt;/p></description></item></channel></rss>

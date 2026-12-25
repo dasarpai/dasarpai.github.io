@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Bell Inequality on dasarpAI</title><link>https://dasarpai.github.io/tags/bell-inequality/</link><description>Recent content in Bell Inequality on dasarpAI</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>hari@dasarpai.com (Dr. Hari Thapliyaal)</managingEditor><webMaster>hari@dasarpai.com (Dr. Hari Thapliyaal)</webMaster><copyright>© 2026 Dr. Hari Thapliyaal</copyright><lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://dasarpai.github.io/tags/bell-inequality/index.xml" rel="self" type="application/rss+xml"/><item><title>Demystifying Quantum Entanglement: Examples and Math</title><link>https://dasarpai.github.io/qcblog/demystifying-quantum-entanglement/</link><pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/qcblog/demystifying-quantum-entanglement/</guid><description>&lt;p>
+&lt;figure>
+&lt;img class="my-0 rounded-md" loading="lazy" src="https://dasarpai.github.io/assets/images/qcblog/1534-quantum-entanglement.jpg" alt="Demystifying Quantum Entanglement: Examples and Math" />
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Quantum Entanglement
+&lt;div id="quantum-entanglement" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#quantum-entanglement" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">Examples and math
+&lt;div id="examples-and-math" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#examples-and-math" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>&lt;strong>Part 36 of the &lt;em>Learning Quantum Physics&lt;/em> series.&lt;/strong> Continues from &lt;a href="https://dasarpai.github.io/qcblog/understanding-schmidt-decomposition">Part 35 — Understanding Schmidt Decomposition&lt;/a>.&lt;/p>
+&lt;p>Entanglement is one joint state. Two results can stay coordinated. Each local list stays random, so one bit still waits for light.&lt;/p>
+&lt;p>Suppose you are ten billion kilometers away from me. I have some news for you. Light will take about 9 hours and 16 minutes to reach you. I am willing to wait that long to send the details. For now I want to send only one thing: did the experiment succeed?&lt;/p>
+&lt;p>We have already agreed that $1$ means yes and $0$ means no.&lt;/p>
+&lt;p>A common sentence says that if two particles are entangled, whatever I do to one particle instantaneously affects the other, at any distance. I have no photograph to send, no video, and no document. I want a mechanism that sends &lt;strong>just one bit&lt;/strong>.&lt;/p>
+&lt;p>The confusion sits in the word &lt;em>affects&lt;/em>. Entanglement can coordinate two results. Coordination is a different job from sending a readable message.&lt;/p>
+&lt;p>Entangled pairs can match results far apart. Bob still cannot read Alice&amp;rsquo;s one-bit news from his own list. Light still needs its travel time.&lt;/p>
+&lt;p>Alice and Bob are the two people in this experiment. Later, &lt;em>she&lt;/em> means Alice and &lt;em>he&lt;/em> means Bob.&lt;/p>
+&lt;p>The same pairs can stay coordinated across a large measured distance. That coordination is the real content of entanglement. Each local list still stays random. Bob still cannot read a message before light arrives.&lt;/p>
+&lt;h2 class="relative group">What you will learn in this article
+&lt;div id="what-you-will-learn-in-this-article" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-you-will-learn-in-this-article" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>When you finish reading, you should be able to do the following.&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>Name the prepared state&lt;/strong> — write $|\Phi^+\rangle$ and the singlet, and say which measurements match (&lt;a href="#s3">§3&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Read the 20,000-pair registers&lt;/strong> — see agreement become disagreement after Alice&amp;rsquo;s rotation, while Bob&amp;rsquo;s own column stays mixed (&lt;a href="#s4">§4&lt;/a>–&lt;a href="#s5">§5&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Use the reduced state&lt;/strong> — explain why $\rho_B = I/2$ stays the same if Alice measures or leaves the pair alone (&lt;a href="#s5">§5&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Separate rehearsal from entanglement&lt;/strong> — show why matching lists can also come from two printed copies (&lt;a href="#s6">§6&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Detect entanglement with CHSH&lt;/strong> — read the black-box buttons and $\pm 1$ lights, then compute the 75% classical ceiling and the quantum score $S = 2\sqrt{2}$ (&lt;a href="#s8">§8&lt;/a>–&lt;a href="#s10">§10&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Place the distance claim&lt;/strong> — say how far experiments have kept entangled pairs coordinated, and what distance does not change (&lt;a href="#s13">§13&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Name the real meaning&lt;/strong> — one joint state, coordinated results, and a local list that still looks random (&lt;a href="#s14">§14&lt;/a>–&lt;a href="#s16">§16&lt;/a>).&lt;/li>
+&lt;/ul>
+&lt;p>&lt;a href="#s18">§18&lt;/a> restates these outcomes in a short checklist.&lt;/p></description></item></channel></rss>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Grover's Algorithm on dasarpAI</title><link>https://dasarpai.github.io/tags/grovers-algorithm/</link><description>Recent content in Grover's Algorithm on dasarpAI</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>hari@dasarpai.com (Dr. Hari Thapliyaal)</managingEditor><webMaster>hari@dasarpai.com (Dr. Hari Thapliyaal)</webMaster><copyright>© 2026 Dr. Hari Thapliyaal</copyright><lastBuildDate>Mon, 10 Aug 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://dasarpai.github.io/tags/grovers-algorithm/index.xml" rel="self" type="application/rss+xml"/><item><title>Finding Delhi–Mumbai Routes Under 1,200 km with Grover's Algorithm</title><link>https://dasarpai.github.io/qcblog/grover-delhi-mumbai-route-search/</link><pubDate>Mon, 10 Aug 2026 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/qcblog/grover-delhi-mumbai-route-search/</guid><description>&lt;p>
+&lt;figure>
+&lt;img class="my-0 rounded-md" loading="lazy" src="https://dasarpai.github.io/assets/images/qcblog/1509-grover-delhi-mumbai-route-search.jpg" alt="Finding Delhi–Mumbai Routes Under 1,200 km with Grover&amp;rsquo;s Algorithm" />
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Finding Delhi–Mumbai Routes Under 1,200 km with Grover&amp;rsquo;s Algorithm
+&lt;div id="finding-delhimumbai-routes-under-1200-km-with-grovers-algorithm" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#finding-delhimumbai-routes-under-1200-km-with-grovers-algorithm" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>&lt;strong>Part 11 of the &lt;em>Learning Quantum Physics&lt;/em> series.&lt;/strong>&lt;/p>
+&lt;p>Grover search marks every Delhi-Mumbai route under 1,200 km in a list of 10,000. One measurement returns one route ID.&lt;/p>
+&lt;p>Suppose we have 10,000 possible routes from Delhi to Mumbai. We want to find every route whose total length is less than 1,200 km.&lt;/p>
+&lt;p>It is tempting to say:&lt;/p>
+&lt;blockquote>
+&lt;p>Put all 10,000 routes into superposition, apply Grover&amp;rsquo;s algorithm about
+\(\pi\sqrt{10{,}000}/4\) times, and measure the answer.&lt;/p>&lt;/blockquote>
+&lt;p>That sentence hides almost the entire problem.&lt;/p>
+&lt;p>Where did the 10,000 routes come from? How is a route represented? Where are the road distances stored? How does a quantum circuit add them? How does it test whether the sum is below 1,200? What if there are two or three qualifying routes? Does one measurement return all of them?&lt;/p>
+&lt;p>This article constructs the complete model without hiding those steps.&lt;/p>
+&lt;h3 class="relative group">Who this article is for
+&lt;div id="who-this-article-is-for" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#who-this-article-is-for" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h3>
+&lt;p>The intended reader is a &lt;strong>software engineering professional&lt;/strong>: comfortable with graphs, arrays, binary numbers, Boolean predicates, and big-O reasoning, but not necessarily with quantum circuit design.&lt;/p>
+&lt;p>We use Delhi–Mumbai routing as a &lt;strong>familiar domain example&lt;/strong>. This is &lt;strong>not&lt;/strong> the traveling salesperson problem (TSP) in the usual sense—finding the single shortest tour through many cities. Here the classical world has already produced a &lt;strong>fixed catalogue&lt;/strong> of 10,000 candidate routes. The quantum step is &lt;strong>search&lt;/strong>: find which catalogue entries satisfy a predicate (total distance below 1,200 km). Think of it as accelerating repeated calls to a function such as &lt;code>is_under_1200_km(route_id)&lt;/code> over an unstructured list, not as replacing Dijkstra or A* on a live road graph.&lt;/p>
+&lt;p>What we do &lt;strong>not&lt;/strong> assume you already know: qubits, Dirac notation, Hadamard gates, phase oracles, reversible circuits, or amplitude amplification. Those ideas are introduced when they first matter.&lt;/p></description></item></channel></rss>

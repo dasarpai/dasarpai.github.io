@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Singular Value Decomposition on dasarpAI</title><link>https://dasarpai.github.io/tags/singular-value-decomposition/</link><description>Recent content in Singular Value Decomposition on dasarpAI</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>hari@dasarpai.com (Dr. Hari Thapliyaal)</managingEditor><webMaster>hari@dasarpai.com (Dr. Hari Thapliyaal)</webMaster><copyright>© 2026 Dr. Hari Thapliyaal</copyright><lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://dasarpai.github.io/tags/singular-value-decomposition/index.xml" rel="self" type="application/rss+xml"/><item><title>Understanding Schmidt Decomposition</title><link>https://dasarpai.github.io/qcblog/understanding-schmidt-decomposition/</link><pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/qcblog/understanding-schmidt-decomposition/</guid><description>&lt;p>
+&lt;figure>
+&lt;img class="my-0 rounded-md" loading="lazy" src="https://dasarpai.github.io/assets/images/qcblog/1533-understanding-schmidt-decomposition.jpg" alt="Understanding Schmidt Decomposition" />
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Understanding Schmidt Decomposition
+&lt;div id="understanding-schmidt-decomposition" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#understanding-schmidt-decomposition" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>&lt;strong>Part 35 of the &lt;em>Learning Quantum Physics&lt;/em> series.&lt;/strong> Continues from &lt;a href="https://dasarpai.github.io/qcblog/quantum-states-explained">Part 34 — how many ways can we write a quantum state?&lt;/a>.&lt;/p>
+&lt;p>Schmidt decomposition rewrites a pure two-part state as a short sum of products. &lt;strong>Schmidt rank&lt;/strong> tells you whether the parts are entangled; &lt;strong>SVD&lt;/strong> on a reshaped amplitude matrix finds the coefficients—the same tool you know from machine learning.&lt;/p>
+&lt;p>You meet entangled states as Bell pairs and product states as $|00\rangle$. This article turns that picture into one standard form and works through examples.&lt;/p>
+&lt;h2 class="relative group">What you will learn in this article
+&lt;div id="what-you-will-learn-in-this-article" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-you-will-learn-in-this-article" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>When you finish reading, you should be able to do the following.&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>State what Schmidt decomposition is&lt;/strong> — the simplest product-sum form for a bipartite pure state (&lt;a href="#s1">§1&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Read bipartite examples&lt;/strong> — separable, maximally entangled, and partially entangled two-qubit states (&lt;a href="#s3">§3&lt;/a>–&lt;a href="#s6">§6&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Use Schmidt rank&lt;/strong> — entanglement yes or no, and how strong for two qubits (&lt;a href="#s7">§7&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Compute Schmidt form with SVD&lt;/strong> — reshape, decompose, read coefficients (&lt;a href="#s8">§8&lt;/a>; background in &lt;a href="https://dasarpai.github.io/qcblog/from-eigenvalues-to-singular-value-decomposition">SVD from eigenvalues&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Connect to reduced states&lt;/strong> — eigenvalues of $\rho_A$ and $\rho_B$ match squared Schmidt coefficients (&lt;a href="#s9">§9&lt;/a>; see &lt;a href="https://dasarpai.github.io/qcblog/quantum-states-explained">quantum states explained&lt;/a> for partial trace).&lt;/li>
+&lt;li>&lt;strong>Name applications&lt;/strong> in simulation, compression, and tensor networks (&lt;a href="#s10">§10&lt;/a>–&lt;a href="#s11">§11&lt;/a>).&lt;/li>
+&lt;/ul>
+&lt;p>&lt;a href="#s15">§15&lt;/a> restates these outcomes in a short checklist.&lt;/p></description></item></channel></rss>

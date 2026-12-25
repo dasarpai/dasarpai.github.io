@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Quantum Cryptography on dasarpAI</title><link>https://dasarpai.github.io/tags/quantum-cryptography/</link><description>Recent content in Quantum Cryptography on dasarpAI</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>hari@dasarpai.com (Dr. Hari Thapliyaal)</managingEditor><webMaster>hari@dasarpai.com (Dr. Hari Thapliyaal)</webMaster><copyright>© 2026 Dr. Hari Thapliyaal</copyright><lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://dasarpai.github.io/tags/quantum-cryptography/index.xml" rel="self" type="application/rss+xml"/><item><title>Bank Keys from Entangled Pairs: Options, Choice, and Code</title><link>https://dasarpai.github.io/qcblog/bank-keys-from-entangled-pairs/</link><pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/qcblog/bank-keys-from-entangled-pairs/</guid><description>&lt;p>
+&lt;figure>
+&lt;img class="my-0 rounded-md" loading="lazy" src="https://dasarpai.github.io/assets/images/qcblog/1538-bank-keys-entangled-pairs.jpg" alt="Bank Keys from Entangled Pairs: Options, Choice, and Code" />
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Bank Keys from Entangled Pairs
+&lt;div id="bank-keys-from-entangled-pairs" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#bank-keys-from-entangled-pairs" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">Options, choice, and code
+&lt;div id="options-choice-and-code" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#options-choice-and-code" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>&lt;strong>Part 40 of the &lt;em>Learning Quantum Physics&lt;/em> series.&lt;/strong> Continues from &lt;a href="https://dasarpai.github.io/qcblog/dirac-notation-bras-kets-and-products">Part 39 — Dirac Notation&lt;/a>.&lt;/p>
+&lt;p>A bank password is a secret a person types. Entanglement is one joint state of two qubits. Those two facts meet in one job: two machines can use entangled pairs to build the same random key. Ordinary encryption then locks the password with that key.&lt;/p>
+&lt;p>Most people who enter this field meet several names at once: qubit, Bell pair, BB84, E91, AES, passkey, post-quantum. Each name does a different job. This article names the jobs, shows how to pick one, and then builds the chosen path in Python.&lt;/p>
+&lt;p>Read &lt;a href="https://dasarpai.github.io/qcblog/demystifying-quantum-entanglement">Part 36&lt;/a> for the joint state. Read &lt;a href="https://dasarpai.github.io/dsblog/from-passwords-to-passkeys">From Passwords to Passkeys&lt;/a> for the login side of banking.&lt;/p>
+&lt;div
+class="flex px-4 py-3 rounded-md bg-primary-100 dark:bg-primary-900"
+>
+&lt;span
+class="text-primary-400 ltr:pr-3 rtl:pl-3 flex items-center"
+>
+&lt;span class="relative block icon">
+&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+&lt;path fill="currentColor" d="M288 32c0-17.7-14.3-32-32-32s-32 14.3-32 32V274.7l-73.4-73.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l128 128c12.5 12.5 32.8 12.5 45.3 0l128-128c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L288 274.7V32zM64 352c-35.3 0-64 28.7-64 64v32c0 35.3 28.7 64 64 64H448c35.3 0 64-28.7 64-64V416c0-35.3-28.7-64-64-64H346.5l-45.3 45.3c-25 25-65.5 25-90.5 0L165.5 352H64zM432 456c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/>&lt;/svg>
+&lt;/span>
+&lt;/span>
+&lt;span
+class="dark:text-neutral-300"
+>&lt;strong>Run the code.&lt;/strong> Download the notebook &lt;a href="https://dasarpai.github.io/examplecode/6354-bbm92-bank-key-demo.ipynb" download="6354-bbm92-bank-key-demo.ipynb">6354-bbm92-bank-key-demo.ipynb&lt;/a>. Open &lt;a href="https://colab.research.google.com/" target="_blank">Google Colab&lt;/a>, choose &lt;strong>File → Upload notebook&lt;/strong>, pick that file, then &lt;strong>Runtime → Run all&lt;/strong>. You can also open the same file in Jupyter on your laptop.&lt;/span>
+&lt;/div>
+&lt;h2 class="relative group">What you will learn in this article
+&lt;div id="what-you-will-learn-in-this-article" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-you-will-learn-in-this-article" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>When you finish reading, you should be able to do the following.&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>Name the bank jobs&lt;/strong> — password, key, lock, and login are four different tasks (&lt;a href="#1-four-bank-jobs">§1&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Place entanglement&lt;/strong> — a Bell pair can coordinate two bits. Each local list still looks random (&lt;a href="#2-what-entanglement-can-do">§2&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>List the options&lt;/strong> — classical crypto, BB84, BBM92, E91, quantum random numbers, and post-quantum algorithms (&lt;a href="#3-the-options">§3&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Select one path&lt;/strong> — match the job, the link, and the hardware you actually have (&lt;a href="#4-how-to-select-one">§4&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Run a 2-qubit demo&lt;/strong> — prepare $|\Phi^+\rangle$, sift matching bases, and check the error rate (&lt;a href="#6-one-bell-pair">§6&lt;/a>–&lt;a href="#8-from-many-pairs-to-one-key">§8&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Lock a demo password&lt;/strong> — turn the shared bits into an AES key and recover the sample text (&lt;a href="#9-lock-the-demo-password">§9&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Scale the register&lt;/strong> — pack 1, 5, and 10 pairs into 2, 10, and 20 qubits, and read the cost (&lt;a href="#11-two-qubits-then-10-and-20">§11&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Run the notebook&lt;/strong> — download the &lt;code>.ipynb&lt;/code>, then run it in Jupyter or Google Colab (&lt;a href="#6-one-bell-pair">§6&lt;/a>).&lt;/li>
+&lt;/ul>
+&lt;p>&lt;a href="#13-what-you-should-take-away">§13&lt;/a> restates these outcomes in a short checklist.&lt;/p></description></item></channel></rss>

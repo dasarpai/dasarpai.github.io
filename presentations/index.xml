@@ -1,0 +1,772 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>List of Presentations on dasarpAI</title><link>https://dasarpai.github.io/presentations/</link><description>Recent content in List of Presentations on dasarpAI</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>hari@dasarpai.com (Dr. Hari Thapliyaal)</managingEditor><webMaster>hari@dasarpai.com (Dr. Hari Thapliyaal)</webMaster><copyright>© 2026 Dr. Hari Thapliyaal</copyright><atom:link href="https://dasarpai.github.io/presentations/index.xml" rel="self" type="application/rss+xml"/><item><title>Translating Safe and Trusted AI Principles into Practice</title><link>https://dasarpai.github.io/presentations/translating-safe-and-trusted-ai-principles/</link><pubDate>Fri, 30 Jan 2026 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/presentations/translating-safe-and-trusted-ai-principles/</guid><description>&lt;p>
+&lt;figure>
+&lt;img class="my-0 rounded-md" loading="lazy" src="https://dasarpai.github.io/assets/images/presentations/2507-translating-safe-and-trusted-ai-principles.jpg" alt="" />
+&lt;/figure>
+&lt;/p>
+&lt;hr>
+&lt;!-- .slide: data-background="#1a1a1a" data-transition="fade" -->
+&lt;h1 class="relative group">HRIT University
+&lt;div id="hrit-university" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#hrit-university" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>
+&lt;figure>
+&lt;img class="my-0 rounded-md" loading="lazy" src="https://dasarpai.github.io/assets/images/presentations/2507-hrit-logo.png" alt="" />
+&lt;/figure>
+&lt;/p>
+&lt;p>&lt;small>Translating Safe and Trusted AI Principles into Practice&lt;/small>&lt;/p>
+&lt;hr>
+&lt;h2 class="relative group">&lt;strong>Agenda&lt;/strong>
+&lt;div id="agenda" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#agenda" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>The Truth&lt;/li>
+&lt;li>Meaning&lt;/li>
+&lt;li>Principles&lt;/li>
+&lt;li>Breaking AI and Its Impact&lt;/li>
+&lt;li>Your Role&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h1 class="relative group">The Truth
+&lt;div id="the-truth" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#the-truth" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>“Most AI failures don’t happen because people had bad intentions.&lt;br>
+They happen because good principles were never translated into systems.”&lt;/p></description></item><item><title>Definition of Done</title><link>https://dasarpai.github.io/presentations/definition-of-done/</link><pubDate>Sun, 22 Jun 2025 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/presentations/definition-of-done/</guid><description>&lt;p>
+&lt;figure>
+&lt;img class="my-0 rounded-md" loading="lazy" src="https://dasarpai.github.io/assets/images/presentations/2504-definition-of-done.jpg" alt="" />
+&lt;/figure>
+&lt;/p>
+&lt;hr>
+&lt;h2 class="relative group">Definition of Done (DoD): What and Why?
+&lt;div id="definition-of-done-dod-what-and-why" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#definition-of-done-dod-what-and-why" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>Ensures &lt;strong>shared understanding&lt;/strong> of completeness&lt;/li>
+&lt;li>Provides &lt;strong>quality control&lt;/strong>&lt;/li>
+&lt;li>Prevents incomplete or ambiguous deliverables&lt;/li>
+&lt;li>Exists at &lt;strong>multiple levels&lt;/strong>:&lt;br>
+✅ &lt;strong>User Story&lt;/strong>&lt;br>
+✅ &lt;strong>Sprint&lt;/strong>&lt;br>
+✅ &lt;strong>Release&lt;/strong>&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">DoD for a &lt;strong>User Story&lt;/strong>
+&lt;div id="dod-for-a-user-story" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#dod-for-a-user-story" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>All acceptance criteria met&lt;/li>
+&lt;li>Code written and peer-reviewed&lt;/li>
+&lt;li>Unit and integration tests passing&lt;/li>
+&lt;li>Functional on development/test environments&lt;/li>
+&lt;li>Documentation (if applicable) updated&lt;/li>
+&lt;li>PO has reviewed and accepted&lt;/li>
+&lt;/ul>
+&lt;p>✅ Goal: User story is Ready for &lt;strong>potential release&lt;/strong>&lt;/p></description></item><item><title>Modern Software Engineering Practices</title><link>https://dasarpai.github.io/presentations/modern-software-engineering-practices/</link><pubDate>Sun, 22 Jun 2025 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/presentations/modern-software-engineering-practices/</guid><description>&lt;p>
+&lt;figure>
+&lt;img class="my-0 rounded-md" loading="lazy" src="https://dasarpai.github.io/assets/images/presentations/2505-modern-software-engineering-practices.jpg" alt="" />
+&lt;/figure>
+&lt;/p>
+&lt;hr>
+&lt;!-- .slide: data-background="#1a1a1a" data-transition="fade" -->
+&lt;h1 class="relative group">Modern Software Engineering Practices
+&lt;div id="modern-software-engineering-practices" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#modern-software-engineering-practices" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h3 class="relative group">Tools • Mindset • Collaboration
+&lt;div id="tools--mindset--collaboration" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#tools--mindset--collaboration" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h3>
+&lt;p>&lt;em>A guide for building high-quality, maintainable, and scalable software&lt;/em>&lt;/p>
+&lt;hr>
+&lt;h2 class="relative group">Agenda
+&lt;div id="agenda" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#agenda" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ol>
+&lt;li>Version Control (Git)&lt;/li>
+&lt;li>Coding Standards&lt;/li>
+&lt;li>Code Reviews&lt;/li>
+&lt;li>TDD (Test-Driven Development)&lt;/li>
+&lt;li>Static Code Analysis&lt;/li>
+&lt;li>CI/CD Pipelines&lt;/li>
+&lt;li>DevOps &amp;amp; Agile Mindset&lt;/li>
+&lt;/ol>
+&lt;hr>
+&lt;h2 class="relative group">🔀 Version Control (Git)
+&lt;div id="-version-control-git" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#-version-control-git" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>Tracks code changes and history&lt;/li>
+&lt;li>Enables collaboration across teams&lt;/li>
+&lt;li>Supports branching, merging, pull requests&lt;/li>
+&lt;/ul>
+&lt;h3 class="relative group">🛠 Tools
+&lt;div id="-tools" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#-tools" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h3>
+&lt;ul>
+&lt;li>Git CLI&lt;/li>
+&lt;li>GitHub / GitLab / Bitbucket&lt;/li>
+&lt;/ul>
+&lt;p>✅ Apart from other benefits this Helps traceability and experimentation&lt;/p></description></item><item><title>Uttarakhand SCERT Hackathon Keynote</title><link>https://dasarpai.github.io/presentations/uttarakhand-scert-hackathon-keynote/</link><pubDate>Sun, 22 Jun 2025 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/presentations/uttarakhand-scert-hackathon-keynote/</guid><description>&lt;p>
+&lt;figure>
+&lt;img class="my-0 rounded-md" loading="lazy" src="https://dasarpai.github.io/assets/images/presentations/2506-uttrakhand-scert-hackathon-keynote.jpg" alt="" />
+&lt;/figure>
+&lt;/p>
+&lt;hr>
+&lt;!-- .slide: data-background="#1a1a1a" data-transition="fade" -->
+&lt;h1 class="relative group">Uttarakhand SCERT Hackathon Keynote
+&lt;div id="uttarakhand-scert-hackathon-keynote" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#uttarakhand-scert-hackathon-keynote" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>&lt;small>Empowering Youth through AI and Digital Solutions for Environmental Resilience&lt;/small>&lt;/p>
+&lt;p>&lt;small>Learning AI through Environment, Sustainability &amp;amp; Social Impact&lt;/small>&lt;/p>
+&lt;p>SCERT Uttarakhand | AI Hackathon Conclusion&lt;/p>
+&lt;p>&lt;strong>Dr. Hari Thapliyaal, PMP&lt;/strong>&lt;/p>
+&lt;p>&lt;small>DBA(AI), MS(AI), MCA, MBA (Operations), PGDFM, ZED Master Trainer, PMP, MCITP, PMI-ACP, PRINCE2 Practitioner, SCT, CSM, MCT, SDC, SCM, SPOC, SAMC &lt;/small>&lt;/p></description></item><item><title>Scrum Orientation</title><link>https://dasarpai.github.io/presentations/scrum-orientation/</link><pubDate>Sat, 21 Jun 2025 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/presentations/scrum-orientation/</guid><description>&lt;p>
+&lt;figure>
+&lt;img class="my-0 rounded-md" loading="lazy" src="https://dasarpai.github.io/assets/images/presentations/2503-scrum-orientation.jpg" alt="" />
+&lt;/figure>
+&lt;/p>
+&lt;hr>
+&lt;h1 class="relative group">Scrum Orientation
+&lt;div id="scrum-orientation" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#scrum-orientation" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h3 class="relative group">Understanding Agile Roles, Processes, and Artifacts
+&lt;div id="understanding-agile-roles-processes-and-artifacts" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#understanding-agile-roles-processes-and-artifacts" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h3>
+&lt;hr>
+&lt;h2 class="relative group">Role: Product Owner
+&lt;div id="role-product-owner" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#role-product-owner" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>Represents business and customer&lt;/li>
+&lt;li>Owns and manages the &lt;strong>Product Backlog&lt;/strong>&lt;/li>
+&lt;li>Prioritizes based on &lt;strong>business value/risk/cost&lt;/strong> factors&lt;/li>
+&lt;li>Ensures team understands the backlog&lt;/li>
+&lt;li>Accepts/rejects work results&lt;/li>
+&lt;li>Available to the team for clarification&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">Role: Scrum Master
+&lt;div id="role-scrum-master" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#role-scrum-master" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>Facilitator and coach for the team&lt;/li>
+&lt;li>Removes impediments&lt;/li>
+&lt;li>Ensures adherence to Scrum practices&lt;/li>
+&lt;li>Shields team from external interference&lt;/li>
+&lt;li>Helps improve team dynamics and performance&lt;/li>
+&lt;li>Master of ceremonies : Release Planning, Sprint Planning, Daily Standup, Sprint Review, Retrospective&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">Role: Development Team
+&lt;div id="role-development-team" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#role-development-team" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>Cross-functional and self-organizing with general skills&lt;/li>
+&lt;li>Delivers potentially shippable increments each sprint&lt;/li>
+&lt;li>Estimates and plans their work (Sprint planning with Scrum Master and PO )&lt;/li>
+&lt;li>Collaborates daily and continuously&lt;/li>
+&lt;li>Accountable for quality and delivery&lt;/li>
+&lt;li>Establish their velocity&lt;/li>
+&lt;li>Demo to product Owner&lt;/li>
+&lt;li>Daily standup along with Scrum Master and PO&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">Work Item Hierarchy
+&lt;div id="work-item-hierarchy" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#work-item-hierarchy" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>Epic&lt;/strong>: Large initiative (e.g., &lt;em>Online Payment System&lt;/em>). Typically 1-3 month duration of the entire team.&lt;/li>
+&lt;li>&lt;strong>Feature&lt;/strong>: Major capability within epic (e.g., &lt;em>Add Credit Card&lt;/em>). Typically 1 month or less of the entire team.&lt;/li>
+&lt;li>&lt;strong>User Story&lt;/strong>: Smallest unit of functionality (e.g., &lt;em>As a user, I can add a card&lt;/em>). Typically 1 week or less of the entire team.&lt;/li>
+&lt;li>&lt;strong>Task&lt;/strong>: Steps to complete a story (e.g., &lt;em>UI form&lt;/em>, &lt;em>Backend API&lt;/em>). Typically 1 day for each team member. No less than 2 hours no more than 12 hours.&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">Example: Epic to Task
+&lt;div id="example-epic-to-task" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#example-epic-to-task" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>Epic&lt;/strong>: Enhance Checkout Experience
+&lt;ul>
+&lt;li>&lt;strong>Feature&lt;/strong>: Credit Card Payment
+&lt;ul>
+&lt;li>&lt;strong>User Story&lt;/strong>: As a user, I can save a card for future payments.
+&lt;ul>
+&lt;li>&lt;strong>Tasks&lt;/strong>:
+&lt;ul>
+&lt;li>Design UI (2 hrs)&lt;/li>
+&lt;li>Implement backend API (5 hrs)&lt;/li>
+&lt;li>Write unit tests (3 hrs)&lt;/li>
+&lt;/ul>
+&lt;/li>
+&lt;/ul>
+&lt;/li>
+&lt;/ul>
+&lt;/li>
+&lt;/ul>
+&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">What is a Story Card?
+&lt;div id="what-is-a-story-card" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-is-a-story-card" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>A user story is written on a story card&lt;/li>
+&lt;li>Format: As a &lt;user>, I want &lt;goal>, so that &lt;benefit>&lt;/li>
+&lt;li>Back side of the story card Includes:
+&lt;ul>
+&lt;li>Description&lt;/li>
+&lt;li>Acceptance criteria&lt;/li>
+&lt;li>Effort estimate (story points)&lt;/li>
+&lt;li>Priority&lt;/li>
+&lt;/ul>
+&lt;/li>
+&lt;li>&lt;strong>INVEST&lt;/strong> principle: A user story should be Independent, Negotiable, Valuable, Estimable, Small, Testable&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">Product Backlog Grooming
+&lt;div id="product-backlog-grooming" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#product-backlog-grooming" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>When&lt;/strong>: Mid-sprint (recurring)&lt;/li>
+&lt;li>&lt;strong>Time Needed&lt;/strong>: ~1–2 hours/week of work&lt;/li>
+&lt;li>&lt;strong>Who&lt;/strong>:
+&lt;ul>
+&lt;li>Product Owner (leads)&lt;/li>
+&lt;li>Dev Team&lt;/li>
+&lt;li>Scrum Master (facilitates)&lt;/li>
+&lt;/ul>
+&lt;/li>
+&lt;li>&lt;strong>What Happens&lt;/strong>:
+&lt;ul>
+&lt;li>Add/Refine/Remove stories&lt;/li>
+&lt;li>Break large stories&lt;/li>
+&lt;li>Clarify requirements&lt;/li>
+&lt;li>Estimate complexity and effort (if possible)&lt;/li>
+&lt;/ul>
+&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">Sprint Planning
+&lt;div id="sprint-planning" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#sprint-planning" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>When&lt;/strong>: At the start of each sprint&lt;/li>
+&lt;li>&lt;strong>Time Needed&lt;/strong>:
+&lt;ul>
+&lt;li>Up to 2-3 hours for a 2-week sprint&lt;/li>
+&lt;/ul>
+&lt;/li>
+&lt;li>&lt;strong>Who&lt;/strong>:
+&lt;ul>
+&lt;li>Dev Team&lt;/li>
+&lt;li>Product Owner&lt;/li>
+&lt;li>Scrum Master&lt;/li>
+&lt;/ul>
+&lt;/li>
+&lt;li>&lt;strong>Goal&lt;/strong>:
+&lt;ul>
+&lt;li>&lt;strong>Define Sprint Goal&lt;/strong>&lt;/li>
+&lt;li>Pull stories from Product Backlog&lt;/li>
+&lt;li>Break into tasks&lt;/li>
+&lt;li>Team commits to the sprint backlog&lt;/li>
+&lt;/ul>
+&lt;/li>
+&lt;/ul>
+&lt;div class="caution-box" style="color: red; background-color: #ffebee; padding: 10px; border-left: 4px solid #f44336; margin: 10px 0; font-style: italic;">
+Caution: No person in the organization should assign the work to team. Team must plan and self assign the work keeping the sprint goal in mind.
+&lt;/div>
+&lt;hr>
+&lt;h2 class="relative group">Release Planning
+&lt;div id="release-planning" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#release-planning" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>Longer-term planning&lt;/strong>&lt;/li>
+&lt;li>&lt;strong>Prerequisite:&lt;/strong> Product roadmap&lt;/li>
+&lt;li>Focus on &lt;strong>features per release&lt;/strong>&lt;/li>
+&lt;li>Considers:
+&lt;ul>
+&lt;li>Velocity trends&lt;/li>
+&lt;li>Business priorities&lt;/li>
+&lt;li>Market deadlines&lt;/li>
+&lt;/ul>
+&lt;/li>
+&lt;li>Involves:
+&lt;ul>
+&lt;li>PO (leads)&lt;/li>
+&lt;li>Stakeholders&lt;/li>
+&lt;li>Dev Team (for estimates)&lt;/li>
+&lt;/ul>
+&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">Product Demo (Sprint Review)
+&lt;div id="product-demo-sprint-review" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#product-demo-sprint-review" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>When&lt;/strong>: End of sprint&lt;/li>
+&lt;li>&lt;strong>Duration&lt;/strong>: 1 hour/sprint week of work&lt;/li>
+&lt;li>&lt;strong>Goal&lt;/strong>:
+&lt;ul>
+&lt;li>Showcase increment to stakeholders&lt;/li>
+&lt;li>Gather feedback&lt;/li>
+&lt;/ul>
+&lt;/li>
+&lt;li>&lt;strong>Who&lt;/strong>:
+&lt;ul>
+&lt;li>Scrum Team Lead by PO&lt;/li>
+&lt;li>Stakeholders (business user)&lt;/li>
+&lt;/ul>
+&lt;/li>
+&lt;li>&lt;strong>Not&lt;/strong> just a demo — it’s a &lt;strong>collaborative review&lt;/strong>&lt;/li>
+&lt;/ul>
+&lt;div class="caution-box" style="color: red; background-color: #ffebee; padding: 10px; border-left: 4px solid #f44336; margin: 10px 0; font-style: italic;">
+Caution: Product owner in already involved through the sprint so they know what is build. This ceremony is to show the product to Business.
+&lt;/div>
+&lt;hr>
+&lt;h2 class="relative group">Retrospective
+&lt;div id="retrospective" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#retrospective" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>When&lt;/strong>: After Sprint Review&lt;/li>
+&lt;li>&lt;strong>Duration&lt;/strong>: 1–1.5 hours&lt;/li>
+&lt;li>&lt;strong>Participants&lt;/strong>: Scrum Team&lt;/li>
+&lt;li>&lt;strong>Goal&lt;/strong>:
+&lt;ul>
+&lt;li>Reflect on past sprint&lt;/li>
+&lt;li>Identify improvements&lt;/li>
+&lt;li>Decide on 1–2 action items&lt;/li>
+&lt;/ul>
+&lt;/li>
+&lt;li>&lt;strong>Safe space&lt;/strong>: Encourage honesty and learning&lt;/li>
+&lt;/ul>
+&lt;div class="caution-box" style="color: red; background-color: #ffebee; padding: 10px; border-left: 4px solid #f44336; margin: 10px 0; font-style: italic;">
+Caution: Management people should not attend these meetings unless requested by Dev Team and Dev Team is not comfortable.
+&lt;/div>
+&lt;hr>
+&lt;h2 class="relative group">Summary
+&lt;div id="summary" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#summary" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>Scrum is about &lt;strong>transparency&lt;/strong>, &lt;strong>inspection&lt;/strong>, and &lt;strong>adaptation&lt;/strong>&lt;/li>
+&lt;li>Team size: 7+/-2, including PO and SM.&lt;/li>
+&lt;li>Scrum duration: 1-4 weeks. Depends upon requirement stability, team size, and complexity of the project.&lt;/li>
+&lt;li>Velocity: Story points delivered / sprint (story points are complexity assessment by team and NOT efforts estimation.)&lt;/li>
+&lt;li>Roles are &lt;strong>clear and accountable&lt;/strong>&lt;/li>
+&lt;li>Ceremonies create &lt;strong>cadence and feedback loops&lt;/strong>&lt;/li>
+&lt;li>Artifacts ensure &lt;strong>clarity and progress&lt;/strong>&lt;/li>
+&lt;li>Teams grow through &lt;strong>collaboration and reflection&lt;/strong>&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">Thank You 🙏
+&lt;div id="thank-you-" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#thank-you-" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>Let’s build better software — together, iteratively, and transparently.&lt;/p></description></item><item><title>Gen AI for Project Managers</title><link>https://dasarpai.github.io/presentations/gen-ai-for-project-managers/</link><pubDate>Thu, 12 Jun 2025 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/presentations/gen-ai-for-project-managers/</guid><description>&lt;p>
+&lt;figure>
+&lt;img class="my-0 rounded-md" loading="lazy" src="https://dasarpai.github.io/assets/images/presentations/2501-gen-ai-for-project-managers.jpg" alt="" />
+&lt;/figure>
+&lt;/p>
+&lt;hr>
+&lt;h1 class="relative group">Generative AI for Project Managers
+&lt;div id="generative-ai-for-project-managers" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#generative-ai-for-project-managers" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>&lt;em>Unlocking productivity and innovation with AI tools&lt;/em>&lt;/p>
+&lt;hr>
+&lt;h2 class="relative group">Introduction
+&lt;div id="introduction" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#introduction" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>What is Generative AI?&lt;/li>
+&lt;li>Why does it matter for project management?&lt;/li>
+&lt;li>Real-world impact and applications&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">Understanding Generative AI
+&lt;div id="understanding-generative-ai" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#understanding-generative-ai" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>Trained on vast datasets&lt;/li>
+&lt;li>Capable of creating content (text, code, images, video)&lt;/li>
+&lt;li>Examples: ChatGPT, GitHub Copilot, DALL·E&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">Key Capabilities for PMs
+&lt;div id="key-capabilities-for-pms" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#key-capabilities-for-pms" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>Summarizing documents and emails&lt;/li>
+&lt;li>Generating reports and plans&lt;/li>
+&lt;li>Brainstorming ideas and naming conventions&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">Use Case - Automating Meeting Minutes
+&lt;div id="use-case---automating-meeting-minutes" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#use-case---automating-meeting-minutes" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>Input: Meeting transcript or notes&lt;/li>
+&lt;li>Output: Summary, action items, and next steps&lt;/li>
+&lt;li>Saves hours of manual work&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">Use Case - Risk Identification
+&lt;div id="use-case---risk-identification" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#use-case---risk-identification" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>Analyze project documents&lt;/li>
+&lt;li>Detect potential risks and issues&lt;/li>
+&lt;li>Provide suggestions proactively&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">Use Case - Project Planning
+&lt;div id="use-case---project-planning" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#use-case---project-planning" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>Draft Gantt charts and WBS from simple prompts&lt;/li>
+&lt;li>Create resource estimates&lt;/li>
+&lt;li>Suggest timelines based on similar past projects&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">AI-Powered Communication
+&lt;div id="ai-powered-communication" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#ai-powered-communication" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>Generate stakeholder updates&lt;/li>
+&lt;li>Translate content for global teams&lt;/li>
+&lt;li>Personalize communication tone&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">Integrating with PM Tools
+&lt;div id="integrating-with-pm-tools" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#integrating-with-pm-tools" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>Plugins for Jira, Trello, Asana&lt;/li>
+&lt;li>Automate ticket creation&lt;/li>
+&lt;li>Generate progress summaries from tasks&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">Ethical Considerations
+&lt;div id="ethical-considerations" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#ethical-considerations" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>Accuracy and hallucination risks&lt;/li>
+&lt;li>Data privacy&lt;/li>
+&lt;li>Transparent AI use in teams&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">Prompt Engineering Basics
+&lt;div id="prompt-engineering-basics" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#prompt-engineering-basics" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>&amp;ldquo;Give me a 3-point summary of this email&amp;rdquo;&lt;/li>
+&lt;li>&amp;ldquo;Generate a risk log for a software project&amp;rdquo;&lt;/li>
+&lt;li>Context + role = better results&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">Case Study - Sprint Retrospective Assistant
+&lt;div id="case-study---sprint-retrospective-assistant" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#case-study---sprint-retrospective-assistant" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>AI analyzes sprint data&lt;/li>
+&lt;li>Suggests improvements&lt;/li>
+&lt;li>Creates retrospective summary slides&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">Time &amp;amp; Cost Savings
+&lt;div id="time--cost-savings" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#time--cost-savings" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>Reduced admin time&lt;/li>
+&lt;li>Faster decision-making&lt;/li>
+&lt;li>Better stakeholder engagement&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">Skills PMs Need
+&lt;div id="skills-pms-need" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#skills-pms-need" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>AI literacy&lt;/li>
+&lt;li>Data understanding&lt;/li>
+&lt;li>Critical thinking to validate AI outputs&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">Challenges and Limitations
+&lt;div id="challenges-and-limitations" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#challenges-and-limitations" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>Bias in training data&lt;/li>
+&lt;li>Requires human oversight&lt;/li>
+&lt;li>Not a replacement for PM skills&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">Conclusion
+&lt;div id="conclusion" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#conclusion" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>GenAI = Copilot, not a pilot&lt;/li>
+&lt;li>Helps PMs lead smarter, not harder&lt;/li>
+&lt;li>Start experimenting and upskilling today!&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">🎉 Thank You!
+&lt;div id="-thank-you" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#-thank-you" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;h3 class="relative group">Questions?
+&lt;div id="questions" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#questions" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h3>
+&lt;p>&lt;strong>Contact:&lt;/strong> &lt;a href="mailto:hari@dasarpai.com">hari@dasarpai.com&lt;/a>&lt;/p></description></item><item><title>Understanding User Stories</title><link>https://dasarpai.github.io/presentations/understanding-user-stories/</link><pubDate>Thu, 12 Jun 2025 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/presentations/understanding-user-stories/</guid><description>&lt;p>
+&lt;figure>
+&lt;img class="my-0 rounded-md" loading="lazy" src="https://dasarpai.github.io/assets/images/presentations/2502-understanding-user-stories.jpg" alt="" />
+&lt;/figure>
+&lt;/p>
+&lt;hr>
+&lt;h1 class="relative group">Understanding User Stories
+&lt;div id="understanding-user-stories" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#understanding-user-stories" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>&lt;em>A cornerstone of agile communication&lt;/em>&lt;/p>
+&lt;hr>
+&lt;h2 class="relative group">What Are User Stories?
+&lt;div id="what-are-user-stories" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-are-user-stories" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>Short, simple descriptions of a feature&lt;/li>
+&lt;li>From the user&amp;rsquo;s perspective&lt;/li>
+&lt;li>Help prioritize and communicate work&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">Basic Structure
+&lt;div id="basic-structure" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#basic-structure" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>As a [type of user],&lt;br>
+I want to [perform an action],&lt;br>
+So that [achieve a goal].&lt;/p></description></item></channel></rss>

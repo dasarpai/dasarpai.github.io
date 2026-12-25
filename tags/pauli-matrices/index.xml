@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Pauli Matrices on dasarpAI</title><link>https://dasarpai.github.io/tags/pauli-matrices/</link><description>Recent content in Pauli Matrices on dasarpAI</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>hari@dasarpai.com (Dr. Hari Thapliyaal)</managingEditor><webMaster>hari@dasarpai.com (Dr. Hari Thapliyaal)</webMaster><copyright>© 2026 Dr. Hari Thapliyaal</copyright><lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://dasarpai.github.io/tags/pauli-matrices/index.xml" rel="self" type="application/rss+xml"/><item><title>How Many Ways Can We Write a Quantum Gate?</title><link>https://dasarpai.github.io/qcblog/how-many-ways-can-we-write-a-quantum-gate/</link><pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/qcblog/how-many-ways-can-we-write-a-quantum-gate/</guid><description>&lt;p>
+&lt;figure>
+&lt;img class="my-0 rounded-md" loading="lazy" src="https://dasarpai.github.io/assets/images/qcblog/1535-how-many-ways-can-we-write-a-quantum-gate.jpg" alt="How Many Ways Can We Write a Quantum Gate?" />
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">How Many Ways Can We Write a Quantum Gate?
+&lt;div id="how-many-ways-can-we-write-a-quantum-gate" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#how-many-ways-can-we-write-a-quantum-gate" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>&lt;strong>Part 37 of the &lt;em>Learning Quantum Physics&lt;/em> series.&lt;/strong> Continues from &lt;a href="https://dasarpai.github.io/qcblog/demystifying-quantum-entanglement">Part 36 — quantum entanglement&lt;/a>.&lt;/p>
+&lt;p>A quantum gate is one rule. A list, a matrix, a circuit, a pulse, and a Pauli map are different writings of that same rule.&lt;/p>
+&lt;p>&lt;a href="https://dasarpai.github.io/qcblog/quantum-gates">Quantum Gates&lt;/a> gives the matrix of each named gate. &lt;a href="https://dasarpai.github.io/qcblog/quantum-states-explained">How Many Ways Can We Write a Quantum State?&lt;/a> does the matching job for the state. This article does that job for the gate.&lt;/p>
+&lt;h2 class="relative group">What you will learn in this article
+&lt;div id="what-you-will-learn-in-this-article" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-you-will-learn-in-this-article" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>When you finish reading, you should be able to do the following.&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>Say what stays the same&lt;/strong> — one rule, many writings, and a global phase (&lt;a href="#1-one-rule-many-writings">§1&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Write a gate as a list and as a matrix&lt;/strong> — the two writings used for every calculation (&lt;a href="#3-action-on-the-labels">§3&lt;/a>, &lt;a href="#4-the-matrix">§4&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Read a Dirac form&lt;/strong> — bras, kets, and projectors, including the controlled-gate pattern (&lt;a href="#5-dirac-form">§5&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Write a gate as a Pauli sum&lt;/strong> — every matrix is a sum of Pauli strings (&lt;a href="#6-a-sum-of-pauli-strings">§6&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Read a circuit and a pulse&lt;/strong> — named gates in order, and a Hamiltonian left on for a time (&lt;a href="#7-a-circuit">§7&lt;/a>, &lt;a href="#8-a-hamiltonian-and-a-time">§8&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Read a Pauli map&lt;/strong> — how a gate moves $X$, $Y$, and $Z$ (&lt;a href="#9-the-pauli-map">§9&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Pick a writing for the job&lt;/strong> — labels, matrix, circuit, pulse, or Pauli map (&lt;a href="#10-which-writing-to-use">§10&lt;/a>).&lt;/li>
+&lt;/ul>
+&lt;p>&lt;a href="#11-what-you-should-take-away">§11&lt;/a> restates these outcomes in a short checklist.&lt;/p></description></item><item><title>Operators in Quantum Mechanics</title><link>https://dasarpai.github.io/qcblog/operators-in-quantum-mechanics/</link><pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/qcblog/operators-in-quantum-mechanics/</guid><description>&lt;p>
+&lt;figure>
+&lt;img class="my-0 rounded-md" loading="lazy" src="https://dasarpai.github.io/assets/images/qcblog/1525-operators-in-quantum-mechanics.jpg" alt="Operators in Quantum Mechanics" />
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Operators in Quantum Mechanics
+&lt;div id="operators-in-quantum-mechanics" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#operators-in-quantum-mechanics" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>&lt;strong>Part 27 of the &lt;em>Learning Quantum Physics&lt;/em> series.&lt;/strong>&lt;/p>
+&lt;p>An operator takes the column of a state and returns a new column. On one qubit the column has two entries, so the operator is a 2 by 2 matrix. Write the matrix on the left. Write the column on the right. Multiply.&lt;/p>
+&lt;p>&lt;a href="https://dasarpai.github.io/qcblog/from-geometry-to-quantum-mechanics">From Geometry to Quantum Mechanics&lt;/a> uses these names side by side with arrows in a plane. This article defines each operator, writes its matrix, and says what the matrix does.&lt;/p></description></item></channel></rss>

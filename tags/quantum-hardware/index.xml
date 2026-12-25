@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Quantum Hardware on dasarpAI</title><link>https://dasarpai.github.io/tags/quantum-hardware/</link><description>Recent content in Quantum Hardware on dasarpAI</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>hari@dasarpai.com (Dr. Hari Thapliyaal)</managingEditor><webMaster>hari@dasarpai.com (Dr. Hari Thapliyaal)</webMaster><copyright>© 2026 Dr. Hari Thapliyaal</copyright><lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://dasarpai.github.io/tags/quantum-hardware/index.xml" rel="self" type="application/rss+xml"/><item><title>CZ, Ising Coupling, SWAP, and iSWAP: Gates, Machines, and Industry Problems</title><link>https://dasarpai.github.io/qcblog/cz-ising-coupling-swap-and-iswap/</link><pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/qcblog/cz-ising-coupling-swap-and-iswap/</guid><description>&lt;p>
+&lt;figure>
+&lt;img class="my-0 rounded-md" loading="lazy" src="https://dasarpai.github.io/assets/images/qcblog/1536-cz-ising-coupling-swap-and-iswap.jpg" alt="CZ, Ising Coupling, SWAP, and iSWAP: Gates, Machines, and Industry Problems" />
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">CZ, Ising Coupling, SWAP, and iSWAP: Gates, Machines, and Industry Problems
+&lt;div id="cz-ising-coupling-swap-and-iswap-gates-machines-and-industry-problems" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#cz-ising-coupling-swap-and-iswap-gates-machines-and-industry-problems" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>&lt;strong>Part 38 of the &lt;em>Learning Quantum Physics&lt;/em> series.&lt;/strong> Continues from &lt;a href="https://dasarpai.github.io/qcblog/how-many-ways-can-we-write-a-quantum-gate">Part 37 — how many ways can we write a quantum gate?&lt;/a>.&lt;/p>
+&lt;p>CZ, Ising coupling, SWAP, and iSWAP each act on two qubits. A real problem uses many qubits and many copies of those steps.&lt;/p>
+&lt;p>&lt;a href="https://dasarpai.github.io/qcblog/quantum-gates">Quantum Gates&lt;/a> already gives the matrix of each named gate. This article teaches the working of these four gates, how a larger register uses them, which machine runs which gate well, and which industry problems those gates serve.&lt;/p>
+&lt;h2 class="relative group">What you will learn in this article
+&lt;div id="what-you-will-learn-in-this-article" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-you-will-learn-in-this-article" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>When you finish reading, you should be able to do the following.&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>Say what one step does&lt;/strong> — each of these gates acts on two qubits, and a larger circuit repeats that step (&lt;a href="#1-one-step-two-qubits-one-circuit-many-qubits">§1&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Follow CZ, Ising coupling, iSWAP, and SWAP&lt;/strong> — the action on the labels, and the same action on a larger register (&lt;a href="#3-cz-a-minus-sign-on-11">§3&lt;/a>–&lt;a href="#6-swap-exchange-two-qubits">§6&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Count the qubits a problem needs&lt;/strong> — the encoding sets the count (&lt;a href="#7-how-many-qubits-a-problem-uses">§7&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Know when to add a qubit, and what it costs&lt;/strong> — a larger encoding, then more labels, gates, SWAP steps, and error (&lt;a href="#8-when-to-add-a-qubit">§8&lt;/a>, &lt;a href="#9-what-the-extra-qubit-costs">§9&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Match a machine, an algorithm, and an industry problem&lt;/strong> — native gates, QAOA, chemistry, and four industry maps (&lt;a href="#10-which-hardware-runs-which-gate-well">§10&lt;/a>–&lt;a href="#12-industry-problems-that-use-these-gates">§12&lt;/a>).&lt;/li>
+&lt;/ul>
+&lt;p>&lt;a href="#14-what-you-should-take-away">§14&lt;/a> restates these outcomes in a short checklist.&lt;/p></description></item><item><title>What Is Error in Quantum Computing?</title><link>https://dasarpai.github.io/qcblog/what-is-error-in-quantum-computing/</link><pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/qcblog/what-is-error-in-quantum-computing/</guid><description>&lt;p>
+&lt;figure>
+&lt;img class="my-0 rounded-md" loading="lazy" src="https://dasarpai.github.io/assets/images/qcblog/1521-what-is-error-in-quantum-computing.jpg" alt="What Is Error in Quantum Computing" />
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">What Is Error in Quantum Computing?
+&lt;div id="what-is-error-in-quantum-computing" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-is-error-in-quantum-computing" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">Why qubits fail, what that failure means, and how we protect computation
+&lt;div id="why-qubits-fail-what-that-failure-means-and-how-we-protect-computation" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#why-qubits-fail-what-that-failure-means-and-how-we-protect-computation" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>&lt;strong>Part 23 of the &lt;em>Learning Quantum Physics&lt;/em> series.&lt;/strong>&lt;/p>
+&lt;p>A quantum error is damage to the qubit state. The amplitudes change, or the phase changes, or both. A bit flip from 0 to 1 is only one kind of that damage. Error mitigation reduces the effect of noise on today&amp;rsquo;s machines. Error correction adds extra qubits so one logical qubit can keep its state when some physical qubits fail.&lt;/p>
+&lt;p>In &lt;a href="https://dasarpai.github.io/qcblog/quantum-computing-careers">Quantum Computing Careers&lt;/a> one layer of the stack is &lt;strong>error correction&lt;/strong>. This article explains that layer.&lt;/p>
+&lt;p>Every computer makes mistakes. The questions here are:&lt;/p>
+&lt;blockquote>
+&lt;p>What is damaged? Why so easily? What can we do without destroying the computation?&lt;/p>&lt;/blockquote></description></item><item><title>Quantum Computing Careers: Where Should a Software Professional Enter — Hardware, Systems, Algorithms, or Applications?</title><link>https://dasarpai.github.io/qcblog/quantum-computing-careers/</link><pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/qcblog/quantum-computing-careers/</guid><description>&lt;p>
+&lt;figure>
+&lt;img class="my-0 rounded-md" loading="lazy" src="https://dasarpai.github.io/assets/images/qcblog/1520-quantum-computing-careers.jpg" alt="Quantum Computing Careers" />
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Quantum Computing Careers: Where Should a Software Professional Enter — Hardware, Systems, Algorithms, or Applications?
+&lt;div id="quantum-computing-careers-where-should-a-software-professional-enter--hardware-systems-algorithms-or-applications" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#quantum-computing-careers-where-should-a-software-professional-enter--hardware-systems-algorithms-or-applications" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">The useful question is not &amp;ldquo;Should I learn Qiskit?&amp;rdquo; It is &amp;ldquo;Where does my existing experience become hard to copy?&amp;rdquo;
+&lt;div id="the-useful-question-is-not-should-i-learn-qiskit-it-is-where-does-my-existing-experience-become-hard-to-copy" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#the-useful-question-is-not-should-i-learn-qiskit-it-is-where-does-my-existing-experience-become-hard-to-copy" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>&lt;strong>Part 22 of the &lt;em>Learning Quantum Physics&lt;/em> series.&lt;/strong>&lt;/p>
+&lt;p>A software professional does not have to start by building the hardware. Enter the layer where the years you already have still count.&lt;/p>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Years in software&lt;/th>
+&lt;th>Stronger entry&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>About 5&lt;/td>
+&lt;td>Quantum software: circuits, an SDK, and production engineering&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>About 15&lt;/td>
+&lt;td>Architecture: where a quantum processor sits inside a classical system&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>About 25&lt;/td>
+&lt;td>Learn down the stack far enough to judge the system. Do not restart as a junior programmer.&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;p>When people think about a career in quantum computing, the first question is often:&lt;/p>
+&lt;blockquote>
+&lt;p>Should I learn quantum programming?&lt;/p>&lt;/blockquote>
+&lt;p>That may not be the best question.&lt;/p>
+&lt;p>A better question is:&lt;/p>
+&lt;blockquote>
+&lt;p>&lt;strong>At which layer of the quantum-computing stack should I position myself?&lt;/strong>&lt;/p>&lt;/blockquote>
+&lt;p>And a still better career question is:&lt;/p>
+&lt;blockquote>
+&lt;p>&lt;strong>After 5, 15, or 25 years already spent in technology, where in the quantum stack can I add new knowledge so that my existing experience becomes an advantage a newcomer cannot quickly match?&lt;/strong>&lt;/p>&lt;/blockquote>
+&lt;p>This distinction matters.&lt;/p>
+&lt;p>A software engineer with five years of experience, an architect with fifteen, and a technology professional with twenty-five should &lt;strong>not follow the same quantum-career roadmap&lt;/strong>.&lt;/p></description></item></channel></rss>

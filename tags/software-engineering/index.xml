@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Software Engineering on dasarpAI</title><link>https://dasarpai.github.io/tags/software-engineering/</link><description>Recent content in Software Engineering on dasarpAI</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>hari@dasarpai.com (Dr. Hari Thapliyaal)</managingEditor><webMaster>hari@dasarpai.com (Dr. Hari Thapliyaal)</webMaster><copyright>© 2026 Dr. Hari Thapliyaal</copyright><lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://dasarpai.github.io/tags/software-engineering/index.xml" rel="self" type="application/rss+xml"/><item><title>AI Models Are Getting Better. Is Your AI Product Getting Better Too?</title><link>https://dasarpai.github.io/dsblog/ai-models-getting-better-is-your-product/</link><pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/ai-models-getting-better-is-your-product/</guid><description>&lt;p>
+&lt;figure>
+&lt;img class="my-0 rounded-md" loading="lazy" src="https://dasarpai.github.io/assets/images/dspost/dsp6323-ai-models-getting-better-is-your-product.jpg" alt="AI Models Are Getting Better" />
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">AI Models Are Getting Better. Is Your AI Product Getting Better Too?
+&lt;div id="ai-models-are-getting-better-is-your-ai-product-getting-better-too" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#ai-models-are-getting-better-is-your-ai-product-getting-better-too" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>A new model can make last year&amp;rsquo;s AI product slow, costly, and less accurate even when every test still passes. That risk is Intelligence Maintenance.&lt;/p>
+&lt;p>This article is summary from the Chapter 29 of the book &lt;a href="https://dasarpai.github.io/projects/building-enterprise-ai-document-processing-system/">Building Enterprise AI Document Processing System&lt;/a>. The Kindle edition is on &lt;a href="https://www.amazon.in/dp/B0GHZN6BS7?th=1" target="_blank">Amazon India&lt;/a>.&lt;/p>
+&lt;p>Every few weeks a new AI model appears. One model reasons better. Another writes code better. Another reads a much longer input. Another does the same job at a lower price.&lt;/p>
+&lt;p>Teams share the scores. They try the new model. They talk about how fast the field is moving.&lt;/p>
+&lt;p>Product managers, architects, engineering heads, and business owners need a second question.&lt;/p>
+&lt;p>&lt;strong>If the models in the market improve every month, at what rate is the intelligence of our product improving?&lt;/strong>&lt;/p>
+&lt;p>This question matters for new developers and for experienced developers. A new developer often treats a model change as a one-line config edit. An experienced developer often treats a quiet product as a healthy product. Both views miss the same fact: in an AI product, a large part of the decision-making can go stale while the code, the servers, and the test suite stay the same.&lt;/p>
+&lt;h2 class="relative group">What you will learn in this article
+&lt;div id="what-you-will-learn-in-this-article" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-you-will-learn-in-this-article" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>When you finish reading, you should be able to do the following.&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>See silent obsolescence&lt;/strong> — a product can fall behind even when no bug was added and every test still passes (&lt;a href="#s1">§1&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Name Intelligence Maintenance&lt;/strong> — the work of keeping the AI capability in a product current (&lt;a href="#s2">§2&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Separate a model swap from a product improvement&lt;/strong> — a new model can fix some cases and break others (&lt;a href="#s3">§3&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Judge &amp;ldquo;better&amp;rdquo; with business cost&lt;/strong> — accuracy, time, price, human review, and error cost together (&lt;a href="#s4">§4&lt;/a>–&lt;a href="#s5">§5&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Build a golden dataset&lt;/strong> — keep the hard cases your team already solved (&lt;a href="#s6">§6&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Match the tool to the job&lt;/strong> — use the cheapest reliable method for each step (&lt;a href="#s7">§7&lt;/a>–&lt;a href="#s8">§8&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Upgrade on evidence&lt;/strong> — evaluate often, adopt when the business gain is clear, and keep a rollback path (&lt;a href="#s9">§9&lt;/a>–&lt;a href="#s11">§11&lt;/a>).&lt;/li>
+&lt;/ul>
+&lt;p>&lt;a href="#s12">§12&lt;/a> restates these outcomes in a short checklist.&lt;/p></description></item><item><title>Quantum Computing Careers: Where Should a Software Professional Enter — Hardware, Systems, Algorithms, or Applications?</title><link>https://dasarpai.github.io/qcblog/quantum-computing-careers/</link><pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/qcblog/quantum-computing-careers/</guid><description>&lt;p>
+&lt;figure>
+&lt;img class="my-0 rounded-md" loading="lazy" src="https://dasarpai.github.io/assets/images/qcblog/1520-quantum-computing-careers.jpg" alt="Quantum Computing Careers" />
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Quantum Computing Careers: Where Should a Software Professional Enter — Hardware, Systems, Algorithms, or Applications?
+&lt;div id="quantum-computing-careers-where-should-a-software-professional-enter--hardware-systems-algorithms-or-applications" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#quantum-computing-careers-where-should-a-software-professional-enter--hardware-systems-algorithms-or-applications" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">The useful question is not &amp;ldquo;Should I learn Qiskit?&amp;rdquo; It is &amp;ldquo;Where does my existing experience become hard to copy?&amp;rdquo;
+&lt;div id="the-useful-question-is-not-should-i-learn-qiskit-it-is-where-does-my-existing-experience-become-hard-to-copy" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#the-useful-question-is-not-should-i-learn-qiskit-it-is-where-does-my-existing-experience-become-hard-to-copy" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>&lt;strong>Part 22 of the &lt;em>Learning Quantum Physics&lt;/em> series.&lt;/strong>&lt;/p>
+&lt;p>A software professional does not have to start by building the hardware. Enter the layer where the years you already have still count.&lt;/p>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Years in software&lt;/th>
+&lt;th>Stronger entry&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>About 5&lt;/td>
+&lt;td>Quantum software: circuits, an SDK, and production engineering&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>About 15&lt;/td>
+&lt;td>Architecture: where a quantum processor sits inside a classical system&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>About 25&lt;/td>
+&lt;td>Learn down the stack far enough to judge the system. Do not restart as a junior programmer.&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;p>When people think about a career in quantum computing, the first question is often:&lt;/p>
+&lt;blockquote>
+&lt;p>Should I learn quantum programming?&lt;/p>&lt;/blockquote>
+&lt;p>That may not be the best question.&lt;/p>
+&lt;p>A better question is:&lt;/p>
+&lt;blockquote>
+&lt;p>&lt;strong>At which layer of the quantum-computing stack should I position myself?&lt;/strong>&lt;/p>&lt;/blockquote>
+&lt;p>And a still better career question is:&lt;/p>
+&lt;blockquote>
+&lt;p>&lt;strong>After 5, 15, or 25 years already spent in technology, where in the quantum stack can I add new knowledge so that my existing experience becomes an advantage a newcomer cannot quickly match?&lt;/strong>&lt;/p>&lt;/blockquote>
+&lt;p>This distinction matters.&lt;/p>
+&lt;p>A software engineer with five years of experience, an architect with fifteen, and a technology professional with twenty-five should &lt;strong>not follow the same quantum-career roadmap&lt;/strong>.&lt;/p></description></item><item><title>Beyond AI Coding: How AI is Becoming a Knowledge Compiler for Software Engineering</title><link>https://dasarpai.github.io/dsblog/ai-knowledge-compiler-software-engineering/</link><pubDate>Sat, 18 Jul 2026 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/ai-knowledge-compiler-software-engineering/</guid><description>&lt;p>
+&lt;figure>
+&lt;img class="my-0 rounded-md" loading="lazy" src="https://dasarpai.github.io/assets/images/dspost/dsp6309-ai-knowledge-compiler-software-engineering.jpg" alt="Beyond AI Coding: How AI is Becoming a Knowledge Compiler for Software Engineering" />
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Beyond AI Coding: How AI is Becoming a Knowledge Compiler for Software Engineering
+&lt;div id="beyond-ai-coding-how-ai-is-becoming-a-knowledge-compiler-for-software-engineering" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#beyond-ai-coding-how-ai-is-becoming-a-knowledge-compiler-for-software-engineering" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>For the last few years, the software industry has been discussing Artificial Intelligence from two perspectives.&lt;/p>
+&lt;p>The first is &lt;strong>building software that uses AI&lt;/strong>. Chatbots, recommendation engines, fraud detection systems, document understanding platforms, autonomous agents, and countless other applications rely on machine learning or large language models to perform work during production.&lt;/p></description></item><item><title>The Complete Ecosystem of Software Development</title><link>https://dasarpai.github.io/dsblog/the-complete-ecosystem-of-software-development/</link><pubDate>Thu, 02 Jan 2025 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/the-complete-ecosystem-of-software-development/</guid><description>&lt;p>
+&lt;figure>
+&lt;img class="my-0 rounded-md" loading="lazy" src="https://dasarpai.github.io/assets/images/dspost/dsp6196-the-complete-ecosystem-of-software-development.jpg" alt="The Complete Ecosystem of Software Development" />
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">The Complete Ecosystem of Software Development
+&lt;div id="the-complete-ecosystem-of-software-development" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#the-complete-ecosystem-of-software-development" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>Software processes are a fascinating area because they encapsulate not just the technical aspects but also the collaborative, creative, and even philosophical dimensions of how we build and deliver software. The discussion touches on everything from the foundational coding practices to advanced topics like sustainability, emerging technologies, and human dynamics within development teams. The list of processes, subprocesses, and tools makes sense for those who have been in the software development and maintenance business for quite some time. Even with decades of experience, you will find this list interesting to read, showing how far we have come from the early 80&amp;rsquo;s or 90&amp;rsquo;s software development.&lt;/p></description></item><item><title>ML Model Development Framework</title><link>https://dasarpai.github.io/dsblog/ml-model-development-framework/</link><pubDate>Sat, 02 Sep 2023 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/ml-model-development-framework/</guid><description>&lt;p>
+&lt;figure>
+&lt;img class="my-0 rounded-md" loading="lazy" src="https://dasarpai.github.io/assets/images/dspost/dsp6096-ML-Model-Development-Framework.jpg" alt="ML Model Development Framework" />
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">ML Model Development Framework &amp;amp; Model Repositories
+&lt;div id="ml-model-development-framework--model-repositories" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#ml-model-development-framework--model-repositories" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">Introduction
+&lt;div id="introduction" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#introduction" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>There are hundreds of &lt;a href="https://dasarpai.github.io/dsblog/nlp-tasks">machine learning tasks&lt;/a>. To do these tasks there are &lt;a href="https://dasarpai.github.io/dsblog/Type-of-Databases">thousands of datasets&lt;/a> created by individuals, governments, and corporations. We need to develop AI models using these datasets. There are thousands of models &lt;a href="dsblog/ML-Model-Repository-from-Pinto0309">1&lt;/a>, &lt;a href="https://dasarpai.github.io/dsblog/paperwithcode-resources">2&lt;/a>, &lt;a href="https://dasarpai.github.io/dsblog/What-Are-Transformers-in-AI">3&lt;/a> and many model development frameworks. It is practically mind-blowing to track this whole body of work and understand all this work in its entirety. But if you dive deeper into the following frameworks you will get a fair idea about the overall direction of the work. These frameworks are used to maintain pre-trained model repositories and download pre-trained models. You can develop your own finetuned model using those pre-trained models.&lt;/p></description></item></channel></rss>
