@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Interference on dasarpAI</title><link>https://dasarpai.github.io/tags/interference/</link><description>Recent content in Interference on dasarpAI</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>hari@dasarpai.com (Dr. Hari Thapliyaal)</managingEditor><webMaster>hari@dasarpai.com (Dr. Hari Thapliyaal)</webMaster><copyright>© 2027 Dr. Hari Thapliyaal</copyright><lastBuildDate>Fri, 01 Jan 2027 00:00:00 +0000</lastBuildDate><atom:link href="https://dasarpai.github.io/tags/interference/index.xml" rel="self" type="application/rss+xml"/><item><title>How Phase Kickback Turns a Boolean Function into a Quantum Signal</title><link>https://dasarpai.github.io/qcblog/how-phase-kickback-turns-a-boolean-function-into-a-quantum-signal/</link><pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/qcblog/how-phase-kickback-turns-a-boolean-function-into-a-quantum-signal/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/qcblog/1544-how-phase-kickback-turns-a-boolean-function-into-a-quantum-signal_hu_45ff82673671f383.jpg 330w,
+/images/qcblog/1544-how-phase-kickback-turns-a-boolean-function-into-a-quantum-signal_hu_eeed652defcf5b9c.jpg 660w,
+/images/qcblog/1544-how-phase-kickback-turns-a-boolean-function-into-a-quantum-signal_hu_f70d55daa2155352.jpg 1024w,
+/images/qcblog/1544-how-phase-kickback-turns-a-boolean-function-into-a-quantum-signal_hu_dbcd08639cb95dd6.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/qcblog/1544-how-phase-kickback-turns-a-boolean-function-into-a-quantum-signal_hu_dbcd08639cb95dd6.jpg"
+src="https://dasarpai.github.io/images/qcblog/1544-how-phase-kickback-turns-a-boolean-function-into-a-quantum-signal_hu_eeed652defcf5b9c.jpg"
+alt="How Phase Kickback Turns a Boolean Function into a Quantum Signal"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">How Phase Kickback Turns a Boolean Function into a Quantum Signal
+&lt;div id="how-phase-kickback-turns-a-boolean-function-into-a-quantum-signal" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#how-phase-kickback-turns-a-boolean-function-into-a-quantum-signal" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>&lt;strong>Part 45 of the &lt;em>Learning Quantum Physics&lt;/em> series.&lt;/strong> Continues from &lt;a href="https://dasarpai.github.io/qcblog/how-to-read-a-quantum-state-vector">Part 44 — How to Read a Quantum State Vector&lt;/a>.&lt;/p>
+&lt;p>A controlled-NOT gate has a simple rule. If the first bit is 1, flip the second bit. Leave the first bit alone.&lt;/p>
+&lt;p>Now try this experiment. Put a Hadamard gate on the first qubit, apply controlled-NOT, then put another Hadamard on the first qubit. Measure only that first qubit.&lt;/p>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-text" data-lang="text">&lt;span class="line">&lt;span class="cl">control |0⟩ ── H ── ● ── H ── measure
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> │
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">target |t⟩ ─────── ⊕ ───────────────
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>Change only the preparation of the &lt;strong>unmeasured&lt;/strong> qubit. The measured qubit can then come out 0 every time, 1 every time, or with equal chance of 0 and 1.&lt;/p>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Target preparation&lt;/th>
+&lt;th style="text-align: right">Probability of measuring 1 on the control&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>$\lvert +\rangle$&lt;/td>
+&lt;td style="text-align: right">0&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>$\lvert -\rangle$&lt;/td>
+&lt;td style="text-align: right">1&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>$\lvert 0\rangle$&lt;/td>
+&lt;td style="text-align: right">1/2&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;p>The target has a decisive effect on a wire that the gate leaves with the same 0 or 1 label. How?&lt;/p>
+&lt;p>The answer connects two questions that come up throughout quantum computing. How do we read a phase that a measurement normally ignores? And how do we evaluate a classical function when a quantum gate must keep the input? The same two-qubit circuit answers both.&lt;/p>
+&lt;p>&lt;a href="https://dasarpai.github.io/qcblog/quantum-gates">Quantum Gates: Matrices, Mirrors, and Beam Splitters&lt;/a> writes CNOT, Hadamard, $Z$, and $S$. &lt;a href="https://dasarpai.github.io/qcblog/how-to-read-a-quantum-state-vector">How to Read a Quantum State Vector&lt;/a> writes the four amplitudes of two qubits.&lt;/p>
+&lt;h2 class="relative group">What you will learn in this article
+&lt;div id="what-you-will-learn-in-this-article" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-you-will-learn-in-this-article" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>When you finish reading, you should be able to do the following.&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>Read a hidden phase&lt;/strong> — put an eigenphase onto a control qubit, then turn that phase into a 0 or 1 reading (&lt;a href="#1-how-to-read-a-phase-you-cannot-see-directly">§1&lt;/a>–&lt;a href="#2-the-second-hadamard-makes-the-phase-visible">§2&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Keep the input while you evaluate $f$&lt;/strong> — write a Boolean function into a separate answer bit with XOR (&lt;a href="#3-how-to-evaluate-a-function-without-losing-the-input">§3&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Turn a bit flip into a sign&lt;/strong> — prepare the minus state, and convert a query oracle into a phase oracle (&lt;a href="#4-why-the-minus-state-turns-a-bit-flip-into-a-sign">§4&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Read a sign pattern&lt;/strong> — use one query to learn $f(0)\oplus f(1)$, and see what Deutsch–Jozsa can and cannot decide (&lt;a href="#5-what-does-a-sign-pattern-tell-us-about-a-function">§5&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Recognize the same pattern later&lt;/strong> — look at the step after the oracle in larger algorithms, and check a derivation before you trust it (&lt;a href="#6-how-to-recognize-the-pattern-in-a-larger-algorithm">§6&lt;/a>–&lt;a href="#7-how-to-check-a-derivation-before-trusting-it">§7&lt;/a>).&lt;/li>
+&lt;/ul>
+&lt;p>&lt;a href="#8-what-you-should-take-away">§8&lt;/a> restates these outcomes in a short checklist.&lt;/p></description></item></channel></rss>

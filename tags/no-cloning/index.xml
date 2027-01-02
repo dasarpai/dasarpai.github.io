@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>No-Cloning on dasarpAI</title><link>https://dasarpai.github.io/tags/no-cloning/</link><description>Recent content in No-Cloning on dasarpAI</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>hari@dasarpai.com (Dr. Hari Thapliyaal)</managingEditor><webMaster>hari@dasarpai.com (Dr. Hari Thapliyaal)</webMaster><copyright>© 2027 Dr. Hari Thapliyaal</copyright><lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://dasarpai.github.io/tags/no-cloning/index.xml" rel="self" type="application/rss+xml"/><item><title>An Unknown Quantum State Cannot Be Cloned</title><link>https://dasarpai.github.io/qcblog/unknown-quantum-state-cannot-be-cloned/</link><pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/qcblog/unknown-quantum-state-cannot-be-cloned/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/qcblog/1540-unknown-quantum-state-cannot-be-cloned_hu_d3a1240f704ea93f.jpg 330w,
+/images/qcblog/1540-unknown-quantum-state-cannot-be-cloned_hu_ad569de3a2ed23f2.jpg 660w,
+/images/qcblog/1540-unknown-quantum-state-cannot-be-cloned_hu_d330312876c8b827.jpg 1024w,
+/images/qcblog/1540-unknown-quantum-state-cannot-be-cloned_hu_cabd263d27d76542.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/qcblog/1540-unknown-quantum-state-cannot-be-cloned_hu_cabd263d27d76542.jpg"
+src="https://dasarpai.github.io/images/qcblog/1540-unknown-quantum-state-cannot-be-cloned_hu_ad569de3a2ed23f2.jpg"
+alt="An Unknown Quantum State Cannot Be Cloned"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">An Unknown Quantum State Cannot Be Cloned
+&lt;div id="an-unknown-quantum-state-cannot-be-cloned" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#an-unknown-quantum-state-cannot-be-cloned" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>&lt;strong>Part 42 of the &lt;em>Learning Quantum Physics&lt;/em> series.&lt;/strong> Continues from &lt;a href="https://dasarpai.github.io/qcblog/hilbert-space-function-as-vector">Part 41 — Hilbert Space: How Can an Entire Function Become a Single Vector?&lt;/a>.&lt;/p>
+&lt;p>A classical bit is a name for a voltage range. A machine can read that name and write the same name onto a second wire. A quantum state is a vector of amplitudes. An unknown quantum state cannot be copied onto a second qubit with perfect fidelity.&lt;/p>
+&lt;p>That rule is the &lt;strong>no-cloning theorem&lt;/strong>. This article states the rule, proves it, and then shows the business jobs that use it: quantum key distribution, teleportation, unforgeable tokens, and error correction.&lt;/p>
+&lt;p>Read &lt;a href="https://dasarpai.github.io/qcblog/how-many-numbers-does-a-qubit-need">How Many Numbers Does a Qubit Need?&lt;/a> for the qubit as a vector of length 1. Read &lt;a href="https://dasarpai.github.io/qcblog/quantum-states-explained">How Many Ways Can We Write a Quantum State?&lt;/a> for the state vector. Read &lt;a href="https://dasarpai.github.io/qcblog/dirac-notation-bras-kets-and-products">Dirac Notation: How to Read Bras, Kets, and Products&lt;/a> for kets and inner products.&lt;/p>
+&lt;h2 class="relative group">What you will learn in this article
+&lt;div id="what-you-will-learn-in-this-article" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-you-will-learn-in-this-article" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>When you finish reading, you should be able to do the following.&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>Separate a classical copy from a quantum clone&lt;/strong> — a known recipe can be run twice; an unknown physical state is a different object (&lt;a href="#1-a-classical-bit-can-be-copied">§1&lt;/a>–&lt;a href="#2-known-state-and-unknown-state">§2&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>State the theorem&lt;/strong> — no machine copies every unknown state $|\psi\rangle$ onto two qubits (&lt;a href="#3-the-no-cloning-theorem">§3&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Prove it with linearity&lt;/strong> — a copier that works for $|0\rangle$ and $|1\rangle$ fails on $|+\rangle$ (&lt;a href="#4-proof-by-linearity">§4&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Prove it with overlaps&lt;/strong> — perfect cloning would force every inner product to equal its own square (&lt;a href="#5-proof-by-inner-products">§5&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Name the allowed jobs&lt;/strong> — prepare a known state again, copy orthogonal states, copy a classical measurement result, and make an imperfect approximate copy (&lt;a href="#6-what-the-theorem-allows">§6&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Tie the rule to communication&lt;/strong> — QKD uses unknown states that a listener cannot clone (&lt;a href="#7-quantum-communication-and-key-distribution">§7&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Read teleportation as a move&lt;/strong> — the state arrives at Bob, and Alice’s original is gone (&lt;a href="#8-teleportation-moves-the-state">§8&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Name two further uses&lt;/strong> — quantum tokens and error correction without classical copy-and-vote (&lt;a href="#9-tokens-repeaters-and-error-correction">§9&lt;/a>).&lt;/li>
+&lt;/ul>
+&lt;p>&lt;a href="#10-what-you-should-take-away">§10&lt;/a> restates these outcomes in a short checklist.&lt;/p></description></item></channel></rss>

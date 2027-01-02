@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Quantum Gates on dasarpAI</title><link>https://dasarpai.github.io/tags/quantum-gates/</link><description>Recent content in Quantum Gates on dasarpAI</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>hari@dasarpai.com (Dr. Hari Thapliyaal)</managingEditor><webMaster>hari@dasarpai.com (Dr. Hari Thapliyaal)</webMaster><copyright>© 2027 Dr. Hari Thapliyaal</copyright><lastBuildDate>Fri, 01 Jan 2027 00:00:00 +0000</lastBuildDate><atom:link href="https://dasarpai.github.io/tags/quantum-gates/index.xml" rel="self" type="application/rss+xml"/><item><title>How Phase Kickback Turns a Boolean Function into a Quantum Signal</title><link>https://dasarpai.github.io/qcblog/how-phase-kickback-turns-a-boolean-function-into-a-quantum-signal/</link><pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/qcblog/how-phase-kickback-turns-a-boolean-function-into-a-quantum-signal/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/qcblog/1544-how-phase-kickback-turns-a-boolean-function-into-a-quantum-signal_hu_45ff82673671f383.jpg 330w,
+/images/qcblog/1544-how-phase-kickback-turns-a-boolean-function-into-a-quantum-signal_hu_eeed652defcf5b9c.jpg 660w,
+/images/qcblog/1544-how-phase-kickback-turns-a-boolean-function-into-a-quantum-signal_hu_f70d55daa2155352.jpg 1024w,
+/images/qcblog/1544-how-phase-kickback-turns-a-boolean-function-into-a-quantum-signal_hu_dbcd08639cb95dd6.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/qcblog/1544-how-phase-kickback-turns-a-boolean-function-into-a-quantum-signal_hu_dbcd08639cb95dd6.jpg"
+src="https://dasarpai.github.io/images/qcblog/1544-how-phase-kickback-turns-a-boolean-function-into-a-quantum-signal_hu_eeed652defcf5b9c.jpg"
+alt="How Phase Kickback Turns a Boolean Function into a Quantum Signal"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">How Phase Kickback Turns a Boolean Function into a Quantum Signal
+&lt;div id="how-phase-kickback-turns-a-boolean-function-into-a-quantum-signal" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#how-phase-kickback-turns-a-boolean-function-into-a-quantum-signal" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>&lt;strong>Part 45 of the &lt;em>Learning Quantum Physics&lt;/em> series.&lt;/strong> Continues from &lt;a href="https://dasarpai.github.io/qcblog/how-to-read-a-quantum-state-vector">Part 44 — How to Read a Quantum State Vector&lt;/a>.&lt;/p>
+&lt;p>A controlled-NOT gate has a simple rule. If the first bit is 1, flip the second bit. Leave the first bit alone.&lt;/p>
+&lt;p>Now try this experiment. Put a Hadamard gate on the first qubit, apply controlled-NOT, then put another Hadamard on the first qubit. Measure only that first qubit.&lt;/p>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-text" data-lang="text">&lt;span class="line">&lt;span class="cl">control |0⟩ ── H ── ● ── H ── measure
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> │
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">target |t⟩ ─────── ⊕ ───────────────
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>Change only the preparation of the &lt;strong>unmeasured&lt;/strong> qubit. The measured qubit can then come out 0 every time, 1 every time, or with equal chance of 0 and 1.&lt;/p>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Target preparation&lt;/th>
+&lt;th style="text-align: right">Probability of measuring 1 on the control&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>$\lvert +\rangle$&lt;/td>
+&lt;td style="text-align: right">0&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>$\lvert -\rangle$&lt;/td>
+&lt;td style="text-align: right">1&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>$\lvert 0\rangle$&lt;/td>
+&lt;td style="text-align: right">1/2&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;p>The target has a decisive effect on a wire that the gate leaves with the same 0 or 1 label. How?&lt;/p>
+&lt;p>The answer connects two questions that come up throughout quantum computing. How do we read a phase that a measurement normally ignores? And how do we evaluate a classical function when a quantum gate must keep the input? The same two-qubit circuit answers both.&lt;/p>
+&lt;p>&lt;a href="https://dasarpai.github.io/qcblog/quantum-gates">Quantum Gates: Matrices, Mirrors, and Beam Splitters&lt;/a> writes CNOT, Hadamard, $Z$, and $S$. &lt;a href="https://dasarpai.github.io/qcblog/how-to-read-a-quantum-state-vector">How to Read a Quantum State Vector&lt;/a> writes the four amplitudes of two qubits.&lt;/p>
+&lt;h2 class="relative group">What you will learn in this article
+&lt;div id="what-you-will-learn-in-this-article" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-you-will-learn-in-this-article" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>When you finish reading, you should be able to do the following.&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>Read a hidden phase&lt;/strong> — put an eigenphase onto a control qubit, then turn that phase into a 0 or 1 reading (&lt;a href="#1-how-to-read-a-phase-you-cannot-see-directly">§1&lt;/a>–&lt;a href="#2-the-second-hadamard-makes-the-phase-visible">§2&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Keep the input while you evaluate $f$&lt;/strong> — write a Boolean function into a separate answer bit with XOR (&lt;a href="#3-how-to-evaluate-a-function-without-losing-the-input">§3&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Turn a bit flip into a sign&lt;/strong> — prepare the minus state, and convert a query oracle into a phase oracle (&lt;a href="#4-why-the-minus-state-turns-a-bit-flip-into-a-sign">§4&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Read a sign pattern&lt;/strong> — use one query to learn $f(0)\oplus f(1)$, and see what Deutsch–Jozsa can and cannot decide (&lt;a href="#5-what-does-a-sign-pattern-tell-us-about-a-function">§5&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Recognize the same pattern later&lt;/strong> — look at the step after the oracle in larger algorithms, and check a derivation before you trust it (&lt;a href="#6-how-to-recognize-the-pattern-in-a-larger-algorithm">§6&lt;/a>–&lt;a href="#7-how-to-check-a-derivation-before-trusting-it">§7&lt;/a>).&lt;/li>
+&lt;/ul>
+&lt;p>&lt;a href="#8-what-you-should-take-away">§8&lt;/a> restates these outcomes in a short checklist.&lt;/p></description></item><item><title>How Three Discrete Gates Can Approximate Any Multi-Qubit Quantum Circuit</title><link>https://dasarpai.github.io/qcblog/how-three-discrete-gates-can-approximate-any-multi-qubit-quantum-circuit/</link><pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/qcblog/how-three-discrete-gates-can-approximate-any-multi-qubit-quantum-circuit/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/qcblog/1546-how-three-discrete-gates-can-approximate-any-multi-qubit-quantum-circuit_hu_bb471e5ee5cf9904.jpg 330w,
+/images/qcblog/1546-how-three-discrete-gates-can-approximate-any-multi-qubit-quantum-circuit_hu_9ffdeb5fa02efe7b.jpg 660w,
+/images/qcblog/1546-how-three-discrete-gates-can-approximate-any-multi-qubit-quantum-circuit_hu_84107f86eb9aa8d8.jpg 1024w,
+/images/qcblog/1546-how-three-discrete-gates-can-approximate-any-multi-qubit-quantum-circuit_hu_c5f452ca593160c9.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/qcblog/1546-how-three-discrete-gates-can-approximate-any-multi-qubit-quantum-circuit_hu_c5f452ca593160c9.jpg"
+src="https://dasarpai.github.io/images/qcblog/1546-how-three-discrete-gates-can-approximate-any-multi-qubit-quantum-circuit_hu_9ffdeb5fa02efe7b.jpg"
+alt="How Three Discrete Gates Can Approximate Any Multi-Qubit Quantum Circuit"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">How Three Discrete Gates Can Approximate Any Multi-Qubit Quantum Circuit
+&lt;div id="how-three-discrete-gates-can-approximate-any-multi-qubit-quantum-circuit" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#how-three-discrete-gates-can-approximate-any-multi-qubit-quantum-circuit" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>&lt;strong>Part 47 of the &lt;em>Learning Quantum Physics&lt;/em> series.&lt;/strong> Continues from &lt;a href="https://dasarpai.github.io/qcblog/what-is-a-unitary-operator">Part 46 — What Is a Unitary Operator?&lt;/a>.&lt;/p>
+&lt;p>A single qubit can turn through any angle. The angle might be 45 degrees, 17 degrees, or a number with more digits than a person can write. A quantum computer still uses a short list of named gates. One of those gates turns the qubit by exactly 45 degrees. The other two named gates in this article are the Hadamard gate and a controlled bit flip.&lt;/p>
+&lt;p>The method is to change the axis of rotation between turns. With the right sequence of Hadamard ($H$) and phase ($T$) gates, a compiler can approximate any single-qubit rotation. &lt;em>(A compiler is the program that rewrites a desired circuit as a sequence of the gates the machine actually has.)&lt;/em> A controlled-NOT gate (CNOT) connects those rotations across qubits. Together, &lt;strong>${H,T,\mathrm{CNOT}}$ form a universal discrete gate set&lt;/strong>.&lt;/p>
+&lt;p>Replace the 45-degree $T$ gate with the 90-degree $S$ gate. The new kit can still create entanglement, move quantum information between qubits, and perform many of the operations used in quantum error correction. &lt;em>(Entanglement here means a joint state of two qubits that cannot be split into one state for each qubit.)&lt;/em> The kit is no longer universal.&lt;/p>
+&lt;p>This article follows one pair of qubits through a circuit. First it tracks the state. Then it tracks what happens to errors. A universal gate set can still leave a circuit far too long to run.&lt;/p>
+&lt;p>&lt;a href="https://dasarpai.github.io/qcblog/what-is-a-unitary-operator">What Is a Unitary Operator?&lt;/a> already named ${H,T,\mathrm{CNOT}}$ as a universal kit, and named ${H,S,\mathrm{CNOT}}$ as a kit that is not universal. This article shows why those two claims hold, and why universality does not make every circuit short.&lt;/p>
+&lt;h2 class="relative group">What you will learn in this article
+&lt;div id="what-you-will-learn-in-this-article" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-you-will-learn-in-this-article" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>When you finish reading, you should be able to do the following.&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>Name a discrete gate set&lt;/strong> — a finite list of fixed operations, and the four gates $H$, $S$, $T$, and CNOT (&lt;a href="#1-what-discrete-means-here">§1&lt;/a>–&lt;a href="#2-four-gates">§2&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Read a Bell pair two ways&lt;/strong> — matching computational-basis bits, matching $X$-basis bits, and the two stabilizers $ZZ$ and $XX$ (&lt;a href="#3-a-bell-pair-gives-two-ways-to-read-a-circuit">§3&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Move a Pauli error through CNOT&lt;/strong> — $X$ spreads from control to target, and $Z$ spreads from target to control (&lt;a href="#4-six-rules-for-moving-pauli-errors-through-cnot">§4&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Track a Clifford circuit&lt;/strong> — update each stabilizer as one Pauli string, and see why a classical computer can follow that circuit (&lt;a href="#5-why-clifford-circuits-are-easy-to-track">§5&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>See what $T$ changes&lt;/strong> — $T$ leaves the Clifford group, and $H$ with $T$ still reaches every one-qubit rotation (&lt;a href="#6-what-changes-when-we-add-t">§6&lt;/a>–&lt;a href="#7-how-fixed-angles-reach-arbitrary-rotations">§7&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Separate exact gates from approximation&lt;/strong> — two-level decomposition, a per-gate error budget, and the exponential cost of a generic unitary (&lt;a href="#8-where-exact-decomposition-ends-and-approximation-begins">§8&lt;/a>–&lt;a href="#11-what-to-count-in-a-real-circuit">§11&lt;/a>).&lt;/li>
+&lt;/ul>
+&lt;p>&lt;a href="#12-what-you-should-take-away">§12&lt;/a> restates these outcomes in a short checklist.&lt;/p></description></item><item><title>What Is a Unitary Operator?</title><link>https://dasarpai.github.io/qcblog/what-is-a-unitary-operator/</link><pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/qcblog/what-is-a-unitary-operator/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/qcblog/1545-what-is-a-unitary-operator_hu_dd81e4b3b6917079.jpg 330w,
+/images/qcblog/1545-what-is-a-unitary-operator_hu_1f50f43c81ea5451.jpg 660w,
+/images/qcblog/1545-what-is-a-unitary-operator_hu_b5f9134b77ffd23.jpg 1024w,
+/images/qcblog/1545-what-is-a-unitary-operator_hu_e4f54a520de2f70b.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/qcblog/1545-what-is-a-unitary-operator_hu_e4f54a520de2f70b.jpg"
+src="https://dasarpai.github.io/images/qcblog/1545-what-is-a-unitary-operator_hu_1f50f43c81ea5451.jpg"
+alt="What Is a Unitary Operator?"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">What Is a Unitary Operator?
+&lt;div id="what-is-a-unitary-operator" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-is-a-unitary-operator" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>&lt;strong>Part 46 of the &lt;em>Learning Quantum Physics&lt;/em> series.&lt;/strong> Continues from &lt;a href="https://dasarpai.github.io/qcblog/how-phase-kickback-turns-a-boolean-function-into-a-quantum-signal">Part 45 — How Phase Kickback Turns a Boolean Function into a Quantum Signal&lt;/a>.&lt;/p>
+&lt;p>A unitary operator is a square matrix that keeps the length of every state column. Ideal quantum gates on a closed system are unitary operators. The test is short:&lt;/p>
+\[ U^{\dagger} U = U U^{\dagger} = I. \]&lt;p>$U$ is the matrix. $I$ is the identity matrix, which leaves every column unchanged. $U^{\dagger}$ is the &lt;strong>dagger&lt;/strong>, also called the conjugate transpose. &lt;a href="#2-what-the-dagger-does">§2&lt;/a> builds that dagger from two ordinary steps.&lt;/p>
+&lt;p>&lt;a href="https://dasarpai.github.io/qcblog/operators-in-quantum-mechanics">Operators in Quantum Mechanics&lt;/a> sorts a matrix into a gate, an observable, or a projector. &lt;a href="https://dasarpai.github.io/qcblog/quantum-gates">Quantum Gates: Matrices, Mirrors, and Beam Splitters&lt;/a> writes the named gate matrices. This article stays with the unitary test, the properties that follow from it, and the gates that pass it.&lt;/p>
+&lt;h2 class="relative group">What you will learn in this article
+&lt;div id="what-you-will-learn-in-this-article" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-you-will-learn-in-this-article" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>When you finish reading, you should be able to do the following.&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>Apply the unitary test&lt;/strong> — build the dagger, multiply $U^{\dagger} U$, and check that the product is $I$ (&lt;a href="#1-the-test-that-defines-a-unitary-operator">§1&lt;/a>–&lt;a href="#3-pauli-x-passes-the-test">§3&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>See what the test preserves&lt;/strong> — length, inner product, chance, and a way back to the original state (&lt;a href="#4-length-inner-product-and-chance">§4&lt;/a>–&lt;a href="#6-eigenvalues-sit-on-the-unit-circle">§6&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Separate two tests&lt;/strong> — unitary versus Hermitian, and the gates that pass both (&lt;a href="#7-unitary-and-hermitian-are-different-tests">§7&lt;/a>–&lt;a href="#8-when-a-gate-is-both">§8&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Read a gate catalog&lt;/strong> — named one-qubit, two-qubit, and three-qubit unitaries, and how many times each one returns the state (&lt;a href="#9-named-one-qubit-gates">§9&lt;/a>–&lt;a href="#12-how-many-times-until-the-state-returns">§12&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Count and build unitaries&lt;/strong> — the $4^n$ real parameters, a small universal kit, and the operations that fail the test (&lt;a href="#13-how-many-real-numbers-a-unitary-needs">§13&lt;/a>–&lt;a href="#16-a-hermitian-matrix-generates-a-unitary">§16&lt;/a>).&lt;/li>
+&lt;/ul>
+&lt;p>&lt;a href="#17-what-you-should-take-away">§17&lt;/a> restates these outcomes in a short checklist.&lt;/p></description></item><item><title>Quantum Computing 101: From Classical Control to Quantum Particles</title><link>https://dasarpai.github.io/qcblog/quantum-computing-101/</link><pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/qcblog/quantum-computing-101/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/qcblog/1542-quantum-computing-101_hu_7bc7799478519a8e.jpg 330w,
+/images/qcblog/1542-quantum-computing-101_hu_6d0bb02b9ff528d5.jpg 660w,
+/images/qcblog/1542-quantum-computing-101_hu_ad8768def2f01d6f.jpg 1024w,
+/images/qcblog/1542-quantum-computing-101_hu_82c98cde0c1fccb3.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/qcblog/1542-quantum-computing-101_hu_82c98cde0c1fccb3.jpg"
+src="https://dasarpai.github.io/images/qcblog/1542-quantum-computing-101_hu_6d0bb02b9ff528d5.jpg"
+alt="Quantum Computing 101: From Classical Control to Quantum Particles"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Quantum Computing 101: From Classical Control to Quantum Particles
+&lt;div id="quantum-computing-101-from-classical-control-to-quantum-particles" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#quantum-computing-101-from-classical-control-to-quantum-particles" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>&lt;strong>Part 43 of the &lt;em>Learning Quantum Physics&lt;/em> series.&lt;/strong> Start here if the words qubit, gate, and operator are new. Later articles in this series teach each piece in more depth.&lt;/p>
+&lt;p>Three jobs sit on this page. Classical machines control the physical world. Classical computers process information about that world. A quantum computer returns to nature, and works with quantum particles.&lt;/p>
+&lt;p>This article walks those three jobs in order. Then the later sections attach Dirac notation, operators, and the processes that quantum particles already follow.&lt;/p>
+&lt;h2 class="relative group">What you will learn in this article
+&lt;div id="what-you-will-learn-in-this-article" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-you-will-learn-in-this-article" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>When you finish reading, you should be able to do the following.&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>Separate three jobs&lt;/strong> — classical machines, classical computing, and quantum control plus quantum computing (&lt;a href="#1-three-jobs">§1&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Follow a classical machine&lt;/strong> — a physical object, a physical rule, a formula such as \(F = ma\), and a device that acts on the world (&lt;a href="#2-classical-machines-control-the-physical-world">§2&lt;/a>–&lt;a href="#3-classical-math-names-the-machine-action">§3&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Follow classical computing&lt;/strong> — bits as information, then a result that a person, a robot, or another device can use (&lt;a href="#4-classical-computing-works-on-information">§4&lt;/a>–&lt;a href="#5-a-classical-result-can-drive-the-next-action">§5&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Name a quantum carrier and one chosen property&lt;/strong> — spin, polarization, or energy, then the labels $|0\rangle$ and $|1\rangle$ (&lt;a href="#6-the-quantum-world-returns-to-nature">§6&lt;/a>–&lt;a href="#7-a-qubit-is-one-chosen-property">§7&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Match a device to a change&lt;/strong> — a wave plate, a pulse, or a polarizer, and the new state after that action (&lt;a href="#8-quantum-devices-change-the-particle">§8&lt;/a>–&lt;a href="#11-a-gate-changes-a-measurement-asks">§11&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Read the first Dirac writings&lt;/strong> — a ket for the state, and an operator for the change (&lt;a href="#9-dirac-notation-writes-the-state">§9&lt;/a>–&lt;a href="#10-an-operator-is-the-math-name-of-the-change">§10&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Say why quantum computing needs both mechanics and computing&lt;/strong> — laboratory control of the particles, then information processing that uses the rules those particles already follow (&lt;a href="#12-nature-already-mixes-interferes-and-links">§12&lt;/a>–&lt;a href="#13-quantum-computing-needs-mechanics-and-computing-together">§13&lt;/a>).&lt;/li>
+&lt;/ul>
+&lt;p>&lt;a href="#15-what-you-should-take-away">§15&lt;/a> restates these outcomes in a short checklist.&lt;/p></description></item><item><title>CZ, Ising Coupling, SWAP, and iSWAP: Gates, Machines, and Industry Problems</title><link>https://dasarpai.github.io/qcblog/cz-ising-coupling-swap-and-iswap/</link><pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/qcblog/cz-ising-coupling-swap-and-iswap/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/qcblog/1536-cz-ising-coupling-swap-and-iswap_hu_864bbfff712adde0.jpg 330w,
+/images/qcblog/1536-cz-ising-coupling-swap-and-iswap_hu_77e2b1448477fe40.jpg 660w,
+/images/qcblog/1536-cz-ising-coupling-swap-and-iswap_hu_b8b646e357da6e4f.jpg 1024w,
+/images/qcblog/1536-cz-ising-coupling-swap-and-iswap_hu_339145d6efbfee4a.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/qcblog/1536-cz-ising-coupling-swap-and-iswap_hu_339145d6efbfee4a.jpg"
+src="https://dasarpai.github.io/images/qcblog/1536-cz-ising-coupling-swap-and-iswap_hu_77e2b1448477fe40.jpg"
+alt="CZ, Ising Coupling, SWAP, and iSWAP: Gates, Machines, and Industry Problems"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">CZ, Ising Coupling, SWAP, and iSWAP: Gates, Machines, and Industry Problems
+&lt;div id="cz-ising-coupling-swap-and-iswap-gates-machines-and-industry-problems" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#cz-ising-coupling-swap-and-iswap-gates-machines-and-industry-problems" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>&lt;strong>Part 38 of the &lt;em>Learning Quantum Physics&lt;/em> series.&lt;/strong> Continues from &lt;a href="https://dasarpai.github.io/qcblog/how-many-ways-can-we-write-a-quantum-gate">Part 37 — how many ways can we write a quantum gate?&lt;/a>.&lt;/p>
+&lt;p>CZ, Ising coupling, SWAP, and iSWAP each act on two qubits. A real problem uses many qubits and many copies of those steps.&lt;/p>
+&lt;p>&lt;a href="https://dasarpai.github.io/qcblog/quantum-gates">Quantum Gates&lt;/a> already gives the matrix of each named gate. This article teaches the working of these four gates, how a larger register uses them, which machine runs which gate well, and which industry problems those gates serve.&lt;/p>
+&lt;h2 class="relative group">What you will learn in this article
+&lt;div id="what-you-will-learn-in-this-article" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-you-will-learn-in-this-article" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>When you finish reading, you should be able to do the following.&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>Say what one step does&lt;/strong> — each of these gates acts on two qubits, and a larger circuit repeats that step (&lt;a href="#1-one-step-two-qubits-one-circuit-many-qubits">§1&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Follow CZ, Ising coupling, iSWAP, and SWAP&lt;/strong> — the action on the labels, and the same action on a larger register (&lt;a href="#3-cz-a-minus-sign-on-11">§3&lt;/a>–&lt;a href="#6-swap-exchange-two-qubits">§6&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Count the qubits a problem needs&lt;/strong> — the encoding sets the count (&lt;a href="#7-how-many-qubits-a-problem-uses">§7&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Know when to add a qubit, and what it costs&lt;/strong> — a larger encoding, then more labels, gates, SWAP steps, and error (&lt;a href="#8-when-to-add-a-qubit">§8&lt;/a>, &lt;a href="#9-what-the-extra-qubit-costs">§9&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Match a machine, an algorithm, and an industry problem&lt;/strong> — native gates, QAOA, chemistry, and four industry maps (&lt;a href="#10-which-hardware-runs-which-gate-well">§10&lt;/a>–&lt;a href="#12-industry-problems-that-use-these-gates">§12&lt;/a>).&lt;/li>
+&lt;/ul>
+&lt;p>&lt;a href="#14-what-you-should-take-away">§14&lt;/a> restates these outcomes in a short checklist.&lt;/p></description></item><item><title>How Many Ways Can We Write a Quantum Gate?</title><link>https://dasarpai.github.io/qcblog/how-many-ways-can-we-write-a-quantum-gate/</link><pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/qcblog/how-many-ways-can-we-write-a-quantum-gate/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/qcblog/1535-how-many-ways-can-we-write-a-quantum-gate_hu_89a753c8291da188.jpg 330w,
+/images/qcblog/1535-how-many-ways-can-we-write-a-quantum-gate_hu_28efdf47005ff3f7.jpg 660w,
+/images/qcblog/1535-how-many-ways-can-we-write-a-quantum-gate_hu_d29e5f81a0d0f405.jpg 1024w,
+/images/qcblog/1535-how-many-ways-can-we-write-a-quantum-gate_hu_7a2c54ee6533aa54.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/qcblog/1535-how-many-ways-can-we-write-a-quantum-gate_hu_7a2c54ee6533aa54.jpg"
+src="https://dasarpai.github.io/images/qcblog/1535-how-many-ways-can-we-write-a-quantum-gate_hu_28efdf47005ff3f7.jpg"
+alt="How Many Ways Can We Write a Quantum Gate?"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">How Many Ways Can We Write a Quantum Gate?
+&lt;div id="how-many-ways-can-we-write-a-quantum-gate" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#how-many-ways-can-we-write-a-quantum-gate" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>&lt;strong>Part 37 of the &lt;em>Learning Quantum Physics&lt;/em> series.&lt;/strong> Continues from &lt;a href="https://dasarpai.github.io/qcblog/demystifying-quantum-entanglement">Part 36 — quantum entanglement&lt;/a>.&lt;/p>
+&lt;p>A quantum gate is one rule. A list, a matrix, a circuit, a pulse, and a Pauli map are different writings of that same rule.&lt;/p>
+&lt;p>&lt;a href="https://dasarpai.github.io/qcblog/quantum-gates">Quantum Gates&lt;/a> gives the matrix of each named gate. &lt;a href="https://dasarpai.github.io/qcblog/quantum-states-explained">How Many Ways Can We Write a Quantum State?&lt;/a> does the matching job for the state. This article does that job for the gate.&lt;/p>
+&lt;h2 class="relative group">What you will learn in this article
+&lt;div id="what-you-will-learn-in-this-article" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-you-will-learn-in-this-article" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>When you finish reading, you should be able to do the following.&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>Say what stays the same&lt;/strong> — one rule, many writings, and a global phase (&lt;a href="#1-one-rule-many-writings">§1&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Write a gate as a list and as a matrix&lt;/strong> — the two writings used for every calculation (&lt;a href="#3-action-on-the-labels">§3&lt;/a>, &lt;a href="#4-the-matrix">§4&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Read a Dirac form&lt;/strong> — bras, kets, and projectors, including the controlled-gate pattern (&lt;a href="#5-dirac-form">§5&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Write a gate as a Pauli sum&lt;/strong> — every matrix is a sum of Pauli strings (&lt;a href="#6-a-sum-of-pauli-strings">§6&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Read a circuit and a pulse&lt;/strong> — named gates in order, and a Hamiltonian left on for a time (&lt;a href="#7-a-circuit">§7&lt;/a>, &lt;a href="#8-a-hamiltonian-and-a-time">§8&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Read a Pauli map&lt;/strong> — how a gate moves $X$, $Y$, and $Z$ (&lt;a href="#9-the-pauli-map">§9&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Pick a writing for the job&lt;/strong> — labels, matrix, circuit, pulse, or Pauli map (&lt;a href="#10-which-writing-to-use">§10&lt;/a>).&lt;/li>
+&lt;/ul>
+&lt;p>&lt;a href="#11-what-you-should-take-away">§11&lt;/a> restates these outcomes in a short checklist.&lt;/p></description></item></channel></rss>

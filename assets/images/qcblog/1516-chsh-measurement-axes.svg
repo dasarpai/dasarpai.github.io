@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" role="img" aria-labelledby="title desc">
+  <title id="title">CHSH measurement directions for Alice and Bob</title>
+  <desc id="desc">One circle shows Alice's axes a at 0 degrees and a-prime at 90 degrees, and Bob's axes b at 45 degrees and b-prime at minus 45 degrees. The 45 degree gap and the 135 degree gap are marked.</desc>
+  <rect width="800" height="640" rx="16" fill="#f4f7fb"/>
+  <text x="400" y="34" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#142033">Four measurement directions in one plane</text>
+  <text x="400" y="58" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#334155">The dot at the end of each colored ray is the +1 direction. The pale line is the rest of the same axis.</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0 0 L6 3 L0 6 Z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#142033">
+    <rect x="36" y="78" width="168" height="44" rx="8" fill="#dbeafe" stroke="#1d4e89"/>
+    <text x="120" y="105" text-anchor="middle">Alice: a or a'</text>
+    <rect x="316" y="78" width="168" height="44" rx="8" fill="#e2e8f0" stroke="#475569"/>
+    <text x="400" y="105" text-anchor="middle">Pair source</text>
+    <rect x="596" y="78" width="168" height="44" rx="8" fill="#d1fae5" stroke="#0f6e56"/>
+    <text x="680" y="105" text-anchor="middle">Bob: b or b'</text>
+    <path d="M316 100 H210" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M484 100 H590" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+  </g>
+
+  <g stroke="#cbd5e1" stroke-width="6" stroke-linecap="round">
+    <line x1="270" y1="350" x2="530" y2="350"/>
+    <line x1="400" y1="220" x2="400" y2="480"/>
+    <line x1="308" y1="442" x2="492" y2="258"/>
+    <line x1="308" y1="258" x2="492" y2="442"/>
+  </g>
+
+  <circle cx="400" cy="350" r="130" fill="none" stroke="#94a3b8" stroke-width="2"/>
+
+  <g fill="none" stroke-width="4" stroke-linecap="round">
+    <path d="M400 350 L530 350" stroke="#1d4e89"/>
+    <path d="M400 350 L400 220" stroke="#1d4e89"/>
+    <path d="M400 350 L492 258" stroke="#0f6e56"/>
+    <path d="M400 350 L492 442" stroke="#0f6e56"/>
+  </g>
+
+  <path d="M478 350 A 78 78 0 0 0 455 295" fill="none" stroke="#b45309" stroke-width="3"/>
+  <path d="M400 250 A 100 100 0 0 1 471 421" fill="none" stroke="#9f1239" stroke-width="3"/>
+
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700">
+    <text x="438" y="334" fill="#b45309">45</text>
+    <text x="522" y="378" fill="#9f1239">135 deg</text>
+  </g>
+
+  <g>
+    <circle cx="530" cy="350" r="6" fill="#1d4e89"/>
+    <circle cx="400" cy="220" r="6" fill="#1d4e89"/>
+    <circle cx="492" cy="258" r="6" fill="#0f6e56"/>
+    <circle cx="492" cy="442" r="6" fill="#0f6e56"/>
+    <circle cx="400" cy="350" r="4" fill="#142033"/>
+  </g>
+
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#142033">
+    <text x="548" y="338" font-weight="700">a</text>
+    <text x="548" y="356">x = 0, 0 deg</text>
+    <text x="400" y="200" text-anchor="middle" font-weight="700">a' , x = 1, 90 deg</text>
+    <text x="512" y="236" font-weight="700">b</text>
+    <text x="512" y="254">y = 0, 45 deg</text>
+    <text x="512" y="470" font-weight="700">b'</text>
+    <text x="512" y="488">y = 1, -45 deg</text>
+  </g>
+
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#142033">
+    <rect x="48" y="528" width="14" height="14" rx="2" fill="#1d4e89"/>
+    <text x="70" y="540">Alice</text>
+    <rect x="130" y="528" width="14" height="14" rx="2" fill="#0f6e56"/>
+    <text x="152" y="540">Bob</text>
+    <rect x="210" y="534" width="22" height="4" fill="#b45309"/>
+    <text x="238" y="540">45 deg gap, E = +1/sqrt(2)</text>
+    <rect x="470" y="534" width="22" height="4" fill="#9f1239"/>
+    <text x="498" y="540">135 deg gap, E = -1/sqrt(2)</text>
+  </g>
+  <text x="400" y="590" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#334155">A polarizer lab writes these same four directions as 0 deg, 45 deg, 22.5 deg, and -22.5 deg.</text>
+  <text x="400" y="614" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#475569">0 deg points right. Angles increase counterclockwise.</text>
+</svg>

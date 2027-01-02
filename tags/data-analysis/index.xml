@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Data Analysis on dasarpAI</title><link>https://dasarpai.github.io/tags/data-analysis/</link><description>Recent content in Data Analysis on dasarpAI</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>hari@dasarpai.com (Dr. Hari Thapliyaal)</managingEditor><webMaster>hari@dasarpai.com (Dr. Hari Thapliyaal)</webMaster><copyright>© 2027 Dr. Hari Thapliyaal</copyright><lastBuildDate>Wed, 24 Jul 2024 00:00:00 +0000</lastBuildDate><atom:link href="https://dasarpai.github.io/tags/data-analysis/index.xml" rel="self" type="application/rss+xml"/><item><title>Dimensionality Reduction and Visualization</title><link>https://dasarpai.github.io/dsblog/dimensionality-reduction-and-visualization/</link><pubDate>Wed, 24 Jul 2024 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/dimensionality-reduction-and-visualization/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6126-Dimensionality-Reduction-and-Visualization_hu_60e82e49766c44b5.jpg 330w,
+/images/dspost/dsp6126-Dimensionality-Reduction-and-Visualization_hu_24c984eb9ba7018d.jpg 660w,
+/images/dspost/dsp6126-Dimensionality-Reduction-and-Visualization_hu_b3f48d0bdfadbae0.jpg 1024w,
+/images/dspost/dsp6126-Dimensionality-Reduction-and-Visualization_hu_d67d7aaa87432947.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6126-Dimensionality-Reduction-and-Visualization_hu_d67d7aaa87432947.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6126-Dimensionality-Reduction-and-Visualization_hu_24c984eb9ba7018d.jpg"
+alt="Dimensionality-Reduction-and-Visualization"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Dimensionality Reduction and Visualization
+&lt;div id="dimensionality-reduction-and-visualization" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#dimensionality-reduction-and-visualization" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">What are the popular methods of dimensionality reduction?
+&lt;div id="what-are-the-popular-methods-of-dimensionality-reduction" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-are-the-popular-methods-of-dimensionality-reduction" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>Dimensionality reduction is a crucial step in data preprocessing, particularly when dealing with high-dimensional datasets. It helps in reducing the number of features while retaining the essential information, improving computational efficiency, and facilitating data visualization. Here are some popular methods of dimensionality reduction:&lt;/p></description></item><item><title>Distances in Machine Learning</title><link>https://dasarpai.github.io/dsblog/distances-in-machine-learning/</link><pubDate>Sun, 27 Aug 2023 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/distances-in-machine-learning/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6093-Distances-in-Machine-Learning_hu_52af462fe153e20e.jpg 330w,
+/images/dspost/dsp6093-Distances-in-Machine-Learning_hu_1e84a4a3bb8fe8ab.jpg 660w,
+/images/dspost/dsp6093-Distances-in-Machine-Learning_hu_9db7b5c46ab1d0dc.jpg 1024w,
+/images/dspost/dsp6093-Distances-in-Machine-Learning_hu_abb717e602ac065b.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6093-Distances-in-Machine-Learning_hu_abb717e602ac065b.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6093-Distances-in-Machine-Learning_hu_1e84a4a3bb8fe8ab.jpg"
+alt="Distances in Machine Learning"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Distances in Machine Learning
+&lt;div id="distances-in-machine-learning" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#distances-in-machine-learning" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>Every sample, record, word, sentence, object, image etc in the Machine learning language is called vector. If we want to measure the similarity or dissimilarity between two data points then we need distance function.&lt;/p>
+&lt;p>Distance metrics play a crucial role in various machine learning algorithms, including clustering, classification, and anomaly detection. Different distance measures capture different types of relationships between data points.&lt;/p></description></item><item><title>Statistics Interview Question for Data Scientist</title><link>https://dasarpai.github.io/dsblog/statistics-interview-question-for-data-scientist/</link><pubDate>Fri, 06 Jan 2023 15:50:00 +0530</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/statistics-interview-question-for-data-scientist/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6025-Statistics-Interview-Question-for-Data-Scientist_hu_1ec0e6d9ae9adc53.jpg 330w,
+/images/dspost/dsp6025-Statistics-Interview-Question-for-Data-Scientist_hu_fa6f1c71d22f3e9d.jpg 660w,
+/images/dspost/dsp6025-Statistics-Interview-Question-for-Data-Scientist_hu_df770f6101ed8eef.jpg 1024w,
+/images/dspost/dsp6025-Statistics-Interview-Question-for-Data-Scientist_hu_158bfc1d99e73eca.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6025-Statistics-Interview-Question-for-Data-Scientist_hu_158bfc1d99e73eca.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6025-Statistics-Interview-Question-for-Data-Scientist_hu_fa6f1c71d22f3e9d.jpg"
+alt="Statistics Interview Question for Data Scientist"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Statistics Interview Question for Data Scientist
+&lt;div id="statistics-interview-question-for-data-scientist" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#statistics-interview-question-for-data-scientist" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;blockquote>
+&lt;p>In this question-answer blog, I will try to answer that every question starts with an example rather than a theory or definition (some unavoidable variation may be possible). I firmly believe if examples are clear, then a human mind is smart enough in generalizing, creating theories and definitions.&lt;/p></description></item><item><title>EDA &amp; Feature Engineering 101</title><link>https://dasarpai.github.io/dsblog/eda-feature-engineering-101/</link><pubDate>Mon, 24 Aug 2020 15:50:00 +0530</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/eda-feature-engineering-101/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6008-EDA101_hu_391c1df6d93d42d8.jpg 330w,
+/images/dspost/dsp6008-EDA101_hu_24ea3ac95e041eb8.jpg 660w,
+/images/dspost/dsp6008-EDA101_hu_7ed5890581f6f7c4.jpg 1024w,
+/images/dspost/dsp6008-EDA101_hu_7a0e47a704411c1e.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6008-EDA101_hu_7a0e47a704411c1e.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6008-EDA101_hu_24ea3ac95e041eb8.jpg"
+alt="EDA &amp;amp; Feature Engineering"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h2 class="relative group">What is EDA?
+&lt;div id="what-is-eda" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-is-eda" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>EDA means Exploratory Data Analysis. The purpose of data analysis is to explore. Exploration means try to understand what kind of data I have in my hand. Using EDA we try to get the answer to the following questions.&lt;/p></description></item></channel></rss>

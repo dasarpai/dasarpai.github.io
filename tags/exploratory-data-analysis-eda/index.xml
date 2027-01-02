@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Exploratory Data Analysis (EDA) on dasarpAI</title><link>https://dasarpai.github.io/tags/exploratory-data-analysis-eda/</link><description>Recent content in Exploratory Data Analysis (EDA) on dasarpAI</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>hari@dasarpai.com (Dr. Hari Thapliyaal)</managingEditor><webMaster>hari@dasarpai.com (Dr. Hari Thapliyaal)</webMaster><copyright>© 2027 Dr. Hari Thapliyaal</copyright><lastBuildDate>Mon, 24 Aug 2020 15:50:00 +0530</lastBuildDate><atom:link href="https://dasarpai.github.io/tags/exploratory-data-analysis-eda/index.xml" rel="self" type="application/rss+xml"/><item><title>EDA &amp; Feature Engineering 101</title><link>https://dasarpai.github.io/dsblog/eda-feature-engineering-101/</link><pubDate>Mon, 24 Aug 2020 15:50:00 +0530</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/eda-feature-engineering-101/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6008-EDA101_hu_391c1df6d93d42d8.jpg 330w,
+/images/dspost/dsp6008-EDA101_hu_24ea3ac95e041eb8.jpg 660w,
+/images/dspost/dsp6008-EDA101_hu_7ed5890581f6f7c4.jpg 1024w,
+/images/dspost/dsp6008-EDA101_hu_7a0e47a704411c1e.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6008-EDA101_hu_7a0e47a704411c1e.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6008-EDA101_hu_24ea3ac95e041eb8.jpg"
+alt="EDA &amp;amp; Feature Engineering"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h2 class="relative group">What is EDA?
+&lt;div id="what-is-eda" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-is-eda" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>EDA means Exploratory Data Analysis. The purpose of data analysis is to explore. Exploration means try to understand what kind of data I have in my hand. Using EDA we try to get the answer to the following questions.&lt;/p></description></item></channel></rss>

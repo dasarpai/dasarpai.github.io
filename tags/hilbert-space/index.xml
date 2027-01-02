@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Hilbert Space on dasarpAI</title><link>https://dasarpai.github.io/tags/hilbert-space/</link><description>Recent content in Hilbert Space on dasarpAI</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>hari@dasarpai.com (Dr. Hari Thapliyaal)</managingEditor><webMaster>hari@dasarpai.com (Dr. Hari Thapliyaal)</webMaster><copyright>© 2027 Dr. Hari Thapliyaal</copyright><lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://dasarpai.github.io/tags/hilbert-space/index.xml" rel="self" type="application/rss+xml"/><item><title>Hilbert Space: How Can an Entire Function Become a Single Vector?</title><link>https://dasarpai.github.io/qcblog/hilbert-space-function-as-vector/</link><pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/qcblog/hilbert-space-function-as-vector/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/qcblog/1539-hilbert-space-function-as-vector_hu_f7bf6181867d6622.jpg 330w,
+/images/qcblog/1539-hilbert-space-function-as-vector_hu_8cb930a54a738b6c.jpg 660w,
+/images/qcblog/1539-hilbert-space-function-as-vector_hu_8d3a82109241958.jpg 1024w,
+/images/qcblog/1539-hilbert-space-function-as-vector_hu_570ebc168a0fe7ed.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/qcblog/1539-hilbert-space-function-as-vector_hu_570ebc168a0fe7ed.jpg"
+src="https://dasarpai.github.io/images/qcblog/1539-hilbert-space-function-as-vector_hu_8cb930a54a738b6c.jpg"
+alt="Hilbert Space: How Can an Entire Function Become a Single Vector?"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Hilbert Space: How Can an Entire Function Become a Single Vector?
+&lt;div id="hilbert-space-how-can-an-entire-function-become-a-single-vector" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#hilbert-space-how-can-an-entire-function-become-a-single-vector" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>&lt;strong>Part 41 of the &lt;em>Learning Quantum Physics&lt;/em> series.&lt;/strong> Continues from &lt;a href="https://dasarpai.github.io/qcblog/bank-keys-from-entangled-pairs">Part 40 — Bank Keys from Entangled Pairs&lt;/a>.&lt;/p>
+&lt;p>A vector is a list of numbers. A function gives one output for each allowed input. Write those outputs as a list. The whole function is then one vector.&lt;/p>
+&lt;p>Most of this article uses one function with three inputs:&lt;/p>
+\[ y=f(x_1,x_2,x_3)=x_1+\frac{x_2}{10}+\frac{x_3-10}{90} \]&lt;p>$x_1$, $x_2$, and $x_3$ are the inputs. $y$ is the output. $f$ is the rule. Each term uses one input. The last term is $0$ when $x_3=10$, and $1$ when $x_3=100$.&lt;/p>
+&lt;p>When a later section needs another function, that function is $f_1$, $f_2$, $f_3$, or $f_4$. Functions on the same domain keep the shared inputs $x_1$, $x_2$, and $x_3$. The matching outputs are $y_1$, $y_2$, $y_3$, and $y_4$. A function of one input uses the input $x$.&lt;/p>
+&lt;p>The allowed inputs form a box:&lt;/p>
+\[ D=[0,1]\times[-5,5]\times[10,100] \]&lt;p>A square bracket includes the endpoint. $[0,1]$ contains $0$, contains $1$, and contains every real number between them. $x_1$ runs from $0$ to $1$. $x_2$ runs from $-5$ to $5$. $x_3$ runs from $10$ to $100$. The output $y$ is one real number. Later sections change the function, then change the box, so each new rule has a reason.&lt;/p>
+&lt;p>These counts stay distinct. The table is the map for the rest of the article.&lt;/p>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Concept&lt;/th>
+&lt;th style="text-align: right">Running example&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>Number of input variables&lt;/td>
+&lt;td style="text-align: right">3&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Number of output variables&lt;/td>
+&lt;td style="text-align: right">1&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Dimension of the input space&lt;/td>
+&lt;td style="text-align: right">3&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Dimension of the space that holds the graph&lt;/td>
+&lt;td style="text-align: right">4&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Number of points on the graph&lt;/td>
+&lt;td style="text-align: right">Infinite&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Number of functions in the space&lt;/td>
+&lt;td style="text-align: right">Infinite&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Vectors represented by one function&lt;/td>
+&lt;td style="text-align: right">1&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Dimension of $L^2(D)$&lt;/td>
+&lt;td style="text-align: right">Infinite&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;p>&lt;a href="https://dasarpai.github.io/qcblog/how-many-numbers-does-a-qubit-need">How Many Numbers Does a Qubit Need?&lt;/a> treats a vector as an arrow with coordinates. &lt;a href="https://dasarpai.github.io/dsblog/equations-and-their-shapes">Functions, Equations, and Their Shapes&lt;/a> treats a function as a rule that gives one output for each allowed input. This article joins those two pictures.&lt;/p>
+&lt;h2 class="relative group">What you will learn in this article
+&lt;div id="what-you-will-learn-in-this-article" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-you-will-learn-in-this-article" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>When you finish reading, you should be able to do the following.&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>Name a vector&lt;/strong> — a list of numbers, from two dimensions up to $n$ dimensions (&lt;a href="#1-what-is-a-vector">§1&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Separate graph space from function-as-vector&lt;/strong> — five inputs and one output make a graph in six dimensions; the function itself is still one vector (&lt;a href="#2-can-a-function-with-five-inputs-and-one-output-be-represented-in-six-dimensional-space">§2&lt;/a>–&lt;a href="#4-how-can-an-entire-function-become-a-single-vector">§4&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Count the right objects&lt;/strong> — input variables, functions in a space, and the dimension of that space; five samples place $f$, $f_1$, $f_2$, and $f_3$ as points (&lt;a href="#5-can-infinitely-many-functions-belong-to-the-same-space">§5&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Keep one domain&lt;/strong> — same inputs, unused inputs, different ranges, infinite ranges, and complex inputs (&lt;a href="#6-must-all-functions-have-the-same-number-of-input-variables">§6&lt;/a>–&lt;a href="#12-how-do-we-accommodate-functions-with-different-numbers-of-inputs">§12&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Measure a function&lt;/strong> — length, the square, infinite length, and the name $L^2(D)$ (&lt;a href="#13-how-do-we-calculate-the-length-of-a-function">§13&lt;/a>–&lt;a href="#16-what-exactly-does-l2-of-the-interval-from-0-to-1-mean">§16&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>See why the power is 2&lt;/strong> — Lebesgue spaces, inner product, angle, and completeness (&lt;a href="#17-why-2-why-not-1-3-or-any-other-power">§17&lt;/a>–&lt;a href="#21-how-can-two-functions-be-perpendicular">§21&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Place Hilbert space in quantum work&lt;/strong> — finite dimension, infinite dimension, wavefunctions, and qubits (&lt;a href="#22-what-does-infinite-dimensional-actually-mean">§22&lt;/a>–&lt;a href="#24-why-does-quantum-mechanics-need-hilbert-spaces">§24&lt;/a>).&lt;/li>
+&lt;/ul>
+&lt;p>&lt;a href="#25-what-you-should-take-away">§25&lt;/a> restates these outcomes in a short checklist.&lt;/p></description></item></channel></rss>

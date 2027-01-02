@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Statistical Methods on dasarpAI</title><link>https://dasarpai.github.io/tags/statistical-methods/</link><description>Recent content in Statistical Methods on dasarpAI</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>hari@dasarpai.com (Dr. Hari Thapliyaal)</managingEditor><webMaster>hari@dasarpai.com (Dr. Hari Thapliyaal)</webMaster><copyright>© 2027 Dr. Hari Thapliyaal</copyright><lastBuildDate>Sun, 27 Aug 2023 00:00:00 +0000</lastBuildDate><atom:link href="https://dasarpai.github.io/tags/statistical-methods/index.xml" rel="self" type="application/rss+xml"/><item><title>Distances in Machine Learning</title><link>https://dasarpai.github.io/dsblog/distances-in-machine-learning/</link><pubDate>Sun, 27 Aug 2023 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/distances-in-machine-learning/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6093-Distances-in-Machine-Learning_hu_52af462fe153e20e.jpg 330w,
+/images/dspost/dsp6093-Distances-in-Machine-Learning_hu_1e84a4a3bb8fe8ab.jpg 660w,
+/images/dspost/dsp6093-Distances-in-Machine-Learning_hu_9db7b5c46ab1d0dc.jpg 1024w,
+/images/dspost/dsp6093-Distances-in-Machine-Learning_hu_abb717e602ac065b.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6093-Distances-in-Machine-Learning_hu_abb717e602ac065b.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6093-Distances-in-Machine-Learning_hu_1e84a4a3bb8fe8ab.jpg"
+alt="Distances in Machine Learning"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Distances in Machine Learning
+&lt;div id="distances-in-machine-learning" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#distances-in-machine-learning" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>Every sample, record, word, sentence, object, image etc in the Machine learning language is called vector. If we want to measure the similarity or dissimilarity between two data points then we need distance function.&lt;/p>
+&lt;p>Distance metrics play a crucial role in various machine learning algorithms, including clustering, classification, and anomaly detection. Different distance measures capture different types of relationships between data points.&lt;/p></description></item><item><title>Timeseries Interview Questions</title><link>https://dasarpai.github.io/dsblog/timeseries-interview-questions/</link><pubDate>Sun, 08 Jan 2023 15:50:00 +0530</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/timeseries-interview-questions/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6023-Timeseries-Interview-Questions_hu_acdddbb9846ebc47.jpg 330w,
+/images/dspost/dsp6023-Timeseries-Interview-Questions_hu_578299702494ccb2.jpg 660w,
+/images/dspost/dsp6023-Timeseries-Interview-Questions_hu_15d13be993e9cc8a.jpg 1024w,
+/images/dspost/dsp6023-Timeseries-Interview-Questions_hu_ebfabbbf8f05e41.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6023-Timeseries-Interview-Questions_hu_ebfabbbf8f05e41.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6023-Timeseries-Interview-Questions_hu_578299702494ccb2.jpg"
+alt="Timeseries Interview Questions"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Timeseries Interview Questions
+&lt;div id="timeseries-interview-questions" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#timeseries-interview-questions" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">What are the characterstics of time series data?
+&lt;div id="what-are-the-characterstics-of-time-series-data" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-are-the-characterstics-of-time-series-data" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>Time series data is a series of data points collected over time. Some characteristics of time series data include:&lt;/p></description></item><item><title>Statistics Interview Question for Data Scientist</title><link>https://dasarpai.github.io/dsblog/statistics-interview-question-for-data-scientist/</link><pubDate>Fri, 06 Jan 2023 15:50:00 +0530</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/statistics-interview-question-for-data-scientist/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6025-Statistics-Interview-Question-for-Data-Scientist_hu_1ec0e6d9ae9adc53.jpg 330w,
+/images/dspost/dsp6025-Statistics-Interview-Question-for-Data-Scientist_hu_fa6f1c71d22f3e9d.jpg 660w,
+/images/dspost/dsp6025-Statistics-Interview-Question-for-Data-Scientist_hu_df770f6101ed8eef.jpg 1024w,
+/images/dspost/dsp6025-Statistics-Interview-Question-for-Data-Scientist_hu_158bfc1d99e73eca.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6025-Statistics-Interview-Question-for-Data-Scientist_hu_158bfc1d99e73eca.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6025-Statistics-Interview-Question-for-Data-Scientist_hu_fa6f1c71d22f3e9d.jpg"
+alt="Statistics Interview Question for Data Scientist"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Statistics Interview Question for Data Scientist
+&lt;div id="statistics-interview-question-for-data-scientist" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#statistics-interview-question-for-data-scientist" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;blockquote>
+&lt;p>In this question-answer blog, I will try to answer that every question starts with an example rather than a theory or definition (some unavoidable variation may be possible). I firmly believe if examples are clear, then a human mind is smart enough in generalizing, creating theories and definitions.&lt;/p></description></item></channel></rss>

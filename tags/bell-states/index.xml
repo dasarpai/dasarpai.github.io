@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Bell States on dasarpAI</title><link>https://dasarpai.github.io/tags/bell-states/</link><description>Recent content in Bell States on dasarpAI</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>hari@dasarpai.com (Dr. Hari Thapliyaal)</managingEditor><webMaster>hari@dasarpai.com (Dr. Hari Thapliyaal)</webMaster><copyright>© 2027 Dr. Hari Thapliyaal</copyright><lastBuildDate>Fri, 01 Jan 2027 00:00:00 +0000</lastBuildDate><atom:link href="https://dasarpai.github.io/tags/bell-states/index.xml" rel="self" type="application/rss+xml"/><item><title>Can Three Measurements Prove Entanglement?</title><link>https://dasarpai.github.io/qcblog/can-three-measurements-prove-entanglement/</link><pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/qcblog/can-three-measurements-prove-entanglement/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/qcblog/1547-can-three-measurements-prove-entanglement_hu_8df7cc26bd8528a7.jpg 330w,
+/images/qcblog/1547-can-three-measurements-prove-entanglement_hu_24c5d754af189c7f.jpg 660w,
+/images/qcblog/1547-can-three-measurements-prove-entanglement_hu_7bec4a3171d4f229.jpg 1024w,
+/images/qcblog/1547-can-three-measurements-prove-entanglement_hu_9156d97bbba503eb.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/qcblog/1547-can-three-measurements-prove-entanglement_hu_9156d97bbba503eb.jpg"
+src="https://dasarpai.github.io/images/qcblog/1547-can-three-measurements-prove-entanglement_hu_24c5d754af189c7f.jpg"
+alt="Can Three Measurements Prove Entanglement?"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Can Three Measurements Prove Entanglement?
+&lt;div id="can-three-measurements-prove-entanglement" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#can-three-measurements-prove-entanglement" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>&lt;strong>Part 48 of the &lt;em>Learning Quantum Physics&lt;/em> series.&lt;/strong> Continues from &lt;a href="https://dasarpai.github.io/qcblog/how-three-discrete-gates-can-approximate-any-multi-qubit-quantum-circuit">Part 47 — How Three Discrete Gates Can Approximate Any Multi-Qubit Quantum Circuit&lt;/a>.&lt;/p>
+&lt;p>A machine prepares two qubits. You measure both qubits and write 00, 01, 10, or 11. After 1,000 trials you have about 500 records of 00 and about 500 records of 11. You have never seen 01 or 10.&lt;/p>
+&lt;p>You can now name the second result as soon as you know the first. Those records still leave one question open: were the two qubits entangled?&lt;/p>
+&lt;p>&lt;em>(Entanglement here means a joint state of the pair that cannot be written as a product of one state for each qubit, and cannot be written as a mixture of such products.)&lt;/em>&lt;/p>
+&lt;p>&lt;a href="https://dasarpai.github.io/qcblog/how-three-discrete-gates-can-approximate-any-multi-qubit-quantum-circuit">How Three Discrete Gates Can Approximate Any Multi-Qubit Quantum Circuit&lt;/a> already used the Bell pair $|\Phi^+\rangle$ and the two checks $ZZ$ and $XX$. This article keeps three correlations, draws two solids, and shows when those three numbers certify entanglement.&lt;/p>
+&lt;h2 class="relative group">What you will learn in this article
+&lt;div id="what-you-will-learn-in-this-article" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-you-will-learn-in-this-article" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>When you finish reading, you should be able to do the following.&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>Read one correlation&lt;/strong> — turn paired $+1$ and $-1$ results into $\langle ZZ\rangle$, then into the three coordinates $x$, $y$, and $z$ (&lt;a href="#1-what-do-we-actually-measure">§1&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Count the missing numbers&lt;/strong> — a two-qubit density matrix has 15 independent real numbers, and this test keeps three of them (&lt;a href="#2-where-did-the-other-twelve-numbers-go">§2&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Place four Bell states&lt;/strong> — compute $(x,y,z)$ for each Bell state, and see why those four points are the corners of a tetrahedron (&lt;a href="#3-why-does-the-bell-state-give-a-minus-sign-for-y">§3&lt;/a>–&lt;a href="#4-why-a-tetrahedron">§4&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Apply the octahedron test&lt;/strong> — show why every separable state obeys $|x|+|y|+|z|\le 1$, and work the four scores (&lt;a href="#5-why-must-separable-states-fit-inside-an-octahedron">§5&lt;/a>–&lt;a href="#6-four-inequalities-worked-out">§6&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Watch a noisy Bell pair&lt;/strong> — move the point with the lab, and find the retained fraction where this family stops being entangled (&lt;a href="#7-move-a-state-through-the-two-solids">§7&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Catch a hidden entangled pair&lt;/strong> — see why $(0,0,1)$ can still be a maximally entangled state, and why $XY$ is the next measurement (&lt;a href="#8-can-a-maximally-entangled-pair-hide-on-the-boundary">§8&lt;/a>–&lt;a href="#9-why-draw-the-pauli-grid-twice">§9&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Plan the experiment&lt;/strong> — choose local Pauli measurements or one Bell measurement, and say how far above 1 is convincing (&lt;a href="#10-how-would-we-run-this-experiment">§10&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Separate this test from Bell&amp;rsquo;s inequality&lt;/strong> — name what trusted Pauli axes add, and what a CHSH score still asks (&lt;a href="#11-is-this-bells-inequality">§11&lt;/a>).&lt;/li>
+&lt;/ul>
+&lt;p>&lt;a href="#12-what-you-should-take-away">§12&lt;/a> restates these outcomes in a short checklist.&lt;/p></description></item></channel></rss>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Qubit on dasarpAI</title><link>https://dasarpai.github.io/tags/qubit/</link><description>Recent content in Qubit on dasarpAI</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>hari@dasarpai.com (Dr. Hari Thapliyaal)</managingEditor><webMaster>hari@dasarpai.com (Dr. Hari Thapliyaal)</webMaster><copyright>© 2027 Dr. Hari Thapliyaal</copyright><lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://dasarpai.github.io/tags/qubit/index.xml" rel="self" type="application/rss+xml"/><item><title>Quantum Computing 101: From Classical Control to Quantum Particles</title><link>https://dasarpai.github.io/qcblog/quantum-computing-101/</link><pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/qcblog/quantum-computing-101/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/qcblog/1542-quantum-computing-101_hu_7bc7799478519a8e.jpg 330w,
+/images/qcblog/1542-quantum-computing-101_hu_6d0bb02b9ff528d5.jpg 660w,
+/images/qcblog/1542-quantum-computing-101_hu_ad8768def2f01d6f.jpg 1024w,
+/images/qcblog/1542-quantum-computing-101_hu_82c98cde0c1fccb3.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/qcblog/1542-quantum-computing-101_hu_82c98cde0c1fccb3.jpg"
+src="https://dasarpai.github.io/images/qcblog/1542-quantum-computing-101_hu_6d0bb02b9ff528d5.jpg"
+alt="Quantum Computing 101: From Classical Control to Quantum Particles"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Quantum Computing 101: From Classical Control to Quantum Particles
+&lt;div id="quantum-computing-101-from-classical-control-to-quantum-particles" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#quantum-computing-101-from-classical-control-to-quantum-particles" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>&lt;strong>Part 43 of the &lt;em>Learning Quantum Physics&lt;/em> series.&lt;/strong> Start here if the words qubit, gate, and operator are new. Later articles in this series teach each piece in more depth.&lt;/p>
+&lt;p>Three jobs sit on this page. Classical machines control the physical world. Classical computers process information about that world. A quantum computer returns to nature, and works with quantum particles.&lt;/p>
+&lt;p>This article walks those three jobs in order. Then the later sections attach Dirac notation, operators, and the processes that quantum particles already follow.&lt;/p>
+&lt;h2 class="relative group">What you will learn in this article
+&lt;div id="what-you-will-learn-in-this-article" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-you-will-learn-in-this-article" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>When you finish reading, you should be able to do the following.&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>Separate three jobs&lt;/strong> — classical machines, classical computing, and quantum control plus quantum computing (&lt;a href="#1-three-jobs">§1&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Follow a classical machine&lt;/strong> — a physical object, a physical rule, a formula such as \(F = ma\), and a device that acts on the world (&lt;a href="#2-classical-machines-control-the-physical-world">§2&lt;/a>–&lt;a href="#3-classical-math-names-the-machine-action">§3&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Follow classical computing&lt;/strong> — bits as information, then a result that a person, a robot, or another device can use (&lt;a href="#4-classical-computing-works-on-information">§4&lt;/a>–&lt;a href="#5-a-classical-result-can-drive-the-next-action">§5&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Name a quantum carrier and one chosen property&lt;/strong> — spin, polarization, or energy, then the labels $|0\rangle$ and $|1\rangle$ (&lt;a href="#6-the-quantum-world-returns-to-nature">§6&lt;/a>–&lt;a href="#7-a-qubit-is-one-chosen-property">§7&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Match a device to a change&lt;/strong> — a wave plate, a pulse, or a polarizer, and the new state after that action (&lt;a href="#8-quantum-devices-change-the-particle">§8&lt;/a>–&lt;a href="#11-a-gate-changes-a-measurement-asks">§11&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Read the first Dirac writings&lt;/strong> — a ket for the state, and an operator for the change (&lt;a href="#9-dirac-notation-writes-the-state">§9&lt;/a>–&lt;a href="#10-an-operator-is-the-math-name-of-the-change">§10&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Say why quantum computing needs both mechanics and computing&lt;/strong> — laboratory control of the particles, then information processing that uses the rules those particles already follow (&lt;a href="#12-nature-already-mixes-interferes-and-links">§12&lt;/a>–&lt;a href="#13-quantum-computing-needs-mechanics-and-computing-together">§13&lt;/a>).&lt;/li>
+&lt;/ul>
+&lt;p>&lt;a href="#15-what-you-should-take-away">§15&lt;/a> restates these outcomes in a short checklist.&lt;/p></description></item></channel></rss>

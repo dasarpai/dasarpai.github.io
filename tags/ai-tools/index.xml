@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>AI Tools on dasarpAI</title><link>https://dasarpai.github.io/tags/ai-tools/</link><description>Recent content in AI Tools on dasarpAI</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>hari@dasarpai.com (Dr. Hari Thapliyaal)</managingEditor><webMaster>hari@dasarpai.com (Dr. Hari Thapliyaal)</webMaster><copyright>© 2027 Dr. Hari Thapliyaal</copyright><lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://dasarpai.github.io/tags/ai-tools/index.xml" rel="self" type="application/rss+xml"/><item><title>Generative AI Ecosystem: Models, Cloud Services, and Harnesses</title><link>https://dasarpai.github.io/dsblog/generative-ai-ecosystem-models-cloud-services-and-harnesses/</link><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/generative-ai-ecosystem-models-cloud-services-and-harnesses/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6324-generative-ai-ecosystem_hu_ac31d89f11e461e7.jpg 330w,
+/images/dspost/dsp6324-generative-ai-ecosystem_hu_238de4b9054ae6b5.jpg 660w,
+/images/dspost/dsp6324-generative-ai-ecosystem_hu_5506b035cda46a40.jpg 1024w,
+/images/dspost/dsp6324-generative-ai-ecosystem_hu_9fbd6e1b0f0a32fc.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6324-generative-ai-ecosystem_hu_9fbd6e1b0f0a32fc.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6324-generative-ai-ecosystem_hu_238de4b9054ae6b5.jpg"
+alt="Generative AI Ecosystem: Models, Cloud Services, and Harnesses"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Generative AI Ecosystem: Models, Cloud Services, and Harnesses
+&lt;div id="generative-ai-ecosystem-models-cloud-services-and-harnesses" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#generative-ai-ecosystem-models-cloud-services-and-harnesses" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>A generative AI product is more than a model name. The model writes text, draws an image, or speaks a sentence. Other software must run that model, give the model tools, check the result, and join several steps into one job.&lt;/p>
+&lt;p>This article classifies that ecosystem into five layers. The map helps when you design an AI product, choose technology for an organization, or plan AI infrastructure.&lt;/p>
+&lt;p>The lists below are a practical landscape as of December 2026. They name representative tools. Model names change quickly. The five layers change more slowly.&lt;/p>
+&lt;h2 class="relative group">What you will learn in this article
+&lt;div id="what-you-will-learn-in-this-article" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-you-will-learn-in-this-article" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>When you finish reading, you should be able to do the following.&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>Name the five layers&lt;/strong> — model, inference engine, cloud service, harness, and orchestration (&lt;a href="#s1">§1&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Separate open-source from open-weight&lt;/strong> — both can run locally, and the license still decides what you may do (&lt;a href="#s2">§2&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Pick a starting model by job&lt;/strong> — video, image, audio, text, code, and 3D (&lt;a href="#s2">§2&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Use a cloud service when you do not want to run GPUs&lt;/strong> — hosted tools for the same six jobs (&lt;a href="#s3">§3&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Explain a harness&lt;/strong> — the software that lets a model finish a real task (&lt;a href="#s4">§4&lt;/a>–&lt;a href="#s10">§10&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Choose an inference engine or a multi-model API&lt;/strong> — local serving, or one gateway to many vendors (&lt;a href="#s11">§11&lt;/a>–&lt;a href="#s12">§12&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Sketch a small AI lab and a multimodal platform&lt;/strong> — a shortlist, then an architecture that keeps the model replaceable (&lt;a href="#s13">§13&lt;/a>–&lt;a href="#s14">§14&lt;/a>). &lt;em>(Multimodal here means one system that can work with more than one kind of input or output, such as text, image, audio, video, and 3D.)&lt;/em>&lt;/li>
+&lt;/ul>
+&lt;p>&lt;a href="#s15">§15&lt;/a> restates these outcomes in a short checklist.&lt;/p></description></item><item><title>100 Websites You Only Need on the Internet</title><link>https://dasarpai.github.io/dsblog/100-websites-you-only-need/</link><pubDate>Tue, 19 May 2026 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/100-websites-you-only-need/</guid><description>&lt;div
+class="flex px-4 py-3 rounded-md bg-primary-100 dark:bg-primary-900"
+>
+&lt;span
+class="text-primary-400 ltr:pr-3 rtl:pl-3 flex items-center"
+>
+&lt;span class="relative block icon">
+&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512">&lt;path fill="currentColor" d="M172.5 131.1C228.1 75.51 320.5 75.51 376.1 131.1C426.1 181.1 433.5 260.8 392.4 318.3L391.3 319.9C381 334.2 361 337.6 346.7 327.3C332.3 317 328.9 297 339.2 282.7L340.3 281.1C363.2 249 359.6 205.1 331.7 177.2C300.3 145.8 249.2 145.8 217.7 177.2L105.5 289.5C73.99 320.1 73.99 372 105.5 403.5C133.3 431.4 177.3 435 209.3 412.1L210.9 410.1C225.3 400.7 245.3 404 255.5 418.4C265.8 432.8 262.5 452.8 248.1 463.1L246.5 464.2C188.1 505.3 110.2 498.7 60.21 448.8C3.741 392.3 3.741 300.7 60.21 244.3L172.5 131.1zM467.5 380C411 436.5 319.5 436.5 263 380C213 330 206.5 251.2 247.6 193.7L248.7 192.1C258.1 177.8 278.1 174.4 293.3 184.7C307.7 194.1 311.1 214.1 300.8 229.3L299.7 230.9C276.8 262.1 280.4 306.9 308.3 334.8C339.7 366.2 390.8 366.2 422.3 334.8L534.5 222.5C566 191 566 139.1 534.5 108.5C506.7 80.63 462.7 76.99 430.7 99.9L429.1 101C414.7 111.3 394.7 107.1 384.5 93.58C374.2 79.2 377.5 59.21 391.9 48.94L393.5 47.82C451 6.731 529.8 13.25 579.8 63.24C636.3 119.7 636.3 211.3 579.8 267.7L467.5 380z"/>&lt;/svg>
+&lt;/span>
+&lt;/span>
+&lt;span
+class="dark:text-neutral-300"
+>&lt;strong>Resource hubs:&lt;/strong> &lt;a href="https://dasarpai.github.io/dsblog/start-here/">Start Here&lt;/a> · &lt;a href="https://dasarpai.github.io/dsblog/ai-resources/">AI Tools&lt;/a> · &lt;a href="https://dasarpai.github.io/dsblog/ds-ai-ml-books/">800+ Books&lt;/a> · &lt;a href="https://dasarpai.github.io/dsblog/data-science-cheatsheets/">Cheatsheets&lt;/a>&lt;/span>
+&lt;/div>
+&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dsresources/dsr6300-100-Websites-You-Only-Need_hu_faa05767decea01e.jpg 330w,
+/images/dsresources/dsr6300-100-Websites-You-Only-Need_hu_cc5de687daf578ad.jpg 660w,
+/images/dsresources/dsr6300-100-Websites-You-Only-Need_hu_d11b418cda65a767.jpg 1024w,
+/images/dsresources/dsr6300-100-Websites-You-Only-Need_hu_19312c96aa36ebd6.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dsresources/dsr6300-100-Websites-You-Only-Need_hu_19312c96aa36ebd6.jpg"
+src="https://dasarpai.github.io/images/dsresources/dsr6300-100-Websites-You-Only-Need_hu_cc5de687daf578ad.jpg"
+alt="100 Websites You Only Need on the Internet"
+/>
+&lt;/figure>
+&lt;/p></description></item><item><title>AI Resources: Ultimate Collection of Cutting-Edge Tools for AI Enthusiasts</title><link>https://dasarpai.github.io/dsblog/ai-resources/</link><pubDate>Fri, 21 Feb 2025 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/ai-resources/</guid><description>&lt;div
+class="flex px-4 py-3 rounded-md bg-primary-100 dark:bg-primary-900"
+>
+&lt;span
+class="text-primary-400 ltr:pr-3 rtl:pl-3 flex items-center"
+>
+&lt;span class="relative block icon">
+&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512">&lt;path fill="currentColor" d="M172.5 131.1C228.1 75.51 320.5 75.51 376.1 131.1C426.1 181.1 433.5 260.8 392.4 318.3L391.3 319.9C381 334.2 361 337.6 346.7 327.3C332.3 317 328.9 297 339.2 282.7L340.3 281.1C363.2 249 359.6 205.1 331.7 177.2C300.3 145.8 249.2 145.8 217.7 177.2L105.5 289.5C73.99 320.1 73.99 372 105.5 403.5C133.3 431.4 177.3 435 209.3 412.1L210.9 410.1C225.3 400.7 245.3 404 255.5 418.4C265.8 432.8 262.5 452.8 248.1 463.1L246.5 464.2C188.1 505.3 110.2 498.7 60.21 448.8C3.741 392.3 3.741 300.7 60.21 244.3L172.5 131.1zM467.5 380C411 436.5 319.5 436.5 263 380C213 330 206.5 251.2 247.6 193.7L248.7 192.1C258.1 177.8 278.1 174.4 293.3 184.7C307.7 194.1 311.1 214.1 300.8 229.3L299.7 230.9C276.8 262.1 280.4 306.9 308.3 334.8C339.7 366.2 390.8 366.2 422.3 334.8L534.5 222.5C566 191 566 139.1 534.5 108.5C506.7 80.63 462.7 76.99 430.7 99.9L429.1 101C414.7 111.3 394.7 107.1 384.5 93.58C374.2 79.2 377.5 59.21 391.9 48.94L393.5 47.82C451 6.731 529.8 13.25 579.8 63.24C636.3 119.7 636.3 211.3 579.8 267.7L467.5 380z"/>&lt;/svg>
+&lt;/span>
+&lt;/span>
+&lt;span
+class="dark:text-neutral-300"
+>&lt;strong>Resource hubs:&lt;/strong> &lt;a href="https://dasarpai.github.io/dsblog/start-here/">Start Here&lt;/a> · &lt;a href="https://dasarpai.github.io/dsblog/ai-resources/">AI Tools&lt;/a> · &lt;a href="https://dasarpai.github.io/dsblog/ds-ai-ml-books/">800+ Books&lt;/a> · &lt;a href="https://dasarpai.github.io/dsblog/data-science-cheatsheets/">Cheatsheets&lt;/a>&lt;/span>
+&lt;/div>
+&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6224-AI-Resources_hu_49879698fcde63eb.jpg 330w,
+/images/dspost/dsp6224-AI-Resources_hu_d8d9802bc0612d04.jpg 660w,
+/images/dspost/dsp6224-AI-Resources_hu_da98df03f7c829b0.jpg 1024w,
+/images/dspost/dsp6224-AI-Resources_hu_cebb0ea86056d942.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6224-AI-Resources_hu_cebb0ea86056d942.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6224-AI-Resources_hu_d8d9802bc0612d04.jpg"
+alt="AI Resources"
+/>
+&lt;/figure>
+&lt;/p></description></item><item><title>My Daily Tools</title><link>https://dasarpai.github.io/dsblog/my-daily-tools/</link><pubDate>Mon, 12 Jul 2021 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/my-daily-tools/</guid><description>&lt;div
+class="flex px-4 py-3 rounded-md bg-primary-100 dark:bg-primary-900"
+>
+&lt;span
+class="text-primary-400 ltr:pr-3 rtl:pl-3 flex items-center"
+>
+&lt;span class="relative block icon">
+&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512">&lt;path fill="currentColor" d="M172.5 131.1C228.1 75.51 320.5 75.51 376.1 131.1C426.1 181.1 433.5 260.8 392.4 318.3L391.3 319.9C381 334.2 361 337.6 346.7 327.3C332.3 317 328.9 297 339.2 282.7L340.3 281.1C363.2 249 359.6 205.1 331.7 177.2C300.3 145.8 249.2 145.8 217.7 177.2L105.5 289.5C73.99 320.1 73.99 372 105.5 403.5C133.3 431.4 177.3 435 209.3 412.1L210.9 410.1C225.3 400.7 245.3 404 255.5 418.4C265.8 432.8 262.5 452.8 248.1 463.1L246.5 464.2C188.1 505.3 110.2 498.7 60.21 448.8C3.741 392.3 3.741 300.7 60.21 244.3L172.5 131.1zM467.5 380C411 436.5 319.5 436.5 263 380C213 330 206.5 251.2 247.6 193.7L248.7 192.1C258.1 177.8 278.1 174.4 293.3 184.7C307.7 194.1 311.1 214.1 300.8 229.3L299.7 230.9C276.8 262.1 280.4 306.9 308.3 334.8C339.7 366.2 390.8 366.2 422.3 334.8L534.5 222.5C566 191 566 139.1 534.5 108.5C506.7 80.63 462.7 76.99 430.7 99.9L429.1 101C414.7 111.3 394.7 107.1 384.5 93.58C374.2 79.2 377.5 59.21 391.9 48.94L393.5 47.82C451 6.731 529.8 13.25 579.8 63.24C636.3 119.7 636.3 211.3 579.8 267.7L467.5 380z"/>&lt;/svg>
+&lt;/span>
+&lt;/span>
+&lt;span
+class="dark:text-neutral-300"
+>&lt;strong>Resource hubs:&lt;/strong> &lt;a href="https://dasarpai.github.io/dsblog/start-here/">Start Here&lt;/a> · &lt;a href="https://dasarpai.github.io/dsblog/ai-resources/">AI Tools&lt;/a> · &lt;a href="https://dasarpai.github.io/dsblog/ds-ai-ml-books/">800+ Books&lt;/a> · &lt;a href="https://dasarpai.github.io/dsblog/data-science-cheatsheets/">Cheatsheets&lt;/a>&lt;/span>
+&lt;/div>
+&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dsresources/dsr112-My-Daily-Tools_hu_f07f7fce1670783a.jpg 330w,
+/images/dsresources/dsr112-My-Daily-Tools_hu_6c58a9b8416669c4.jpg 660w,
+/images/dsresources/dsr112-My-Daily-Tools_hu_3d38940441946163.jpg 1024w,
+/images/dsresources/dsr112-My-Daily-Tools_hu_cd2c6f426e913ae7.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dsresources/dsr112-My-Daily-Tools_hu_cd2c6f426e913ae7.jpg"
+src="https://dasarpai.github.io/images/dsresources/dsr112-My-Daily-Tools_hu_6c58a9b8416669c4.jpg"
+alt="My Daily Tools"
+/>
+&lt;/figure>
+&lt;/p></description></item></channel></rss>

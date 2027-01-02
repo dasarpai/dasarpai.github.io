@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>AI Agents on dasarpAI</title><link>https://dasarpai.github.io/tags/ai-agents/</link><description>Recent content in AI Agents on dasarpAI</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>hari@dasarpai.com (Dr. Hari Thapliyaal)</managingEditor><webMaster>hari@dasarpai.com (Dr. Hari Thapliyaal)</webMaster><copyright>© 2027 Dr. Hari Thapliyaal</copyright><lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://dasarpai.github.io/tags/ai-agents/index.xml" rel="self" type="application/rss+xml"/><item><title>Generative AI Ecosystem: Models, Cloud Services, and Harnesses</title><link>https://dasarpai.github.io/dsblog/generative-ai-ecosystem-models-cloud-services-and-harnesses/</link><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/generative-ai-ecosystem-models-cloud-services-and-harnesses/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6324-generative-ai-ecosystem_hu_ac31d89f11e461e7.jpg 330w,
+/images/dspost/dsp6324-generative-ai-ecosystem_hu_238de4b9054ae6b5.jpg 660w,
+/images/dspost/dsp6324-generative-ai-ecosystem_hu_5506b035cda46a40.jpg 1024w,
+/images/dspost/dsp6324-generative-ai-ecosystem_hu_9fbd6e1b0f0a32fc.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6324-generative-ai-ecosystem_hu_9fbd6e1b0f0a32fc.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6324-generative-ai-ecosystem_hu_238de4b9054ae6b5.jpg"
+alt="Generative AI Ecosystem: Models, Cloud Services, and Harnesses"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Generative AI Ecosystem: Models, Cloud Services, and Harnesses
+&lt;div id="generative-ai-ecosystem-models-cloud-services-and-harnesses" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#generative-ai-ecosystem-models-cloud-services-and-harnesses" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>A generative AI product is more than a model name. The model writes text, draws an image, or speaks a sentence. Other software must run that model, give the model tools, check the result, and join several steps into one job.&lt;/p>
+&lt;p>This article classifies that ecosystem into five layers. The map helps when you design an AI product, choose technology for an organization, or plan AI infrastructure.&lt;/p>
+&lt;p>The lists below are a practical landscape as of December 2026. They name representative tools. Model names change quickly. The five layers change more slowly.&lt;/p>
+&lt;h2 class="relative group">What you will learn in this article
+&lt;div id="what-you-will-learn-in-this-article" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-you-will-learn-in-this-article" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>When you finish reading, you should be able to do the following.&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>Name the five layers&lt;/strong> — model, inference engine, cloud service, harness, and orchestration (&lt;a href="#s1">§1&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Separate open-source from open-weight&lt;/strong> — both can run locally, and the license still decides what you may do (&lt;a href="#s2">§2&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Pick a starting model by job&lt;/strong> — video, image, audio, text, code, and 3D (&lt;a href="#s2">§2&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Use a cloud service when you do not want to run GPUs&lt;/strong> — hosted tools for the same six jobs (&lt;a href="#s3">§3&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Explain a harness&lt;/strong> — the software that lets a model finish a real task (&lt;a href="#s4">§4&lt;/a>–&lt;a href="#s10">§10&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Choose an inference engine or a multi-model API&lt;/strong> — local serving, or one gateway to many vendors (&lt;a href="#s11">§11&lt;/a>–&lt;a href="#s12">§12&lt;/a>).&lt;/li>
+&lt;li>&lt;strong>Sketch a small AI lab and a multimodal platform&lt;/strong> — a shortlist, then an architecture that keeps the model replaceable (&lt;a href="#s13">§13&lt;/a>–&lt;a href="#s14">§14&lt;/a>). &lt;em>(Multimodal here means one system that can work with more than one kind of input or output, such as text, image, audio, video, and 3D.)&lt;/em>&lt;/li>
+&lt;/ul>
+&lt;p>&lt;a href="#s15">§15&lt;/a> restates these outcomes in a short checklist.&lt;/p></description></item><item><title>AI Agent Building</title><link>https://dasarpai.github.io/dscourses/ai-agent-building/</link><pubDate>Tue, 28 Apr 2026 12:00:00 -0400</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dscourses/ai-agent-building/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dscourses/dsc334-ai-agent-building_hu_7eda64e2e08e693c.jpg 330w,
+/images/dscourses/dsc334-ai-agent-building_hu_f22cd9b90b0cab28.jpg 660w,
+/images/dscourses/dsc334-ai-agent-building_hu_19e193cc79406ed.jpg 1024w,
+/images/dscourses/dsc334-ai-agent-building_hu_3691e0fe4c0593c4.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dscourses/dsc334-ai-agent-building_hu_3691e0fe4c0593c4.jpg"
+src="https://dasarpai.github.io/images/dscourses/dsc334-ai-agent-building_hu_f22cd9b90b0cab28.jpg"
+alt="AI Agent Building Course"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">AI Agent Building Course
+&lt;div id="ai-agent-building-course" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#ai-agent-building-course" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>Everyone can say “we should build AI agents.” Very few teams can define what that means operationally, architect it responsibly, and ship something that survives real users, budget pressure, and production failures.&lt;/p>
+&lt;p>An AI agent is not just a chatbot with a new label. It is a system that can &lt;strong>reason, use tools, retrieve knowledge, make bounded decisions, trigger workflows, and collaborate with humans&lt;/strong> toward a goal.&lt;/p></description></item><item><title>Exploring AI Agents</title><link>https://dasarpai.github.io/dsblog/exploring-ai-agents/</link><pubDate>Thu, 23 Jan 2025 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/exploring-ai-agents/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6207-Exploring-AI-Agents_hu_f528cc743cc9570c.jpg 330w,
+/images/dspost/dsp6207-Exploring-AI-Agents_hu_fd5b342d13f22610.jpg 660w,
+/images/dspost/dsp6207-Exploring-AI-Agents_hu_256f43445b2420f9.jpg 1024w,
+/images/dspost/dsp6207-Exploring-AI-Agents_hu_8accaf625f50f103.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6207-Exploring-AI-Agents_hu_8accaf625f50f103.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6207-Exploring-AI-Agents_hu_fd5b342d13f22610.jpg"
+alt="Exploring AI Agents"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Exploring AI Agents
+&lt;div id="exploring-ai-agents" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#exploring-ai-agents" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">Introduction
+&lt;div id="introduction" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#introduction" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>As of the start of 2025, we are hearing a lot of buzz around Agents, Workflow, System, AI Employee etc. In this article, we are trying to understand some important concepts around these terms in question answer format. These answers are derived from general AI knowledge, principles, and concepts based on publicly available information about AI agents, workflows, and systems. Specific sources include academic literature, industry whitepapers, and commonly understood practices in AI development and usage.&lt;/p></description></item></channel></rss>

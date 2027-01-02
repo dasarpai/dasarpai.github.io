@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Private owner pages must not be indexed
+Disallow: /owner/
+Disallow: /unsubscribe/
+Disallow: /subscribe/confirm/
+
+Sitemap: https://dasarpai.com/sitemap.xml

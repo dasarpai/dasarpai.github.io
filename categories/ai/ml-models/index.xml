@@ -1,0 +1,2038 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>AI/ML Models on dasarpAI</title><link>https://dasarpai.github.io/categories/ai/ml-models/</link><description>Recent content in AI/ML Models on dasarpAI</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>hari@dasarpai.com (Dr. Hari Thapliyaal)</managingEditor><webMaster>hari@dasarpai.com (Dr. Hari Thapliyaal)</webMaster><copyright>© 2027 Dr. Hari Thapliyaal</copyright><lastBuildDate>Mon, 21 Apr 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://dasarpai.github.io/categories/ai/ml-models/index.xml" rel="self" type="application/rss+xml"/><item><title>BitNet b1.58-2B4T: Revolutionary Binary Neural Network for Efficient AI</title><link>https://dasarpai.github.io/dsblog/bitnet-b1-58-2b4t-for-efficient-ai-processing/</link><pubDate>Mon, 21 Apr 2025 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/bitnet-b1-58-2b4t-for-efficient-ai-processing/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6263-BitNet-b1.58-2B4T_hu_53b9b06b2006818b.jpg 330w,
+/images/dspost/dsp6263-BitNet-b1.58-2B4T_hu_cfffc7d72b9bd221.jpg 660w,
+/images/dspost/dsp6263-BitNet-b1.58-2B4T_hu_8c6838a084e743c1.jpg 1024w,
+/images/dspost/dsp6263-BitNet-b1.58-2B4T_hu_11c0d8af3aa77459.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6263-BitNet-b1.58-2B4T_hu_11c0d8af3aa77459.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6263-BitNet-b1.58-2B4T_hu_cfffc7d72b9bd221.jpg"
+alt="BitNet b1.58-2B4T"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">BitNet b1.58-2B4T: The Future of Efficient AI Processing
+&lt;div id="bitnet-b158-2b4t-the-future-of-efficient-ai-processing" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#bitnet-b158-2b4t-the-future-of-efficient-ai-processing" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>Each weight in BitNet b1.58 2B4T is only -1, 0, or +1. The model has about 2 billion parameters. It was trained on 4 trillion tokens. &amp;ldquo;1.58-bit&amp;rdquo; is the name for those three choices: log2(3) is about 1.58. The activations, the numbers that move from layer to layer, are 8-bit integers. Their scale is the largest absolute value in that token.&lt;/p></description></item><item><title>Retrieval-Augmented Generation with Conflicting Evidence</title><link>https://dasarpai.github.io/dsblog/ps-retrieval-augmented-generation-with-conflicting-evidence/</link><pubDate>Thu, 17 Apr 2025 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/ps-retrieval-augmented-generation-with-conflicting-evidence/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6261-Retrieval-Augmented-Generation-with-Conflicting-Evidence_hu_94cf31feda12fec2.jpg 330w,
+/images/dspost/dsp6261-Retrieval-Augmented-Generation-with-Conflicting-Evidence_hu_7f662434218d9e20.jpg 660w,
+/images/dspost/dsp6261-Retrieval-Augmented-Generation-with-Conflicting-Evidence_hu_77adf4068b8627ea.jpg 1024w,
+/images/dspost/dsp6261-Retrieval-Augmented-Generation-with-Conflicting-Evidence_hu_fd3dc45e79719de6.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6261-Retrieval-Augmented-Generation-with-Conflicting-Evidence_hu_fd3dc45e79719de6.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6261-Retrieval-Augmented-Generation-with-Conflicting-Evidence_hu_7f662434218d9e20.jpg"
+alt=""
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Paper Summary: Retrieval-Augmented Generation with Conflicting Evidence
+&lt;div id="paper-summary-retrieval-augmented-generation-with-conflicting-evidence" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#paper-summary-retrieval-augmented-generation-with-conflicting-evidence" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>&lt;a href="https://arxiv.org/pdf/2504.13079" target="_blank">arXiv Paper&lt;/a>&lt;/p>
+&lt;p>A retrieval system reads documents, then writes an answer. This paper studies what happens when those documents disagree.&lt;/p>
+&lt;div class="mermaid td-compact" align="center">
+&lt;pre>
+%%{init: {"flowchart": {"rankSpacing": 18, "wrappingWidth": 480}}}%%
+flowchart TD
+A["Retrieve documents"]
+B["They conflict"]
+C["Agents debate"]
+D["One answer"]
+A --> B --> C --> D
+&lt;/pre>
+&lt;/div>
+&lt;p>MADAM-RAG gives each retrieved document its own agent, lets those agents debate, and uses an aggregator to write one answer. RAMDocs is the test set that mixes an unclear question, wrong documents, and documents that do not help.&lt;/p></description></item><item><title>Exploring Reasoning Models in AI Marketplace, Feb 25</title><link>https://dasarpai.github.io/dsblog/exploring-reasoning-models/</link><pubDate>Wed, 26 Feb 2025 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/exploring-reasoning-models/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6229-Exploring-Reasoning-Models_hu_77073fa801cdbc44.jpg 330w,
+/images/dspost/dsp6229-Exploring-Reasoning-Models_hu_ad96501249990d18.jpg 660w,
+/images/dspost/dsp6229-Exploring-Reasoning-Models_hu_d1a6cdc8a428b870.jpg 1024w,
+/images/dspost/dsp6229-Exploring-Reasoning-Models_hu_57b287e575dee6f6.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6229-Exploring-Reasoning-Models_hu_57b287e575dee6f6.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6229-Exploring-Reasoning-Models_hu_ad96501249990d18.jpg"
+alt=""
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Exploring Reasoning Models in AI Marketplace - Feb'2025
+&lt;div id="exploring-reasoning-models-in-ai-marketplace---feb2025" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#exploring-reasoning-models-in-ai-marketplace---feb2025" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">&lt;strong>What Makes a Model a &amp;ldquo;Reasoning Model&amp;rdquo;?&lt;/strong>
+&lt;div id="what-makes-a-model-a" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-makes-a-model-a" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>The term &amp;ldquo;reasoning model&amp;rdquo; is not strictly defined but generally refers to models that &lt;strong>explicitly demonstrate structured problem-solving abilities&lt;/strong>, such as:&lt;/p></description></item><item><title>Exploring DeepSeek R1: The AI That Thinks Like a Human</title><link>https://dasarpai.github.io/dsblog/exploring-deepseek-r1/</link><pubDate>Tue, 25 Feb 2025 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/exploring-deepseek-r1/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6228-Exploring-DeepSeek-R1_hu_cac6d6347a5cff4e.jpg 330w,
+/images/dspost/dsp6228-Exploring-DeepSeek-R1_hu_c063b89a6c91bbcc.jpg 660w,
+/images/dspost/dsp6228-Exploring-DeepSeek-R1_hu_539d3401c7d6a2fc.jpg 1024w,
+/images/dspost/dsp6228-Exploring-DeepSeek-R1_hu_3b0139a3a63c9c13.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6228-Exploring-DeepSeek-R1_hu_3b0139a3a63c9c13.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6228-Exploring-DeepSeek-R1_hu_c063b89a6c91bbcc.jpg"
+alt=""
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Exploring DeepSeek R1: The AI That Thinks Like a Human
+&lt;div id="exploring-deepseek-r1-the-ai-that-thinks-like-a-human" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#exploring-deepseek-r1-the-ai-that-thinks-like-a-human" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>Artificial Intelligence (AI) has come a long way, but few models have captured the imagination of researchers, developers, and businesses like &lt;strong>DeepSeek R1&lt;/strong>. Developed by &lt;strong>DeepSeek&lt;/strong>, a cutting-edge AI research organization, DeepSeek R1 is not just another AI model—it’s a reasoning engine designed to tackle complex tasks with human-like precision. Whether it’s solving intricate math problems, writing code, or analyzing data, DeepSeek R1 is reasoning in every step. In this article, we’ll explore into what makes DeepSeek R1 special, how it works, and why it’s a game-changer for industries and individuals alike.&lt;/p></description></item><item><title>Integrating Ollama AI Models and Open WebUI with Docker: A Step-by-Step Guide</title><link>https://dasarpai.github.io/dsblog/integrating-ollama-and-open-webui-with-docker/</link><pubDate>Mon, 24 Feb 2025 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/integrating-ollama-and-open-webui-with-docker/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6227-Integrating-Ollama-and-Open-WebUI-on-Docker_hu_7bfa86a98c3ef617.jpg 330w,
+/images/dspost/dsp6227-Integrating-Ollama-and-Open-WebUI-on-Docker_hu_a70351b003acec55.jpg 660w,
+/images/dspost/dsp6227-Integrating-Ollama-and-Open-WebUI-on-Docker_hu_fd2d58725e2f9a49.jpg 1024w,
+/images/dspost/dsp6227-Integrating-Ollama-and-Open-WebUI-on-Docker_hu_4b7a3640e4b5294f.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6227-Integrating-Ollama-and-Open-WebUI-on-Docker_hu_4b7a3640e4b5294f.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6227-Integrating-Ollama-and-Open-WebUI-on-Docker_hu_a70351b003acec55.jpg"
+alt=""
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Integrating Ollama AI Models and Open WebUI on Docker
+&lt;div id="integrating-ollama-ai-models-and-open-webui-on-docker" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#integrating-ollama-ai-models-and-open-webui-on-docker" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">Introduction
+&lt;div id="introduction" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#introduction" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>Ollama, Opensource LLM Framework from Meta, provides a powerful way to work with large language models (LLMs) efficiently. While Open WebUI is a user-friendly interface that simplifies interaction with Ollama-hosted AI models. You can host Ollama and WebUI on your local machine. By using Docker, we can containerize these components, ensuring a seamless and reproducible setup across different environments. This guide will walk you through integrating Ollama and Open WebUI within Docker.&lt;/p></description></item><item><title>Exploring the Local Location of Ollama Models on WSL2</title><link>https://dasarpai.github.io/dsblog/exploring-ollama-models-location-on-wsl2/</link><pubDate>Mon, 17 Feb 2025 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/exploring-ollama-models-location-on-wsl2/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6220-Exploring-the-Local-Location-of-Ollama-Models-on-wsl2_hu_33e001edd4239871.jpg 330w,
+/images/dspost/dsp6220-Exploring-the-Local-Location-of-Ollama-Models-on-wsl2_hu_7e427479740b4ca2.jpg 660w,
+/images/dspost/dsp6220-Exploring-the-Local-Location-of-Ollama-Models-on-wsl2_hu_aba693d6d4dcedc4.jpg 1024w,
+/images/dspost/dsp6220-Exploring-the-Local-Location-of-Ollama-Models-on-wsl2_hu_33141a00789a406.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6220-Exploring-the-Local-Location-of-Ollama-Models-on-wsl2_hu_33141a00789a406.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6220-Exploring-the-Local-Location-of-Ollama-Models-on-wsl2_hu_7e427479740b4ca2.jpg"
+alt="Exploring the Location of Ollama Models on Local Machine"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Exploring the Location of Ollama Models on Local Machine
+&lt;div id="exploring-the-location-of-ollama-models-on-local-machine" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#exploring-the-location-of-ollama-models-on-local-machine" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>Ollama stores each model as files in a folder. On the Linux service in this article, that folder was &lt;code>/usr/share/ollama/.ollama/models&lt;/code>. A copy you install for your own user often uses the home folder instead.&lt;/p></description></item><item><title>State of the Art Image Generation Models in Computer Vision: A Comprehensive Overview</title><link>https://dasarpai.github.io/dsblog/state-of-the-art-image-generation-models-in-computer-vision/</link><pubDate>Sun, 16 Feb 2025 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/state-of-the-art-image-generation-models-in-computer-vision/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6219-State-of-the-Art-Computer-Vision-Models_hu_500fbf06f714dbd2.jpg 330w,
+/images/dspost/dsp6219-State-of-the-Art-Computer-Vision-Models_hu_cfb4e11ea6e452a3.jpg 660w,
+/images/dspost/dsp6219-State-of-the-Art-Computer-Vision-Models_hu_f0958f0764681314.jpg 1024w,
+/images/dspost/dsp6219-State-of-the-Art-Computer-Vision-Models_hu_cc233ffabd3215fb.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6219-State-of-the-Art-Computer-Vision-Models_hu_cc233ffabd3215fb.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6219-State-of-the-Art-Computer-Vision-Models_hu_cfb4e11ea6e452a3.jpg"
+alt="State-of-the-Art 3D Image Generation Models"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">State of the Art Computer Vision Models
+&lt;div id="state-of-the-art-computer-vision-models" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#state-of-the-art-computer-vision-models" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">What are the different methods of Image generation?
+&lt;div id="what-are-the-different-methods-of-image-generation" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-are-the-different-methods-of-image-generation" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>There are several methods for image generation. Diffusion models are currently the state-of-the-art due to their balance of quality, flexibility, and scalability. However, other methods like GANs and autoregressive models remain relevant for specific use cases. Let&amp;rsquo;s see them one by one.&lt;/p></description></item><item><title>Exploring Tokenization and Embedding in NLP</title><link>https://dasarpai.github.io/dsblog/exploring-tokenization-and-embedding-in-nlp/</link><pubDate>Fri, 31 Jan 2025 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/exploring-tokenization-and-embedding-in-nlp/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6215-Exploring-Tokenization-in-AI_hu_37f6bc0f720ac898.jpg 330w,
+/images/dspost/dsp6215-Exploring-Tokenization-in-AI_hu_25ec2f91ee008c3e.jpg 660w,
+/images/dspost/dsp6215-Exploring-Tokenization-in-AI_hu_bd17144958ea9252.jpg 1024w,
+/images/dspost/dsp6215-Exploring-Tokenization-in-AI_hu_62e1e5b379526efe.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6215-Exploring-Tokenization-in-AI_hu_62e1e5b379526efe.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6215-Exploring-Tokenization-in-AI_hu_25ec2f91ee008c3e.jpg"
+alt="Exploring Tokenization and Embedding in NLP"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Exploring Tokenization and Embedding in NLP
+&lt;div id="exploring-tokenization-and-embedding-in-nlp" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#exploring-tokenization-and-embedding-in-nlp" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>Tokenization and embedding are key components of natural language processing (NLP) models. Sometimes people misunderstand tokenization and embedding and this article is to address those issues. This is in the question answer format and addressing following questions.&lt;/p></description></item><item><title>Understanding Contextual Embedding in Transformers</title><link>https://dasarpai.github.io/dsblog/understanding-contextual-embedding-in-transformers/</link><pubDate>Thu, 30 Jan 2025 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/understanding-contextual-embedding-in-transformers/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6214-Understanding-Contextual-Embedding-in-Transformer_hu_bd90127f02d8663f.jpg 330w,
+/images/dspost/dsp6214-Understanding-Contextual-Embedding-in-Transformer_hu_9c36c32acf7512be.jpg 660w,
+/images/dspost/dsp6214-Understanding-Contextual-Embedding-in-Transformer_hu_a0fd89561fbd7ef3.jpg 1024w,
+/images/dspost/dsp6214-Understanding-Contextual-Embedding-in-Transformer_hu_50029b5cb8a85f51.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6214-Understanding-Contextual-Embedding-in-Transformer_hu_50029b5cb8a85f51.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6214-Understanding-Contextual-Embedding-in-Transformer_hu_9c36c32acf7512be.jpg"
+alt="Understanding Contextual Embedding in Transformers"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h2 class="relative group">Introduction
+&lt;div id="introduction" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#introduction" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>Embedding can be confusing for many people, and contextual embedding performed by transformers can be even more perplexing. Even after gaining an understanding, many questions remain. In this article, we aim to address the following questions.&lt;/p>
+&lt;ul>
+&lt;li>What is Embedding?&lt;/li>
+&lt;li>What is Fixed Embedding?&lt;/li>
+&lt;li>How Transformers Handle Context&lt;/li>
+&lt;li>How this token &amp;lsquo;bank&amp;rsquo; and corresponding embedding is stored in embedding database?&lt;/li>
+&lt;li>How contextural embedding is generated?&lt;/li>
+&lt;li>What will be the output size of attention formula softmax?&lt;/li>
+&lt;li>What is meaning of a LLM has context length of 2 million tokens?&lt;/li>
+&lt;li>How many attention layers we keep in transformer like gpt4?&lt;/li>
+&lt;li>What is the meaning of 96 attention layers, are they attention head count?&lt;/li>
+&lt;/ul>
+&lt;h2 class="relative group">What is Embedding?
+&lt;div id="what-is-embedding" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-is-embedding" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>An embedding is a way to represent discrete data (like words or tokens) as continuous vectors of numbers.&lt;/p></description></item><item><title>Understanding the Working of CNN</title><link>https://dasarpai.github.io/dsblog/understanding-working-of-cnn/</link><pubDate>Wed, 29 Jan 2025 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/understanding-working-of-cnn/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6213-Understanding-Working-of-CNN_hu_60525591fcbedb36.jpg 330w,
+/images/dspost/dsp6213-Understanding-Working-of-CNN_hu_6dc5076fffa36fe3.jpg 660w,
+/images/dspost/dsp6213-Understanding-Working-of-CNN_hu_b6367dd16c6edb02.jpg 1024w,
+/images/dspost/dsp6213-Understanding-Working-of-CNN_hu_9e1a29c595dabcef.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6213-Understanding-Working-of-CNN_hu_9e1a29c595dabcef.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6213-Understanding-Working-of-CNN_hu_6dc5076fffa36fe3.jpg"
+alt="Understanding the Working of CNN"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Understanding the Working of CNN
+&lt;div id="understanding-the-working-of-cnn" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#understanding-the-working-of-cnn" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>In this article, we aim to delve deeper into the working of CNNs. This article is intended for readers who have a basic understanding of CNNs and have computation-related questions. If you have any other questions about CNNs, feel free to ask in the comments.&lt;/p></description></item><item><title>Power of Chinese AI Models</title><link>https://dasarpai.github.io/dsblog/power-of-chinese-ai-models/</link><pubDate>Tue, 28 Jan 2025 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/power-of-chinese-ai-models/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6212-Power-of-Chinese-AI-Models_hu_db056ee71ad59b9b.jpg 330w,
+/images/dspost/dsp6212-Power-of-Chinese-AI-Models_hu_79b15ce1e8e220f0.jpg 660w,
+/images/dspost/dsp6212-Power-of-Chinese-AI-Models_hu_e4e64da76b95c687.jpg 1024w,
+/images/dspost/dsp6212-Power-of-Chinese-AI-Models_hu_53017dc538b6390d.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6212-Power-of-Chinese-AI-Models_hu_53017dc538b6390d.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6212-Power-of-Chinese-AI-Models_hu_79b15ce1e8e220f0.jpg"
+alt="Power of Chinese AI Models"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Power of Chinese AI Models
+&lt;div id="power-of-chinese-ai-models" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#power-of-chinese-ai-models" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">Introduction
+&lt;div id="introduction" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#introduction" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>After the Deepseek R1 turmoil in the market, there has been a shift in attention towards China. The West is now looking towards the East, and even those in the East are turning their gaze northward.&lt;/p></description></item><item><title>Exploring Types of Models</title><link>https://dasarpai.github.io/dsblog/exploring-types-of-models/</link><pubDate>Sat, 25 Jan 2025 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/exploring-types-of-models/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6209-Exploring-Types-of-Models_hu_867aecb3937ba833.jpg 330w,
+/images/dspost/dsp6209-Exploring-Types-of-Models_hu_54c08bdd52f4e2e1.jpg 660w,
+/images/dspost/dsp6209-Exploring-Types-of-Models_hu_24106e04f5cd1ce.jpg 1024w,
+/images/dspost/dsp6209-Exploring-Types-of-Models_hu_1228ff6c53986a6b.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6209-Exploring-Types-of-Models_hu_1228ff6c53986a6b.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6209-Exploring-Types-of-Models_hu_54c08bdd52f4e2e1.jpg"
+alt="Exploring Types of Models"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Understanding Different Types of Models
+&lt;div id="understanding-different-types-of-models" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#understanding-different-types-of-models" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">Introduction
+&lt;div id="introduction" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#introduction" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>A model is a simplified representation or abstraction of a system, concept, or phenomenon around us. It is used to analyze, understand, predict, or simulate real-world behavior. Models can take many forms, depending on the context in which they are used. For example you also say that I have created a Data Model, Functional Model, UI Model, Simulation Model etc.&lt;/p></description></item><item><title>Exploring AI Agents</title><link>https://dasarpai.github.io/dsblog/exploring-ai-agents/</link><pubDate>Thu, 23 Jan 2025 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/exploring-ai-agents/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6207-Exploring-AI-Agents_hu_f528cc743cc9570c.jpg 330w,
+/images/dspost/dsp6207-Exploring-AI-Agents_hu_fd5b342d13f22610.jpg 660w,
+/images/dspost/dsp6207-Exploring-AI-Agents_hu_256f43445b2420f9.jpg 1024w,
+/images/dspost/dsp6207-Exploring-AI-Agents_hu_8accaf625f50f103.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6207-Exploring-AI-Agents_hu_8accaf625f50f103.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6207-Exploring-AI-Agents_hu_fd5b342d13f22610.jpg"
+alt="Exploring AI Agents"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Exploring AI Agents
+&lt;div id="exploring-ai-agents" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#exploring-ai-agents" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">Introduction
+&lt;div id="introduction" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#introduction" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>As of the start of 2025, we are hearing a lot of buzz around Agents, Workflow, System, AI Employee etc. In this article, we are trying to understand some important concepts around these terms in question answer format. These answers are derived from general AI knowledge, principles, and concepts based on publicly available information about AI agents, workflows, and systems. Specific sources include academic literature, industry whitepapers, and commonly understood practices in AI development and usage.&lt;/p></description></item><item><title>Adapting AI Models to the Latest Information: Methods and Approaches</title><link>https://dasarpai.github.io/dsblog/adapting-ai-models-to-the-latest-information/</link><pubDate>Fri, 17 Jan 2025 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/adapting-ai-models-to-the-latest-information/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6202-Adapting-AI-Models-to-the-Latest-Information_hu_5bbcd35912be4f0f.jpg 330w,
+/images/dspost/dsp6202-Adapting-AI-Models-to-the-Latest-Information_hu_225822ffc4c068b0.jpg 660w,
+/images/dspost/dsp6202-Adapting-AI-Models-to-the-Latest-Information_hu_5c2ede2e2abfa49e.jpg 1024w,
+/images/dspost/dsp6202-Adapting-AI-Models-to-the-Latest-Information_hu_ca3aaa91ba43e553.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6202-Adapting-AI-Models-to-the-Latest-Information_hu_ca3aaa91ba43e553.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6202-Adapting-AI-Models-to-the-Latest-Information_hu_225822ffc4c068b0.jpg"
+alt=""
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Adapting AI Models to the Latest Information: Methods and Approaches
+&lt;div id="adapting-ai-models-to-the-latest-information-methods-and-approaches" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#adapting-ai-models-to-the-latest-information-methods-and-approaches" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">Introduction
+&lt;div id="introduction" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#introduction" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>Artificial Intelligence offers numerous advantages over traditional search engines like Google or Bing, but it also has a notable limitation: its knowledge is often frozen in the past. Unless a model is retrained or updated with newly available data, it cannot respond effectively to current business, political, social, or scientific developments.&lt;/p></description></item><item><title>Visualizing Transformers and Attention</title><link>https://dasarpai.github.io/dsblog/visualizing-transformers-and-attention/</link><pubDate>Fri, 13 Dec 2024 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/visualizing-transformers-and-attention/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6189-Visualizing-transformers-and-attention_hu_6129dc097359d342.jpg 330w,
+/images/dspost/dsp6189-Visualizing-transformers-and-attention_hu_b2bd80267b38476b.jpg 660w,
+/images/dspost/dsp6189-Visualizing-transformers-and-attention_hu_4b2ba5ab587d2dca.jpg 1024w,
+/images/dspost/dsp6189-Visualizing-transformers-and-attention_hu_700aa6231becbf.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6189-Visualizing-transformers-and-attention_hu_700aa6231becbf.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6189-Visualizing-transformers-and-attention_hu_b2bd80267b38476b.jpg"
+alt="Visualizing transformers and attention"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Visualizing Transformers and Attention
+&lt;div id="visualizing-transformers-and-attention" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#visualizing-transformers-and-attention" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>This is the summary note from Grant Sanderson&amp;rsquo;s talk at TNG Big Tech 2024. My earlir article on transformers can be found &lt;a href="https://dasarpai.github.io/dsblog/transformers-demystified-a-step-by-step-guide">here&lt;/a>&lt;/p>
+&lt;h2 class="relative group">&lt;strong>Transformers and Their Flexibility&lt;/strong>
+&lt;div id="transformers-and-their-flexibility" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#transformers-and-their-flexibility" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>📜 &lt;strong>Origin:&lt;/strong> Introduced in 2017 in the &amp;ldquo;Attention is All You Need&amp;rdquo; paper, originally for machine translation.&lt;/li>
+&lt;li>🌍 &lt;strong>Applications Beyond Translation:&lt;/strong> Used in transcription (e.g., Whisper), text-to-speech, and even image classification.&lt;/li>
+&lt;li>🤖 &lt;strong>Chatbot Models:&lt;/strong> Focused on models trained to predict the next token in a sequence, generating text iteratively one token at a time.&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">&lt;strong>Next Token Prediction and Creativity&lt;/strong>
+&lt;div id="next-token-prediction-and-creativity" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#next-token-prediction-and-creativity" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>🔮 &lt;strong>Prediction Process:&lt;/strong> Predicts probabilities for possible next tokens, selects one, and repeats the process.&lt;/li>
+&lt;li>🌡️ &lt;strong>Temperature Control:&lt;/strong> Adjusting randomness in token selection affects creativity vs. predictability in outputs.&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">&lt;strong>Tokens and Tokenization&lt;/strong>
+&lt;div id="tokens-and-tokenization" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#tokens-and-tokenization" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>🧩 &lt;strong>What are Tokens?&lt;/strong> Subdivisions of input data (words, subwords, punctuation, or image patches).&lt;/li>
+&lt;li>🔡 &lt;strong>Why Not Characters?&lt;/strong> Using characters increases context size and computational complexity; tokens balance meaning and computational efficiency.&lt;/li>
+&lt;li>📖 &lt;strong>Byte Pair Encoding (BPE):&lt;/strong> A common method for tokenization.&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">&lt;strong>Embedding Tokens into Vectors&lt;/strong>
+&lt;div id="embedding-tokens-into-vectors" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#embedding-tokens-into-vectors" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>📏 &lt;strong>Embedding:&lt;/strong> Tokens are mapped to high-dimensional vectors representing their meaning.&lt;/li>
+&lt;li>🗺️ &lt;strong>Contextual Meaning:&lt;/strong> Vectors evolve through the network to capture context, disambiguate meaning, and encode relationships.&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">&lt;strong>The Attention Mechanism&lt;/strong>
+&lt;div id="the-attention-mechanism" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#the-attention-mechanism" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>🔍 &lt;strong>Purpose:&lt;/strong> Enables tokens to &amp;ldquo;attend&amp;rdquo; to others, updating their vectors based on relevance.&lt;/li>
+&lt;li>🔑 &lt;strong>Key Components:&lt;/strong>
+&lt;ul>
+&lt;li>Query Matrix: Encodes what a token is &amp;ldquo;looking for.&amp;rdquo;&lt;/li>
+&lt;li>Key Matrix: Encodes how a token responds to queries.&lt;/li>
+&lt;li>Value Matrix: Encodes information passed between tokens.&lt;/li>
+&lt;/ul>
+&lt;/li>
+&lt;li>🧮 &lt;strong>Calculations:&lt;/strong>
+&lt;ul>
+&lt;li>Dot Product: Measures alignment between keys and queries.&lt;/li>
+&lt;li>Softmax: Converts dot products into normalized weights for updates.&lt;/li>
+&lt;/ul>
+&lt;/li>
+&lt;li>⛓️ &lt;strong>Masked Attention:&lt;/strong> Ensures causality by blocking future tokens from influencing past ones.&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">&lt;strong>Multi-Headed Attention&lt;/strong>
+&lt;div id="multi-headed-attention" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#multi-headed-attention" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>💡 &lt;strong>Parallel Heads:&lt;/strong> Multiple attention heads allow different types of relationships (e.g., grammar, semantic context) to be processed simultaneously.&lt;/li>
+&lt;li>🚀 &lt;strong>Efficiency on GPUs:&lt;/strong> Designed to maximize parallelization for faster computation.&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">&lt;strong>Multi-Layer Perceptrons (MLPs)&lt;/strong>
+&lt;div id="multi-layer-perceptrons-mlps" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#multi-layer-perceptrons-mlps" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>🤔 &lt;strong>Role in Transformers:&lt;/strong>
+&lt;ul>
+&lt;li>Add capacity for general knowledge and non-contextual reasoning.&lt;/li>
+&lt;li>Store facts learned during training, e.g., associations like &amp;ldquo;Michael Jordan plays basketball.&amp;rdquo;&lt;/li>
+&lt;/ul>
+&lt;/li>
+&lt;li>🔢 &lt;strong>Parameters:&lt;/strong> MLPs hold the majority of the model’s parameters.&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">&lt;strong>Training Transformers&lt;/strong>
+&lt;div id="training-transformers" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#training-transformers" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>📚 &lt;strong>Learning Framework:&lt;/strong>
+&lt;ul>
+&lt;li>Models are trained on vast datasets using next-token prediction, requiring no manual labels.&lt;/li>
+&lt;li>&lt;strong>Cost Function:&lt;/strong> Measures prediction accuracy using negative log probabilities, guiding parameter updates.&lt;/li>
+&lt;/ul>
+&lt;/li>
+&lt;li>🏔️ &lt;strong>Optimization:&lt;/strong> Gradient descent navigates a high-dimensional cost surface to minimize error.&lt;/li>
+&lt;li>🌐 &lt;strong>Pretraining:&lt;/strong> Allows large-scale unsupervised learning before fine-tuning with human feedback.&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">&lt;strong>Embedding Space and High Dimensions&lt;/strong>
+&lt;div id="embedding-space-and-high-dimensions" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#embedding-space-and-high-dimensions" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>🔄 &lt;strong>Semantic Clusters:&lt;/strong> Similar words cluster together; directions in the space encode relationships (e.g., gender: King - Male + Female = Queen).&lt;/li>
+&lt;li>🌌 &lt;strong>High Dimensionality:&lt;/strong> Embedding spaces have thousands of dimensions, enabling distinct representations of complex concepts.&lt;/li>
+&lt;li>📈 &lt;strong>Scaling Efficiency:&lt;/strong> High-dimensional spaces allow exponentially more &amp;ldquo;almost orthogonal&amp;rdquo; directions for encoding meanings.&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">&lt;strong>Practical Applications&lt;/strong>
+&lt;div id="practical-applications" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#practical-applications" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>✍️ &lt;strong>Language Models:&lt;/strong> Effective for chatbots, summarization, and more due to their generality and parallel processing.&lt;/li>
+&lt;li>🖼️ &lt;strong>Multimodal Models:&lt;/strong> Transformers can integrate text, images, and sound by treating all as tokens in a unified framework.&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">&lt;strong>Challenges and Limitations&lt;/strong>
+&lt;div id="challenges-and-limitations" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#challenges-and-limitations" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>📏 &lt;strong>Context Size Limitations:&lt;/strong> Attention grows quadratically with context size, requiring optimization for large contexts.&lt;/li>
+&lt;li>♻️ &lt;strong>Inference Redundancy:&lt;/strong> Token-by-token generation can involve redundant computations; caching mitigates this at inference time.&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">&lt;strong>Engineering and Design&lt;/strong>
+&lt;div id="engineering-and-design" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#engineering-and-design" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>🛠️ &lt;strong>Hardware Optimization:&lt;/strong> Transformers are designed to exploit GPUs&amp;rsquo; parallelism for efficient matrix multiplication.&lt;/li>
+&lt;li>🔗 &lt;strong>Residual Connections:&lt;/strong> Baked into the architecture to enhance stability and ease of training.&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 class="relative group">&lt;strong>The Power of Scale&lt;/strong>
+&lt;div id="the-power-of-scale" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#the-power-of-scale" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>📈 &lt;strong>Scaling Laws:&lt;/strong> Larger models and more data improve performance, often qualitatively.&lt;/li>
+&lt;li>🔄 &lt;strong>Self-Supervised Pretraining:&lt;/strong> Enables training on vast unlabeled datasets before fine-tuning.&lt;/li>
+&lt;/ul>
+&lt;h2 class="relative group">&lt;strong>BPE (Byte Pair Encoding)&lt;/strong>
+&lt;div id="bpe-byte-pair-encoding" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#bpe-byte-pair-encoding" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>BPE is a widely used tokenization method in natural language processing (NLP) and machine learning. It is designed to balance between breaking text into characters and full words by representing text as a sequence of subword units. This approach helps models handle rare and unseen words effectively while keeping the vocabulary size manageable.&lt;/p></description></item><item><title>AI Models and Creators</title><link>https://dasarpai.github.io/dsblog/ai-models-and-creators/</link><pubDate>Tue, 10 Dec 2024 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/ai-models-and-creators/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6187-ai-models-and-creators_hu_e11fe93261464b46.jpg 330w,
+/images/dspost/dsp6187-ai-models-and-creators_hu_17eca5aebe2a1355.jpg 660w,
+/images/dspost/dsp6187-ai-models-and-creators_hu_9b29d5b90d4681a6.jpg 1024w,
+/images/dspost/dsp6187-ai-models-and-creators_hu_5fc0b3cf758bdf33.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6187-ai-models-and-creators_hu_5fc0b3cf758bdf33.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6187-ai-models-and-creators_hu_17eca5aebe2a1355.jpg"
+alt="AI Models and Creators"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">AI Models and Creators
+&lt;div id="ai-models-and-creators" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#ai-models-and-creators" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">Popular Models and Their Creator
+&lt;div id="popular-models-and-their-creator" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#popular-models-and-their-creator" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ol>
+&lt;li>Nova - Amazon&lt;/li>
+&lt;li>Gemini, Gemma - Google&lt;/li>
+&lt;li>Granite - Oracle&lt;/li>
+&lt;li>GPT - OpenAI&lt;/li>
+&lt;li>Phi - Microsoft Azure&lt;/li>
+&lt;li>Einstein - Salesforce&lt;/li>
+&lt;li>Joule - SAP&lt;/li>
+&lt;li>Grok - X (formerly Twitter)&lt;/li>
+&lt;li>Llama - Meta&lt;/li>
+&lt;li>Qwen - Alibaba&lt;/li>
+&lt;li>Claude - Anthropic&lt;/li>
+&lt;li>Bard - Google&lt;/li>
+&lt;li>PaLM - Google&lt;/li>
+&lt;li>Mistral - Mistral AI&lt;/li>
+&lt;li>Falcon - Technology Innovation Institute (TII), UAE&lt;/li>
+&lt;li>Gato - DeepMind&lt;/li>
+&lt;li>Jasper - Jasper AI&lt;/li>
+&lt;li>Bloom - BigScience (collaborative project)&lt;/li>
+&lt;li>Ernie - Baidu&lt;/li>
+&lt;li>Alpaca - Stanford University (fine-tuned LLaMA model)&lt;/li>
+&lt;li>Stable Diffusion - Stability AI&lt;/li>
+&lt;li>HuggingChat - Hugging Face&lt;/li>
+&lt;li>Cohere of Command&lt;/li>
+&lt;li>Alpha fold of deepmind&lt;/li>
+&lt;/ol>
+&lt;h2 class="relative group">Models Developed by Microsoft
+&lt;div id="models-developed-by-microsoft" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#models-developed-by-microsoft" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>Microsoft has developed or collaborated on several AI models and frameworks, especially as part of its Azure AI ecosystem and its partnership with OpenAI. Below is a list of models and AI systems associated with Microsoft:&lt;/p></description></item><item><title>Exploring GGUF and Other Model Formats</title><link>https://dasarpai.github.io/dsblog/exploring-gguf-and-other-model-formats/</link><pubDate>Tue, 12 Nov 2024 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/exploring-gguf-and-other-model-formats/</guid><description>&lt;p>
+&lt;figure>
+&lt;img class="my-0 rounded-md" loading="lazy" src="https://dasarpai.github.io/assets/images/dspost/dsp6180-exploring-gguf.jpg" alt="Understanding GGUF and Other Model Formats in Machine Learning" />
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">&lt;strong>Understanding GGUF and Other Model Formats in Machine Learning&lt;/strong>
+&lt;div id="understanding-gguf-and-other-model-formats-in-machine-learning" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#understanding-gguf-and-other-model-formats-in-machine-learning" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>As machine learning models continue to grow in complexity, the need for efficient, flexible, and versatile model formats becomes more pronounced. While formats like ONNX, TensorFlow’s SavedModel, and PyTorch’s native format have been around for some time, newer formats like GGUF are gaining attention for their unique benefits. This article explores these formats, their use cases, and how they support various aspects of machine learning, including deployment, compatibility, and optimization.&lt;/p></description></item><item><title>Exploring AnythingLLM</title><link>https://dasarpai.github.io/dsblog/exploring-anythingllm/</link><pubDate>Mon, 11 Nov 2024 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/exploring-anythingllm/</guid><description>&lt;p>
+&lt;figure>
+&lt;img class="my-0 rounded-md" loading="lazy" src="https://dasarpai.github.io/assets/images/dspost/dsp6179-exploring-anythingllm.jpg" alt="Exploring AnythingLLM " />
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Exploring AnythingLLM
+&lt;div id="exploring-anythingllm" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#exploring-anythingllm" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;div class="mermaid td-compact" align="center">
+&lt;pre>
+%%{init: {"flowchart": {"rankSpacing": 18, "wrappingWidth": 480}}}%%
+flowchart TD
+A["Your documents"]
+B["Embeddings"]
+C["Vector store"]
+D["Chat model"]
+A --> B --> C --> D
+&lt;/pre>
+&lt;/div>
+&lt;p>AnythingLLM is a local app that runs that chain: it turns your files into embeddings, stores them, and lets a chat model answer from them.&lt;/p>
+&lt;h2 class="relative group">What is AnythingLLM?
+&lt;div id="what-is-anythingllm" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-is-anythingllm" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>AnythingLLM is an open-source project developed by Mintplex Labs that offers a highly flexible platform for creating personalized language models and knowledge databases. It operates using Retrieval-Augmented Generation (RAG), which combines language models with data from custom document collections. AnythingLLM supports embedding models (e.g., BERT), language models, and vector databases to index and query data, allowing users to fine-tune or deploy various models tailored to their needs, from local deployments to cloud integrations with OpenAI or Azure OpenAI.&lt;/p></description></item><item><title>Transfer Learning Key AI Techniques Explained</title><link>https://dasarpai.github.io/dsblog/transfer-learning-key-ai-techniques-explained/</link><pubDate>Fri, 25 Oct 2024 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/transfer-learning-key-ai-techniques-explained/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6172-Transfer-Learning-Key-AI-Techniques-Explained_hu_57f6c6b384e052a6.jpg 330w,
+/images/dspost/dsp6172-Transfer-Learning-Key-AI-Techniques-Explained_hu_6354ff9d94c0269.jpg 660w,
+/images/dspost/dsp6172-Transfer-Learning-Key-AI-Techniques-Explained_hu_b73825a92916529f.jpg 1024w,
+/images/dspost/dsp6172-Transfer-Learning-Key-AI-Techniques-Explained_hu_bb8e633db9047c3d.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6172-Transfer-Learning-Key-AI-Techniques-Explained_hu_bb8e633db9047c3d.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6172-Transfer-Learning-Key-AI-Techniques-Explained_hu_6354ff9d94c0269.jpg"
+alt="Transfer Learning Key AI Techniques Explained"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Transfer Learning Key AI Techniques Explained
+&lt;div id="transfer-learning-key-ai-techniques-explained" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#transfer-learning-key-ai-techniques-explained" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>In this article we will understand some important concepts used within machine learning.&lt;/p>
+&lt;ul>
+&lt;li>What is in-context Learning?&lt;/li>
+&lt;li>What is Prompt-Engineering?&lt;/li>
+&lt;li>What is the relationship between Prompt Engineering and In-Context Learning?&lt;/li>
+&lt;li>What is Zero-shot learning?&lt;/li>
+&lt;li>How Zero-shot learning is different from In-context Learning?&lt;/li>
+&lt;li>What is Meta-Learning?&lt;/li>
+&lt;li>What is Few-shot learning?&lt;/li>
+&lt;li>Do we need foundational models for Meta-learning and Few-shot learning?&lt;/li>
+&lt;li>What is transfer learning?&lt;/li>
+&lt;li>How do we do transfer learning from existing model?&lt;/li>
+&lt;li>What is finetuning?&lt;/li>
+&lt;li>Which layers to update, what weight to update during finetuning?&lt;/li>
+&lt;/ul>
+&lt;h2 class="relative group">Prompt Engineering, In Context Learning and Zero-shot Learning
+&lt;div id="prompt-engineering-in-context-learning-and-zero-shot-learning" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#prompt-engineering-in-context-learning-and-zero-shot-learning" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;h3 class="relative group">What is in-context Learning?
+&lt;div id="what-is-in-context-learning" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-is-in-context-learning" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h3>
+&lt;p>In-Context Learning refers to a model&amp;rsquo;s ability to adapt its responses based on the context provided in the input prompt without updating its parameters or undergoing explicit training. The model uses the examples, instructions, or context given in the input to influence its behavior during inference.&lt;/p></description></item><item><title>Types of Large Language Models (LLM)</title><link>https://dasarpai.github.io/dsblog/types-of-llm/</link><pubDate>Thu, 24 Oct 2024 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/types-of-llm/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6171-Types-of-LLM_hu_2d09953f7ef10b3b.jpg 330w,
+/images/dspost/dsp6171-Types-of-LLM_hu_c07c141d3cc1f8a5.jpg 660w,
+/images/dspost/dsp6171-Types-of-LLM_hu_a997f425a1a1adfd.jpg 1024w,
+/images/dspost/dsp6171-Types-of-LLM_hu_2bd862fcc6d83fac.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6171-Types-of-LLM_hu_2bd862fcc6d83fac.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6171-Types-of-LLM_hu_c07c141d3cc1f8a5.jpg"
+alt=""
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h2 class="relative group">&lt;strong>Introduction:&lt;/strong>
+&lt;div id="introduction" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#introduction" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>The world of Generative AI (GenAI) is expanding at an astonishing rate, with new models emerging almost daily, each sporting unique names, capabilities, versions, and sizes. For AI professionals, keeping track of these models can feel like a full-time job. But for business users, IT professionals, and software developers trying to make the right choice, understanding the model’s name and what it represents can seem overwhelming. Wouldn’t it be helpful if we could decode the meaning behind these names to know if a model fits our needs and is worth the investment? In this article, we’ll break down how the names of GenAI models can reveal clues about their functionality and suitability for specific tasks, helping you make informed decisions with confidence.&lt;/p></description></item><item><title>AI/ML with Oracle Cloud</title><link>https://dasarpai.github.io/dsblog/ai-ml-with-oracle-cloud/</link><pubDate>Sat, 19 Oct 2024 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/ai-ml-with-oracle-cloud/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6166-AI-ML-With-Oracle-Cloud_hu_af36097105c53788.jpg 330w,
+/images/dspost/dsp6166-AI-ML-With-Oracle-Cloud_hu_855adfafa1feab98.jpg 660w,
+/images/dspost/dsp6166-AI-ML-With-Oracle-Cloud_hu_aa3dce08bceda965.jpg 1024w,
+/images/dspost/dsp6166-AI-ML-With-Oracle-Cloud_hu_7e435b859b5bdf53.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6166-AI-ML-With-Oracle-Cloud_hu_7e435b859b5bdf53.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6166-AI-ML-With-Oracle-Cloud_hu_855adfafa1feab98.jpg"
+alt="AI/ML with Oracle Cloud"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">AI/ML with Oracle Cloud
+&lt;div id="aiml-with-oracle-cloud" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#aiml-with-oracle-cloud" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">&lt;a href="https://docs.oracle.com/en-us/iaas/Content/services.htm" target="_blank">Oracle Infrastructure Services&lt;/a>
+&lt;div id="oracle-infrastructure-services" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#oracle-infrastructure-services" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>Register for &lt;a href="https://www.oracle.com/cloud/free/?source=:ow:o:h:po:OHPPanel1nav0625&amp;amp;intcmp=:ow:o:h:po:OHPPanel1nav0625" target="_blank">Oracle Cloud Free Tier&lt;/a>&lt;/p>
+&lt;h2 class="relative group">Oracle AI Main services
+&lt;div id="oracle-ai-main-services" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#oracle-ai-main-services" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>&lt;a href="https://cloud.oracle.com/digital-assistant/oda-instances?region=ap-mumbai-1" target="_blank">Digital Assistant&lt;/a>&lt;/li>
+&lt;li>&lt;a href="https://docs.oracle.com/en-us/iaas/Content/document-understanding/using/home.htm" target="_blank">Document Understanding&lt;/a>&lt;/li>
+&lt;li>&lt;a href="https://docs.oracle.com/en-us/iaas/language/using/pretrain-models.htm#lang-detect" target="_blank">Language&lt;/a>&lt;/li>
+&lt;li>&lt;a href="https://docs.oracle.com/en-us/iaas/Content/vision/using/pretrained-model-using-image.htm" target="_blank">Vision&lt;/a>&lt;/li>
+&lt;li>&lt;a href="https://docs.oracle.com/en-us/iaas/Content/speech/home.htm" target="_blank">Speech&lt;/a>&lt;/li>
+&lt;li>&lt;a href="https://docs.oracle.com/en-us/iaas/Content/Streaming/home.htm" target="_blank">Stream&lt;/a>&lt;/li>
+&lt;li>&lt;a href="https://docs.oracle.com/en-us/iaas/process-automation/oci-process-automation/overview-oci-process-automation.html" target="_blank">Cloud Infra Automation&lt;/a>&lt;/li>
+&lt;/ul>
+&lt;h2 class="relative group">&lt;a href="https://docs.oracle.com/en-us/iaas/Content/generative-ai/home.htm" target="_blank">Generative AI&lt;/a>
+&lt;div id="generative-ai" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#generative-ai" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>Generative AI is a fully managed Oracle Cloud Infrastructure service that provides a set of state-of-the-art, customizable large language models (LLMs) that cover a wide range of use cases, including chat, text generation, summarization, and creating text embeddings.&lt;/p></description></item><item><title>Exploring Synthetic Data Generation Capabilities</title><link>https://dasarpai.github.io/dsblog/exploring-synthetic-data-generation-capabilities/</link><pubDate>Wed, 16 Oct 2024 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/exploring-synthetic-data-generation-capabilities/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6163-Exploring-Synthetic-Data-Generation-Capabilities_hu_6eed94067d5865b8.jpg 330w,
+/images/dspost/dsp6163-Exploring-Synthetic-Data-Generation-Capabilities_hu_1ca8672370e5edad.jpg 660w,
+/images/dspost/dsp6163-Exploring-Synthetic-Data-Generation-Capabilities_hu_f4faf65dba390de3.jpg 1024w,
+/images/dspost/dsp6163-Exploring-Synthetic-Data-Generation-Capabilities_hu_55a1c41f7c7848ec.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6163-Exploring-Synthetic-Data-Generation-Capabilities_hu_55a1c41f7c7848ec.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6163-Exploring-Synthetic-Data-Generation-Capabilities_hu_1ca8672370e5edad.jpg"
+alt="Exploring Synthetic Data Generation Capabilities"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Exploring Synthetic Data Generation Capabilities
+&lt;div id="exploring-synthetic-data-generation-capabilities" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#exploring-synthetic-data-generation-capabilities" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">Is this article for me?
+&lt;div id="is-this-article-for-me" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#is-this-article-for-me" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>Are you looking answers to these questions?&lt;/p>
+&lt;ul>
+&lt;li>What is Synthetic Data?&lt;/li>
+&lt;li>What is data anonymization?&lt;/li>
+&lt;li>What are different techniques for generating Anonymized Data?&lt;/li>
+&lt;li>Why is anonymizing not sufficient to address PII data issues?&lt;/li>
+&lt;li>When there is lots of data available around then why do we need synthetic data?&lt;/li>
+&lt;li>What are the challenges in synthetic data generation?&lt;/li>
+&lt;li>What are the tools for Synthetic Data Generator for Marketing&lt;/li>
+&lt;li>What are the tools for Graph Synthetic Data generation?&lt;/li>
+&lt;li>List of popular synthetic data generation tools for different industries&lt;/li>
+&lt;/ul>
+&lt;h2 class="relative group">What is Synthetic Data?
+&lt;div id="what-is-synthetic-data" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-is-synthetic-data" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>&lt;strong>Synthetic data&lt;/strong> is artificially generated data that mimics the characteristics and statistical properties of real-world data but is not derived directly from real-world events or observations. It is created using algorithms, simulations, or models to represent patterns, structures, and relationships found in actual datasets. Synthetic data can take various forms, such as text, images, audio, or structured tabular data, depending on the context. It is used across various industries to train AI models, simulate environments, and conduct research.&lt;/p></description></item><item><title>Exploring Dense Embedding Models in AI</title><link>https://dasarpai.github.io/dsblog/exploring-dense-embedding-models-in-ai/</link><pubDate>Thu, 10 Oct 2024 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/exploring-dense-embedding-models-in-ai/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6157-Exploring-Dense-Embedding-Models-in-AI_hu_aec88cf565c76f2.jpg 330w,
+/images/dspost/dsp6157-Exploring-Dense-Embedding-Models-in-AI_hu_ccbc32412dffaa0e.jpg 660w,
+/images/dspost/dsp6157-Exploring-Dense-Embedding-Models-in-AI_hu_55c239371f9dc992.jpg 1024w,
+/images/dspost/dsp6157-Exploring-Dense-Embedding-Models-in-AI_hu_724d3d5bfe612495.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6157-Exploring-Dense-Embedding-Models-in-AI_hu_724d3d5bfe612495.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6157-Exploring-Dense-Embedding-Models-in-AI_hu_ccbc32412dffaa0e.jpg"
+alt="Exploring Dense Embedding Models in AI"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h2 class="relative group">What is dense embedding in AI?
+&lt;div id="what-is-dense-embedding-in-ai" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-is-dense-embedding-in-ai" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>Dense embeddings are critical in many AI applications, particularly in deep learning, where they help reduce data complexity and enhance the model’s ability to generalize from patterns in data.&lt;/p>
+&lt;p>In artificial intelligence (AI), &lt;strong>dense embedding&lt;/strong> refers to a method of representing data (like words, sentences, images, or other inputs) as dense vectors in a continuous, lower-dimensional (lessor number of dimensions) space. These vectors, known as &lt;strong>embeddings&lt;/strong>, encode semantic information, enabling AI models to work with data in a more meaningful way.&lt;/p></description></item><item><title>Introduction to Perplexity AI</title><link>https://dasarpai.github.io/dsblog/introduction-to-perplexity-ai/</link><pubDate>Tue, 08 Oct 2024 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/introduction-to-perplexity-ai/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6156-Introduction-to-Perplexity-AI_hu_feb5052c9124581.jpg 330w,
+/images/dspost/dsp6156-Introduction-to-Perplexity-AI_hu_19cf7af65f379dc2.jpg 660w,
+/images/dspost/dsp6156-Introduction-to-Perplexity-AI_hu_dd61929f9afeb44d.jpg 1024w,
+/images/dspost/dsp6156-Introduction-to-Perplexity-AI_hu_267be3103e8d2ab4.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6156-Introduction-to-Perplexity-AI_hu_267be3103e8d2ab4.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6156-Introduction-to-Perplexity-AI_hu_19cf7af65f379dc2.jpg"
+alt="Introduction to Perplexity AI"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Introduction to Perplexity AI
+&lt;div id="introduction-to-perplexity-ai" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#introduction-to-perplexity-ai" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">What is Perplexity AI?
+&lt;div id="what-is-perplexity-ai" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-is-perplexity-ai" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>Perplexity AI Founded in 2022 is based in San Francisco, California. Perplexity AI is an AI-powered search engine that uses a large language model to answer questions and provide information. It is a free, open-source search engine that is built on top of the latest advancements in AI and natural language processing. Perplexity AI distinguishes itself as a unique blend of a search engine and an AI chatbot, offering several features that set it apart from traditional search engines like Google and other AI models such as ChatGPT.&lt;/p></description></item><item><title>Exploring Ollama &amp; LM Studio</title><link>https://dasarpai.github.io/dsblog/exploring-ollama/</link><pubDate>Wed, 18 Sep 2024 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/exploring-ollama/</guid><description>&lt;p>
+&lt;figure>
+&lt;img class="my-0 rounded-md" loading="lazy" src="https://dasarpai.github.io/assets/images/dspost/dsp6143-Exploring-Ollama.jpg" alt="Exploring Ollama &amp;amp; LM Studio" />
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Exploring Ollama &amp;amp; LM Studio
+&lt;div id="exploring-ollama--lm-studio" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#exploring-ollama--lm-studio" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">Is this article for me?
+&lt;div id="is-this-article-for-me" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#is-this-article-for-me" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>If you are looking answers to the following questions, then this article is for you:&lt;/p>
+&lt;p>&lt;strong>Part of the &lt;a href="https://dasarpai.github.io/dsblog/start-here/#if-you-want-to-run-llms-locally">Local LLM learning path&lt;/a>.&lt;/strong> Next: &lt;a href="https://dasarpai.github.io/dsblog/ollama-setup-and-running-models/">Ollama setup step-by-step&lt;/a>.&lt;/p>
+&lt;ul>
+&lt;li>Question: What is Ollama? Is it like Docker?&lt;/li>
+&lt;li>Question: How is Ollama different from Docker?&lt;/li>
+&lt;li>Question: How to install ollama on my machine?&lt;/li>
+&lt;li>Question: How to create customized LLM Model (docker like image)?&lt;/li>
+&lt;li>Question: What are the LLM available on ollama?&lt;/li>
+&lt;li>Question: Can we integrate these hundreds with different UI like ChatGPT?&lt;/li>
+&lt;li>Question: If I want to use all these Ollama models via Jupyter Notebook then what to do?&lt;/li>
+&lt;li>Question: Does Ollama have plugins like github copilot? Can I use those from my visual code?&lt;/li>
+&lt;li>Question: What kind of software are LM Studio or Ollama?&lt;/li>
+&lt;li>Question: What is LM Studio and how different it is from Ollama?&lt;/li>
+&lt;li>Question: What are different formats to save model, specifically LLMs?&lt;/li>
+&lt;li>Question: What is gguf model extention?&lt;/li>
+&lt;li>Question: If I have finetuned my models using clouds like aws sagemaker, vertexai, azure and kept there then can I use them inside my ollama and LM Studio?&lt;/li>
+&lt;/ul>
+&lt;h2 class="relative group">Question: What is Ollama? Is it like Docker?
+&lt;div id="question-what-is-ollama-is-it-like-docker" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#question-what-is-ollama-is-it-like-docker" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>Ollama is a platform designed to make running and interacting with large language models (LLMs) easier. It abstracts away the complexities of managing LLM models, GPU resources, and related configurations by offering a simple CLI interface. With Ollama, you can run, manage, and deploy LLMs locally or in various cloud environments without having to worry about the intricate details of setting up environments, downloading models, or configuring them.&lt;/p></description></item><item><title>Variations of Language Model in Huggingface</title><link>https://dasarpai.github.io/dsblog/variations-of-language-model-in-huggingface/</link><pubDate>Thu, 22 Aug 2024 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/variations-of-language-model-in-huggingface/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6138-Variations-of-Language-Model-in-Huggingface_hu_ead0a684888f55f6.jpg 330w,
+/images/dspost/dsp6138-Variations-of-Language-Model-in-Huggingface_hu_ae0f38f65766399d.jpg 660w,
+/images/dspost/dsp6138-Variations-of-Language-Model-in-Huggingface_hu_19656d17f0c99b33.jpg 1024w,
+/images/dspost/dsp6138-Variations-of-Language-Model-in-Huggingface_hu_3de9bce66adcdb0f.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6138-Variations-of-Language-Model-in-Huggingface_hu_3de9bce66adcdb0f.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6138-Variations-of-Language-Model-in-Huggingface_hu_ae0f38f65766399d.jpg"
+alt="Variations-of-LanguageModel"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Variations of Language Model in Huggingface
+&lt;div id="variations-of-language-model-in-huggingface" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#variations-of-language-model-in-huggingface" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">What the Model variable in Huggingface?
+&lt;div id="what-the-model-variable-in-huggingface" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-the-model-variable-in-huggingface" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>We know base moels like BERT, T5, GPT2, GPT3 etc are developed by researchers working with different companies. But when we look into huggingface model repository we see other models like GPT2LMHeadModel, GPT2ForSequenceClassification, etc what are these?&lt;/p></description></item><item><title>LLM Architecture and Training</title><link>https://dasarpai.github.io/dsblog/llm-architecture-and-training/</link><pubDate>Sun, 04 Aug 2024 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/llm-architecture-and-training/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6129-LLM-Architecture-and-Training_hu_aee7d42d3cdb3054.jpg 330w,
+/images/dspost/dsp6129-LLM-Architecture-and-Training_hu_2f6c58b0bad61274.jpg 660w,
+/images/dspost/dsp6129-LLM-Architecture-and-Training_hu_1d632e226972c712.jpg 1024w,
+/images/dspost/dsp6129-LLM-Architecture-and-Training_hu_58af0469d60f48a7.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6129-LLM-Architecture-and-Training_hu_58af0469d60f48a7.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6129-LLM-Architecture-and-Training_hu_2f6c58b0bad61274.jpg"
+alt="LLM-Architecture-and-Training"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">&lt;strong>Understanding LLM Architectures and Model Training&lt;/strong>
+&lt;div id="understanding-llm-architectures-and-model-training" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#understanding-llm-architectures-and-model-training" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>Large Language Models (LLMs) are transforming the field of artificial intelligence by enabling machines to understand and generate human language with unprecedented accuracy. This article delves into the architecture, training methods, and practical applications of LLMs. We’ll explore the core components that make these models so powerful and explain how they are trained and fine-tuned for real-world use cases.&lt;/p></description></item><item><title>Why to Finetune LLM?</title><link>https://dasarpai.github.io/dsblog/why-to-finetune-llm/</link><pubDate>Sun, 28 Jul 2024 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/why-to-finetune-llm/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6115-why-to-finetune-llm_hu_3eaad81f3ea52c8d.jpg 330w,
+/images/dspost/dsp6115-why-to-finetune-llm_hu_ae198c2d3773e15a.jpg 660w,
+/images/dspost/dsp6115-why-to-finetune-llm_hu_4a7988684301228d.jpg 1024w,
+/images/dspost/dsp6115-why-to-finetune-llm_hu_33ef6c3e4474afaf.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6115-why-to-finetune-llm_hu_33ef6c3e4474afaf.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6115-why-to-finetune-llm_hu_ae198c2d3773e15a.jpg"
+alt="Why to Finetune LLM?"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Finetuning, Fewshot Learning, Why and How?
+&lt;div id="finetuning-fewshot-learning-why-and-how" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#finetuning-fewshot-learning-why-and-how" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">Why to finetune a LLM?
+&lt;div id="why-to-finetune-a-llm" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#why-to-finetune-a-llm" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>Fine-tuning a large language model (LLM) can provide several benefits, depending on your specific needs and objectives. Here are some key reasons to consider fine-tuning an LLM:&lt;/p></description></item><item><title>Stanford Alpaca</title><link>https://dasarpai.github.io/dsblog/stanford-alpaca/</link><pubDate>Sat, 27 Jul 2024 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/stanford-alpaca/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6116-Stanford-Alpaca_hu_f60a0280ca9c36ae.jpg 330w,
+/images/dspost/dsp6116-Stanford-Alpaca_hu_850bfb88e1526c1f.jpg 660w,
+/images/dspost/dsp6116-Stanford-Alpaca_hu_66c8b9e00aa41485.jpg 1024w,
+/images/dspost/dsp6116-Stanford-Alpaca_hu_28bc1454dbf5972e.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6116-Stanford-Alpaca_hu_28bc1454dbf5972e.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6116-Stanford-Alpaca_hu_850bfb88e1526c1f.jpg"
+alt="Stanford-Alpaca"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Stanford Alpaca
+&lt;div id="stanford-alpaca" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#stanford-alpaca" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>Stanford Alpaca is an instruction-following LLaMA. The base model is LLaMA 7B, fine-tuned on 52,000 instruction examples.&lt;/p>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>&lt;/th>
+&lt;th>&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>Base model&lt;/td>
+&lt;td>LLaMA 7B&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Instruction examples&lt;/td>
+&lt;td>52,000&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Data in the repo&lt;/td>
+&lt;td>Those 52,000 examples&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Code in the repo&lt;/td>
+&lt;td>The generation code and the fine-tune code&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Claim&lt;/td>
+&lt;td>An instruction-following LLaMA&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h2 class="relative group">Introduction
+&lt;div id="introduction" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#introduction" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>&lt;a href="https://github.com/tatsu-lab/stanford_alpaca" target="_blank">Stanford Alpaca Github Report&lt;/a>&lt;/p></description></item><item><title>Understanding LLM GAN and Transformers</title><link>https://dasarpai.github.io/dsblog/understanding-llm-gan-and-transformers/</link><pubDate>Fri, 26 Jul 2024 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/understanding-llm-gan-and-transformers/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6127-Understanding-LLM-GAN-and-Transformers_hu_f9530b9cf981f706.jpg 330w,
+/images/dspost/dsp6127-Understanding-LLM-GAN-and-Transformers_hu_cd5b65063b8a0493.jpg 660w,
+/images/dspost/dsp6127-Understanding-LLM-GAN-and-Transformers_hu_d86f6d36807f73c9.jpg 1024w,
+/images/dspost/dsp6127-Understanding-LLM-GAN-and-Transformers_hu_305776edcab60598.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6127-Understanding-LLM-GAN-and-Transformers_hu_305776edcab60598.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6127-Understanding-LLM-GAN-and-Transformers_hu_cd5b65063b8a0493.jpg"
+alt="Understanding-LLM-GAN-Transformers"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Understanding LLM, GAN and Transformers
+&lt;div id="understanding-llm-gan-and-transformers" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#understanding-llm-gan-and-transformers" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">LLM Layers
+&lt;div id="llm-layers" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#llm-layers" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>Large Language Models (LLMs) are typically based on Transformer architectures, which consist of several types of layers that work together to process and generate text. Here are the primary kinds of layers found in an LLM:&lt;/p></description></item><item><title>Transformers Demystified A Step-by-Step Guide</title><link>https://dasarpai.github.io/dsblog/transformers-demystified-a-step-by-step-guide/</link><pubDate>Thu, 25 Jul 2024 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/transformers-demystified-a-step-by-step-guide/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6113-transformers-demystified-a-step-by-step-guide_hu_ab5c593cf1dc756e.jpg 330w,
+/images/dspost/dsp6113-transformers-demystified-a-step-by-step-guide_hu_da7cfd678e2d3085.jpg 660w,
+/images/dspost/dsp6113-transformers-demystified-a-step-by-step-guide_hu_ffe8b12d3db7f62f.jpg 1024w,
+/images/dspost/dsp6113-transformers-demystified-a-step-by-step-guide_hu_b85687cc37cb1d6c.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6113-transformers-demystified-a-step-by-step-guide_hu_b85687cc37cb1d6c.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6113-transformers-demystified-a-step-by-step-guide_hu_da7cfd678e2d3085.jpg"
+alt="Transformers Demystified A Step-by-Step Guide"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Transformers Demystified A Step-by-Step Guide
+&lt;div id="transformers-demystified-a-step-by-step-guide" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#transformers-demystified-a-step-by-step-guide" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>All modern Transformers are based on a paper &amp;ldquo;Attention is all you need&amp;rdquo;&lt;/p>
+&lt;h2 class="relative group">Introduction
+&lt;div id="introduction" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#introduction" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>This was the mother paper of all the transformer architectures we see today around NLP, Multimodal, Deep Learning. It was presented by Ashish Vaswani et al from Deep Learning / Google in 2017. We will discuss following and anything whatever question/observation/idea I have.&lt;/p></description></item><item><title>Topic Modeling with BERT</title><link>https://dasarpai.github.io/dsblog/topic-modeling-with-bert/</link><pubDate>Mon, 13 Nov 2023 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/topic-modeling-with-bert/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6105-Topic-Modeling-with-BERT_hu_a3b9daa05021c8a9.jpg 330w,
+/images/dspost/dsp6105-Topic-Modeling-with-BERT_hu_ec5133c898389210.jpg 660w,
+/images/dspost/dsp6105-Topic-Modeling-with-BERT_hu_810a3cc32ac6819e.jpg 1024w,
+/images/dspost/dsp6105-Topic-Modeling-with-BERT_hu_526612f272efea17.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6105-Topic-Modeling-with-BERT_hu_526612f272efea17.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6105-Topic-Modeling-with-BERT_hu_ec5133c898389210.jpg"
+alt="Topic Modeling with BERT"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Topic Modeling with BERT
+&lt;div id="topic-modeling-with-bert" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#topic-modeling-with-bert" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>Key steps in BERTopic modelling are as following.&lt;/p>
+&lt;ul>
+&lt;li>Use &amp;ldquo;Sentence Embedding&amp;rdquo; models to embed the sentences of the article&lt;/li>
+&lt;li>Reduce the dimensionality of embedding using UMAP&lt;/li>
+&lt;li>Cluster these documents (reduced dimensions) using HDBSAN&lt;/li>
+&lt;li>Use c-TF-IDF extract keywords, their frequency and IDF for each cluster.&lt;/li>
+&lt;li>MMR: Maximize Candidate Relevance. How many words in a topic can represent the topic?&lt;/li>
+&lt;li>Intertopic Distance Map&lt;/li>
+&lt;li>Use similarity matrix (heatmap), dandogram (hierarchical map), to visualize the topics and key_words.&lt;/li>
+&lt;li>Traction of topic over time period. Some may be irrelevant and for other traction may be increasing or decreasing.&lt;/li>
+&lt;/ul>
+&lt;h1 class="relative group">Installation
+&lt;div id="installation" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#installation" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-python" data-lang="python">&lt;span class="line">&lt;span class="cl">&lt;span class="c1"># Installation, with sentence-transformers, can be done using pypi:&lt;/span>
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="n">pip&lt;/span> &lt;span class="n">install&lt;/span> &lt;span class="n">bertopic&lt;/span>
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="c1"># If you want to install BERTopic with other embedding models, you can choose one of the following:&lt;/span>
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="c1"># Choose an embedding backend&lt;/span>
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="n">pip&lt;/span> &lt;span class="n">install&lt;/span> &lt;span class="n">bertopic&lt;/span>&lt;span class="p">[&lt;/span>&lt;span class="n">flair&lt;/span>&lt;span class="p">,&lt;/span> &lt;span class="n">gensim&lt;/span>&lt;span class="p">,&lt;/span> &lt;span class="n">spacy&lt;/span>&lt;span class="p">,&lt;/span> &lt;span class="n">use&lt;/span>&lt;span class="p">]&lt;/span>
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="c1"># Topic modeling with images&lt;/span>
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="n">pip&lt;/span> &lt;span class="n">install&lt;/span> &lt;span class="n">bertopic&lt;/span>&lt;span class="p">[&lt;/span>&lt;span class="n">vision&lt;/span>&lt;span class="p">]&lt;/span>
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>
+&lt;h1 class="relative group">Supported Topic Modelling Techniques
+&lt;div id="supported-topic-modelling-techniques" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#supported-topic-modelling-techniques" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>BERTopic supports all kinds of topic modeling techniques as below.&lt;/p></description></item><item><title>Basics of Word Embedding</title><link>https://dasarpai.github.io/dsblog/basics-of-word-embedding/</link><pubDate>Sat, 11 Nov 2023 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/basics-of-word-embedding/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6101-Basics-of-Word-Embedding_hu_b7574ab00bd852f7.jpg 330w,
+/images/dspost/dsp6101-Basics-of-Word-Embedding_hu_5e312c3ca71b0d3a.jpg 660w,
+/images/dspost/dsp6101-Basics-of-Word-Embedding_hu_1e04d3e19cc9d3d1.jpg 1024w,
+/images/dspost/dsp6101-Basics-of-Word-Embedding_hu_4de83e8409f08f3d.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6101-Basics-of-Word-Embedding_hu_4de83e8409f08f3d.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6101-Basics-of-Word-Embedding_hu_5e312c3ca71b0d3a.jpg"
+alt="Basics of Word Embedding"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Basics of Word Embedding
+&lt;div id="basics-of-word-embedding" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#basics-of-word-embedding" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">What is Context, target and window?
+&lt;div id="what-is-context-target-and-window" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-is-context-target-and-window" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>The &amp;ldquo;context&amp;rdquo; word is the surrounding word.&lt;/li>
+&lt;li>The &amp;ldquo;target&amp;rdquo; word is the middle word.&lt;/li>
+&lt;li>The &amp;ldquo;window distance&amp;rdquo; is number of words (including) between context words and target word. Window distance 1 means, one word surronding the target, one left side context word, one right context word. Two window distance means 2 words left and 2 words right.&lt;/li>
+&lt;/ul>
+&lt;p>Let&amp;rsquo;s take a sentence&lt;/p></description></item><item><title>Compressing Large Language Model</title><link>https://dasarpai.github.io/dsblog/compressing-llm/</link><pubDate>Tue, 07 Nov 2023 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/compressing-llm/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6099-Compressing-LLM_hu_fc5d76041ece026.jpg 330w,
+/images/dspost/dsp6099-Compressing-LLM_hu_29e23dbc8b9a471b.jpg 660w,
+/images/dspost/dsp6099-Compressing-LLM_hu_6a84d1d291c569c4.jpg 1024w,
+/images/dspost/dsp6099-Compressing-LLM_hu_b9089faf5313a546.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6099-Compressing-LLM_hu_b9089faf5313a546.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6099-Compressing-LLM_hu_29e23dbc8b9a471b.jpg"
+alt="Compressing Large Language Model"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Compressing Large Language Model
+&lt;div id="compressing-large-language-model" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#compressing-large-language-model" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">Is this article for me?
+&lt;div id="is-this-article-for-me" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#is-this-article-for-me" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>If you are looking answers to following question then &amp;ldquo;Yes&amp;rdquo;&lt;/p>
+&lt;ul>
+&lt;li>What is LLM compression?&lt;/li>
+&lt;li>Why is LLM compression necessary?&lt;/li>
+&lt;li>What are the different techniques for LLM compression?&lt;/li>
+&lt;li>How does quantization work in LLM compression?&lt;/li>
+&lt;li>What is pruning, and how does it help in compressing LLMs?&lt;/li>
+&lt;li>Can you explain knowledge distillation in the context of LLMs?&lt;/li>
+&lt;li>What is low-rank factorization and its role in LLM compression?&lt;/li>
+&lt;li>How effective are weight sharing techniques in compressing LLMs?&lt;/li>
+&lt;li>What are the trade-offs involved in LLM compression?&lt;/li>
+&lt;li>How does fine-tuning work in the context of compressed LLMs?&lt;/li>
+&lt;li>What are the benefits of fine-tuning in compressed LLMs?&lt;/li>
+&lt;li>What role does hardware play in LLM compression?&lt;/li>
+&lt;li>What are the ethical considerations in LLM compression?&lt;/li>
+&lt;li>What are the future directions in LLM compression?&lt;/li>
+&lt;/ul>
+&lt;h2 class="relative group">1. &lt;strong>What is LLM Compression?&lt;/strong>
+&lt;div id="1-what-is-llm-compression" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#1-what-is-llm-compression" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>LLM (Large Language Model) compression refers to a set of techniques and methodologies aimed at reducing the size of large language models while maintaining their performance as much as possible. Large language models, such as GPT, BERT, and their variants, often contain hundreds of millions to billions of parameters, making them resource-intensive to deploy and run. The sheer size of these models poses challenges in terms of storage, computation, and real-time inference, especially when deploying on devices with limited hardware resources like mobile phones or edge devices.&lt;/p></description></item><item><title>What is Pinecone</title><link>https://dasarpai.github.io/dsblog/what-is-pinecone/</link><pubDate>Sun, 03 Sep 2023 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/what-is-pinecone/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6097-What-is-Pinecone_hu_fb3099d7419457c2.jpg 330w,
+/images/dspost/dsp6097-What-is-Pinecone_hu_294797ae2311e3d7.jpg 660w,
+/images/dspost/dsp6097-What-is-Pinecone_hu_e934a529f2b34cc9.jpg 1024w,
+/images/dspost/dsp6097-What-is-Pinecone_hu_7ef8aa1dd7d79e73.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6097-What-is-Pinecone_hu_7ef8aa1dd7d79e73.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6097-What-is-Pinecone_hu_294797ae2311e3d7.jpg"
+alt="What is Pinecone"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h2 class="relative group">What is pinecone?
+&lt;div id="what-is-pinecone" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-is-pinecone" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>Pinecone is a managed vector database that provides vector search (or “similarity search”) for developers with a straightforward API and usage-based pricing. It’s free to try. &lt;a href="https://www.pinecone.io/learn/vector-search-basics/" target="_blank">Introduction to Vector Search for Developers&lt;/a>.&lt;/p>
+&lt;h2 class="relative group">What is a &lt;a href="https://www.pinecone.io/learn/vector-database/" target="_blank">Vector Database&lt;/a>?
+&lt;div id="what-is-a-vector-database" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-is-a-vector-database" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>Your must have heard about relational database, graph database, object datbase. But this article is about Vector Database.&lt;/p></description></item><item><title>ML Model Respository from Pinto0309</title><link>https://dasarpai.github.io/dsblog/ml-model-repository-from-pinto0309/</link><pubDate>Fri, 01 Sep 2023 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/ml-model-repository-from-pinto0309/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6095-ML-Model-Repository-from-Pinto0309_hu_d0478e29c625c660.jpg 330w,
+/images/dspost/dsp6095-ML-Model-Repository-from-Pinto0309_hu_e8e9921a4a1b87df.jpg 660w,
+/images/dspost/dsp6095-ML-Model-Repository-from-Pinto0309_hu_c947c720372f5a25.jpg 1024w,
+/images/dspost/dsp6095-ML-Model-Repository-from-Pinto0309_hu_95ce02475a4d3c4d.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6095-ML-Model-Repository-from-Pinto0309_hu_95ce02475a4d3c4d.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6095-ML-Model-Repository-from-Pinto0309_hu_e8e9921a4a1b87df.jpg"
+alt="ML Model Respository from Pinto0309"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">ML Model Repository from Pinto0309
+&lt;div id="ml-model-repository-from-pinto0309" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#ml-model-repository-from-pinto0309" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">What the PINTO model zoo holds
+&lt;div id="what-the-pinto-model-zoo-holds" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-the-pinto-model-zoo-holds" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>&lt;a href="https://github.com/PINTO0309/PINTO_model_zoo" target="_blank">Katsuya Hyodo’s &lt;code>PINTO_model_zoo&lt;/code>&lt;/a> on GitHub is a free catalog of &lt;strong>pre-trained vision and audio models&lt;/strong> converted for edge deployment. Each model lives in its own numbered folder; you pick a task, open the folder, and download the weights in the format your runtime needs (often &lt;strong>ONNX&lt;/strong>).&lt;/p>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Piece&lt;/th>
+&lt;th>What you get&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>&lt;strong>Repository layout&lt;/strong>&lt;/td>
+&lt;td>One folder per model (&lt;code>192_open-closed-eye-0001&lt;/code>, &lt;code>059_yolov5&lt;/code>, …) with README, sample scripts, and export subfolders&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Model families&lt;/strong>&lt;/td>
+&lt;td>Classification, 2D/3D detection, face and hand detection, pose, depth, segmentation, OCR, action recognition, GANs, transformers, and more — indexed below in 19 sections&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>File formats&lt;/strong>&lt;/td>
+&lt;td>ONNX, TensorFlow Lite, OpenVINO IR, CoreML, FP32/FP16/INT8, plus optional TPU and TF-TRT builds (see the format key under &lt;a href="#supported-formats">Supported Formats&lt;/a>)&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Typical download&lt;/strong>&lt;/td>
+&lt;td>Weight files (for example &lt;code>model_float32.onnx&lt;/code> or quantized variants), sometimes labels or demo Python — not a full training pipeline&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Run locally&lt;/strong>&lt;/td>
+&lt;td>Copy the ONNX (or TFLite) file into OpenCV DNN, ONNX Runtime, or your edge stack; the repo’s per-model README lists input size and preprocessing&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;p>The tables below are a &lt;strong>curated tour&lt;/strong> of that zoo, not a live mirror of every folder. For the latest list, use the &lt;a href="https://github.com/PINTO0309/PINTO_model_zoo" target="_blank">main repository&lt;/a>.&lt;/p></description></item><item><title>Model Tuning with VertexAI</title><link>https://dasarpai.github.io/dsblog/model-tuning-with-vertexai/</link><pubDate>Mon, 24 Jul 2023 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/model-tuning-with-vertexai/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6081-Model-Tuning-with-VertexAI_hu_5c144b135180f658.jpg 330w,
+/images/dspost/dsp6081-Model-Tuning-with-VertexAI_hu_2bc9830e493df7e9.jpg 660w,
+/images/dspost/dsp6081-Model-Tuning-with-VertexAI_hu_777c2d4d4d5e8a3.jpg 1024w,
+/images/dspost/dsp6081-Model-Tuning-with-VertexAI_hu_86df5585e7e4311c.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6081-Model-Tuning-with-VertexAI_hu_86df5585e7e4311c.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6081-Model-Tuning-with-VertexAI_hu_2bc9830e493df7e9.jpg"
+alt="Model Tuning with VertexAI"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Tuning Large Language Model with VertexAI
+&lt;div id="tuning-large-language-model-with-vertexai" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#tuning-large-language-model-with-vertexai" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">Why Model Tuning?
+&lt;div id="why-model-tuning" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#why-model-tuning" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>Tuning is required when you want the model to learn something niche or specific that deviates from general language patterns.&lt;/p></description></item><item><title>Introduction to ML Model Deployment</title><link>https://dasarpai.github.io/dsblog/introduction-to-ml-model-deployment/</link><pubDate>Wed, 19 Jul 2023 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/introduction-to-ml-model-deployment/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6077-Introduction-to-ML-Model-deployment_hu_dbed73af2ba39caf.jpg 330w,
+/images/dspost/dsp6077-Introduction-to-ML-Model-deployment_hu_65e82b6b0475e613.jpg 660w,
+/images/dspost/dsp6077-Introduction-to-ML-Model-deployment_hu_de983d5a84768e28.jpg 1024w,
+/images/dspost/dsp6077-Introduction-to-ML-Model-deployment_hu_bbac05e45394cf08.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6077-Introduction-to-ML-Model-deployment_hu_bbac05e45394cf08.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6077-Introduction-to-ML-Model-deployment_hu_65e82b6b0475e613.jpg"
+alt="Introduction to AI Model Deployement"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Introduction to AI Model deployment
+&lt;div id="introduction-to-ai-model-deployment" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#introduction-to-ai-model-deployment" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">Big Players
+&lt;div id="big-players" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#big-players" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>Amazon
+&lt;ul>
+&lt;li>Amazon has many products and one of their product is &lt;strong>AWS Cloud&lt;/strong>. Under this product they sell IT infrastructure (storage, memory, network, VM, webhosting etc.)&lt;/li>
+&lt;li>&lt;strong>Amazon SageMaker&lt;/strong> is Cloud based Machine Learning Platform, and this is one of the product under AWS Cloud.&lt;/li>
+&lt;li>Amazon SageMaker can be used to train AI model, host AI model, monitor the model and hosts many other services which any Data Science project need from data gathering to model serving.&lt;/li>
+&lt;li>AWS is oldest cloud service provider in the market.&lt;/li>
+&lt;li>AWS Sagemaker was launched in Nov'17.&lt;/li>
+&lt;/ul>
+&lt;/li>
+&lt;li>Google
+&lt;ul>
+&lt;li>Google has hundreds of products like gmail, youtube, google drive etc. One of their product is called &lt;strong>Google Cloud&lt;/strong>. Under this product they sell IT infrastrcture like Amazon sells under AWS.&lt;/li>
+&lt;li>&lt;strong>VertexAI&lt;/strong> is Cloud based Machine Learning platform of Google. VertexAI is part of Google Cloud.&lt;/li>
+&lt;li>VertexAI can be used to train AI Model,host AI model, monitor the model etc.&lt;/li>
+&lt;li>VertexAI was launched in Jun'21&lt;/li>
+&lt;/ul>
+&lt;/li>
+&lt;li>Microsoft
+&lt;ul>
+&lt;li>Like Amazon&amp;rsquo;s cloud platform which is called AWS Cloud, Microsoft&amp;rsquo;s cloud plateform is called &lt;strong>Azure&lt;/strong>.&lt;/li>
+&lt;li>Microsoft&amp;rsquo;s AI product is called &lt;strong>Azure Machine Learning&lt;/strong>.&lt;/li>
+&lt;li>Today (Jul'23) Azure Machine Learning has has most of the capabilites than any other player&amp;rsquo;s AI product.&lt;/li>
+&lt;li>Azure Machine Learning was launched Feb'14&lt;/li>
+&lt;/ul>
+&lt;/li>
+&lt;/ul>
+&lt;h2 class="relative group">What is GenAI?
+&lt;div id="what-is-genai" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-is-genai" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>There are many kinds of AI models like classifier models, regressor models, clustering models, reinforcement models, etc. An AI model which has the ability to generate text, images, video, and music is called GenAI. They all take inspiration from the human brain, therefore they all have neural network (NN) architecture. There are dozens (if not hundreds) types of NN architecture that can be used to create different kinds of AI models. The type of NN architecture depends upon the data which is used for developing the model and the problem which we want to solve using AI model. Researchers in universities or big corporations like Google, Facebook, Amazon, and Microsoft keep developing new architecture, and using these architectures they develop the foundational models. Once foundational models are developed, they release a research paper. In this, they inform the world what architecture they used, what data they used, what parameters (weights &amp;amp; biases) the model has learned, what are the results of their product and compare that with other existing models. They can develop these foundational models with one set of hyperparameters, and they can release these foundational models of different sizes (it depends upon the number of parameters used). AI product builders pick up these foundational models and fine-tune these based on the exact business problem in their hands. Which foundational model do they choose, it also depends upon the size of the model, the kind of data it has used to create those foundational models, and what was the performance of the model on a similar task which the product developer want to solve.&lt;/p></description></item><item><title>AWS SageMaker Jumpstart Models</title><link>https://dasarpai.github.io/dsblog/aws-sagemaker-jumpstart-models/</link><pubDate>Tue, 18 Jul 2023 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/aws-sagemaker-jumpstart-models/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6076-AWS-SageMaker-Jumpstart-Models_hu_eda640ffd96c8eb4.jpg 330w,
+/images/dspost/dsp6076-AWS-SageMaker-Jumpstart-Models_hu_49328155e6d394ba.jpg 660w,
+/images/dspost/dsp6076-AWS-SageMaker-Jumpstart-Models_hu_9ef908964e11a816.jpg 1024w,
+/images/dspost/dsp6076-AWS-SageMaker-Jumpstart-Models_hu_f8fc3b9a391b4835.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6076-AWS-SageMaker-Jumpstart-Models_hu_f8fc3b9a391b4835.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6076-AWS-SageMaker-Jumpstart-Models_hu_49328155e6d394ba.jpg"
+alt="AWS SageMaker Jumpstart Models"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">AWS SageMaker Jumpstart Models
+&lt;div id="aws-sagemaker-jumpstart-models" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#aws-sagemaker-jumpstart-models" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>As of 17-Jul-23, AWS Sagemaker has 463 models in its Model Zoo. They call these models as Jumstart Models. What are the capabilities of these models, who are the developer of these models, where these models are hosted in given in the table below.&lt;/p></description></item><item><title>Embedding with FastText</title><link>https://dasarpai.github.io/dsblog/embedding-with-fasttext/</link><pubDate>Sat, 15 Jul 2023 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/embedding-with-fasttext/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6073-Embedding-with-FastText_hu_9e8628b1cbacd9c8.jpg 330w,
+/images/dspost/dsp6073-Embedding-with-FastText_hu_1d1480a6cabdf4ca.jpg 660w,
+/images/dspost/dsp6073-Embedding-with-FastText_hu_97ac621b13466357.jpg 1024w,
+/images/dspost/dsp6073-Embedding-with-FastText_hu_967e4d7a2382e581.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6073-Embedding-with-FastText_hu_967e4d7a2382e581.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6073-Embedding-with-FastText_hu_1d1480a6cabdf4ca.jpg"
+alt="Embedding with FastText"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Embedding with FastText
+&lt;div id="embedding-with-fasttext" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#embedding-with-fasttext" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>&lt;a href="https://dasarpai.github.io/dsblog/what-is-nlp#what-is-embedding">What is Embedding?&lt;/a>&lt;br>
+&lt;a href="https://dasarpai.github.io/dsblog/what-is-nlp#what-are-different-embedding-types">What are Different Types of Embedding&lt;/a>&lt;/p>
+&lt;h2 class="relative group">What is FastText?
+&lt;div id="what-is-fasttext" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-is-fasttext" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>FastText is an open-source library for efficient learning of word representations and sentence classification developed by Facebook AI Research. It is designed to handle large-scale text data and provides tools for &lt;strong>training&lt;/strong> and &lt;strong>using word embeddings&lt;/strong>.&lt;/p></description></item><item><title>What is GAN Architecture?</title><link>https://dasarpai.github.io/dsblog/what-is-gan-architecture/</link><pubDate>Mon, 03 Jul 2023 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/what-is-gan-architecture/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6069-What-is-GAN-Architecture_hu_c2f4f21d43eaf923.jpg 330w,
+/images/dspost/dsp6069-What-is-GAN-Architecture_hu_542651dfd73a889b.jpg 660w,
+/images/dspost/dsp6069-What-is-GAN-Architecture_hu_108fa2ed6aeb7ab6.jpg 1024w,
+/images/dspost/dsp6069-What-is-GAN-Architecture_hu_d58a1aaf47f35711.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6069-What-is-GAN-Architecture_hu_d58a1aaf47f35711.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6069-What-is-GAN-Architecture_hu_542651dfd73a889b.jpg"
+alt="What is GAN Architecture?"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">What is GAN Architecture?
+&lt;div id="what-is-gan-architecture" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-is-gan-architecture" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>A &lt;strong>GAN&lt;/strong> (generative adversarial network) is two neural networks that train against each other. Ian Goodfellow and co-authors introduced this in 2014. One network is the &lt;strong>generator&lt;/strong>. The other is the &lt;strong>discriminator&lt;/strong>. Together they can make images, video, or audio that look like real data.&lt;/p></description></item><item><title>A Guide to Model Fine Tuning with OpenAI API</title><link>https://dasarpai.github.io/dsblog/model-fine-tuning-with-openai-api/</link><pubDate>Sun, 02 Jul 2023 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/model-fine-tuning-with-openai-api/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6068-A-Guide-to-Model-Fine-Tuning-with-OpenAI-API_hu_cc54a5b1757f59ad.jpg 330w,
+/images/dspost/dsp6068-A-Guide-to-Model-Fine-Tuning-with-OpenAI-API_hu_e77b87d46ab813b4.jpg 660w,
+/images/dspost/dsp6068-A-Guide-to-Model-Fine-Tuning-with-OpenAI-API_hu_e685cbfae83f6ea9.jpg 1024w,
+/images/dspost/dsp6068-A-Guide-to-Model-Fine-Tuning-with-OpenAI-API_hu_1d38dcbb98ef4d0b.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6068-A-Guide-to-Model-Fine-Tuning-with-OpenAI-API_hu_1d38dcbb98ef4d0b.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6068-A-Guide-to-Model-Fine-Tuning-with-OpenAI-API_hu_e77b87d46ab813b4.jpg"
+alt="A Guide to Model Fine Tuning with OpenAI API"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">A Guide to Model Fine Tuning with OpenAI API
+&lt;div id="a-guide-to-model-fine-tuning-with-openai-api" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#a-guide-to-model-fine-tuning-with-openai-api" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">Account Setup and API Key Generation
+&lt;div id="account-setup-and-api-key-generation" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#account-setup-and-api-key-generation" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>Go to &lt;a href="https://platform.openai.com/" target="_blank">openai&lt;/a>, sign up there and create your account. After than you need to create an API using &lt;a href="https://platform.openai.com/account/api-keys" target="_blank">API Key Link&lt;/a>. You need to copy the api key and you replace the text below &amp;lt;OPENAI_API_KEY&amp;gt;. Being string the key should be within &amp;ldquo;&amp;rdquo;. Keeping security in mind it is highly recommended that you do not put the API in the code file. Keep it at some secured place and read that file to fetch the API key. OpenAI gives you USD 5 free usage. After that you need to pay. For that you need to setup your credit card details on their system. They are very fair on the charges, just keep track of your usage. If you don&amp;rsquo;t use any of their service they won&amp;rsquo;t charge anything for just having account with them. While doing any model finetuning or prediction openai tells you how much they will charge you for that particular command. My suggestion is if you are just experimenting then keep your dataset small so that you can manage your learning with USD 10-20.&lt;/p></description></item><item><title>Capabilities of AI Transformers</title><link>https://dasarpai.github.io/dsblog/capabilities-of-ai-transformers/</link><pubDate>Sat, 01 Jul 2023 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/capabilities-of-ai-transformers/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6067-Capabilities-of-AI-Transformers_hu_662214ac6ca7b00.jpg 330w,
+/images/dspost/dsp6067-Capabilities-of-AI-Transformers_hu_cd737e0c503e068e.jpg 660w,
+/images/dspost/dsp6067-Capabilities-of-AI-Transformers_hu_55e2aebd2a8c00f7.jpg 1024w,
+/images/dspost/dsp6067-Capabilities-of-AI-Transformers_hu_5f714322a46096f6.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6067-Capabilities-of-AI-Transformers_hu_5f714322a46096f6.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6067-Capabilities-of-AI-Transformers_hu_cd737e0c503e068e.jpg"
+alt="Capabilities of AI Transformers"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Capabilities of AI Transformers
+&lt;div id="capabilities-of-ai-transformers" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#capabilities-of-ai-transformers" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">Background
+&lt;div id="background" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#background" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>Whether GPT, ChatGPT, DALL-E, Whisper, Satablity AI or whatever significant you see in the AI worlds nowdays it is because of Transformer Architecture. Transformers are a type of neural network architecture that have several properties that make them effective for modeling data with long-range dependencies. They generally feature a combination of multi-headed attention mechanisms, residual connections, layer normalization, feedforward connections, and positional embeddings.&lt;/p></description></item><item><title>Model Garden of VertexAI</title><link>https://dasarpai.github.io/dsblog/model-garden-of-vertexai/</link><pubDate>Wed, 21 Jun 2023 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/model-garden-of-vertexai/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6065-Model-Garden-of-VertexAI_hu_23d38c4062aab8d6.jpg 330w,
+/images/dspost/dsp6065-Model-Garden-of-VertexAI_hu_fcf2c9d69a998e6a.jpg 660w,
+/images/dspost/dsp6065-Model-Garden-of-VertexAI_hu_3a254c457443cca2.jpg 1024w,
+/images/dspost/dsp6065-Model-Garden-of-VertexAI_hu_a8ac589bf1b5dd43.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6065-Model-Garden-of-VertexAI_hu_a8ac589bf1b5dd43.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6065-Model-Garden-of-VertexAI_hu_fcf2c9d69a998e6a.jpg"
+alt="All Resources to Learn Data Science"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Model Garden of VertexAI:
+&lt;div id="model-garden-of-vertexai" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#model-garden-of-vertexai" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">Unlocking the Power of Google&amp;rsquo;s VertexAI: Exploring the World of Pre-Built Models for AI Tasks
+&lt;div id="unlocking-the-power-of-googles-vertexai-exploring-the-world-of-pre-built-models-for-ai-tasks" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#unlocking-the-power-of-googles-vertexai-exploring-the-world-of-pre-built-models-for-ai-tasks" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;h2 class="relative group">Introduction:
+&lt;div id="introduction" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#introduction" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>Artificial Intelligence (AI) has transformed numerous industries, from healthcare and finance to e-commerce, logistic, eduction and entertainment. But the complexity of developing machine learning models often poses a challenge. As the demand for AI-powered solutions continues to rise, data scientists seek efficient ways to leverage pre-trained models or build custom models to address specific tasks. In this regard, Google&amp;rsquo;s VertexAI emerges as a robust platform that offers an extensive selection of pre-built models for a wide range of AI tasks. VertexAI platform has revolutionized the landscape by seamlessly leveraging LLM (Large Language Models) and Prompt Engineering techniques to perform complex machine learning tasks effortlessly. With VertexAI, data scientists can harness the power of state-of-the-art language models, such as LLM, to accelerate their ML development process. Additionally, the innovative concept of Prompt Engineering enables users to effectively communicate with the models, guiding them to deliver precise and accurate results. From computer vision and natural language processing to speech processing and structured tabular data analysis, Vertex AI&amp;rsquo;s repertoire includes over 100 models catering to diverse application domains. This article explores how Vertex AI, through its integration of LLM and Prompt Engineering, empowers users to effortlessly tackle intricate machine learning tasks across diverse domains, revolutionizing the AI development experience.&lt;/p></description></item><item><title>Types of Machine Learning</title><link>https://dasarpai.github.io/dsblog/types-of-machine-learning/</link><pubDate>Thu, 27 Apr 2023 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/types-of-machine-learning/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6056-Types-of-Machine-Learning_hu_14894ec1e77c73d3.jpg 330w,
+/images/dspost/dsp6056-Types-of-Machine-Learning_hu_1ddcecd70f4bb1e5.jpg 660w,
+/images/dspost/dsp6056-Types-of-Machine-Learning_hu_4df7152b98ffbfde.jpg 1024w,
+/images/dspost/dsp6056-Types-of-Machine-Learning_hu_1ac2fb00a5ddbdb1.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6056-Types-of-Machine-Learning_hu_1ac2fb00a5ddbdb1.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6056-Types-of-Machine-Learning_hu_1ddcecd70f4bb1e5.jpg"
+alt="Types of Machine Learning"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Types of Machine Learning
+&lt;div id="types-of-machine-learning" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#types-of-machine-learning" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">Introduction
+&lt;div id="introduction" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#introduction" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>Machine learning is a field of artificial intelligence that focuses on developing algorithms that can learn from data and make predictions or decisions. There are several types of machine learning techniques, each with its strengths and weaknesses. In this post, we will explore some of the most commonly used machine learning techniques, including supervised learning, unsupervised learning, reinforcement learning, and more. This post is not about deep diving into these topics but to give you a oneliner understanding and the difference between these different techniques.&lt;/p></description></item><item><title>Introduction to Neural Network</title><link>https://dasarpai.github.io/dsblog/introduction-to-neural-network/</link><pubDate>Tue, 17 Jan 2023 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/introduction-to-neural-network/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6034-Introduction-to-Neural-Network_hu_b6fc1c9e591d3a10.jpg 330w,
+/images/dspost/dsp6034-Introduction-to-Neural-Network_hu_8984fb588bcce93d.jpg 660w,
+/images/dspost/dsp6034-Introduction-to-Neural-Network_hu_51e9cd8ed81f3739.jpg 1024w,
+/images/dspost/dsp6034-Introduction-to-Neural-Network_hu_7ae8cb8d4197e51e.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6034-Introduction-to-Neural-Network_hu_7ae8cb8d4197e51e.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6034-Introduction-to-Neural-Network_hu_8984fb588bcce93d.jpg"
+alt="Introduction to Neural Network"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Introduction to Neural Network
+&lt;div id="introduction-to-neural-network" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#introduction-to-neural-network" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">Introduction to a Perceptron
+&lt;div id="introduction-to-a-perceptron" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#introduction-to-a-perceptron" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>A perceptron is a type of artificial neural network that can be used for binary classification. It is a simple model that consists of a single layer of artificial neurons and is used to classify input data into one of two categories. The perceptron algorithm learns the weights of the artificial neurons by adjusting them based on the input data and the desired output. The perceptron is considered a basic building block for more complex neural networks.&lt;/p></description></item><item><title>What is GAN?</title><link>https://dasarpai.github.io/dsblog/what-is-gan/</link><pubDate>Tue, 17 Jan 2023 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/what-is-gan/</guid><description>&lt;p>
+&lt;figure>
+&lt;img class="my-0 rounded-md" loading="lazy" src="https://dasarpai.github.io/assets/images/dspost/dsp6043-gan.jpg" alt="Partial Dependence Plots" />
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">What is GAN?
+&lt;div id="what-is-gan" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-is-gan" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>For the generator vs discriminator loop, see the &lt;a href="https://dasarpai.github.io/dsblog/what-is-gan-architecture/#gan-diagram">GAN diagram&lt;/a>.&lt;/p>
+&lt;h2 class="relative group">What is GAN (Generative Adversarial Network)?
+&lt;div id="what-is-gan-generative-adversarial-network" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-is-gan-generative-adversarial-network" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>Generative adversarial networks (GANs) are besing used to generate images, videos, text, audio and music. GAN is a class of machine-learning models introduced by Ian Goodfellow and his colleagues in 2014. The GANs became popular among researchers quickly because of their property to generate new data with the same statistics as the input training set. It can be applied to images, videos, textual data, tabular data and more, proving useful for semi-supervised, fully supervised, and reinforcement learning.&lt;/p></description></item><item><title>Linear Regression Interview Questions</title><link>https://dasarpai.github.io/dsblog/linear-regression-interview-questions/</link><pubDate>Sat, 07 Jan 2023 15:50:00 +0530</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/linear-regression-interview-questions/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6022-Linear-Regression-Interview-Questions_hu_c1e09157d1855c45.jpg 330w,
+/images/dspost/dsp6022-Linear-Regression-Interview-Questions_hu_ffd746316875ddcf.jpg 660w,
+/images/dspost/dsp6022-Linear-Regression-Interview-Questions_hu_2b68023c054b096b.jpg 1024w,
+/images/dspost/dsp6022-Linear-Regression-Interview-Questions_hu_143686f7618d882d.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6022-Linear-Regression-Interview-Questions_hu_143686f7618d882d.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6022-Linear-Regression-Interview-Questions_hu_ffd746316875ddcf.jpg"
+alt="Prompt Engineering for GPT4"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Linear Regression Interview Questions and Answers
+&lt;div id="linear-regression-interview-questions-and-answers" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#linear-regression-interview-questions-and-answers" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;blockquote>
+&lt;p>In this question-answer article, I will try that the start of every answer from example rather than theory (some unavoidable variation may be possible). I firmly believe if examples are clear, human mind is smart enough in generlization and creating theories.&lt;/p></description></item><item><title>Generalized AI Model for Prediction</title><link>https://dasarpai.github.io/dsblog/generalized-ai-model-for-prediction/</link><pubDate>Fri, 17 Sep 2021 15:50:00 +0530</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/generalized-ai-model-for-prediction/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6009-Generalized-AI-Model-for-Prediction_hu_c168a11656d539fd.jpg 330w,
+/images/dspost/dsp6009-Generalized-AI-Model-for-Prediction_hu_aa2a5bfde588223e.jpg 660w,
+/images/dspost/dsp6009-Generalized-AI-Model-for-Prediction_hu_77c829ce6f372147.jpg 1024w,
+/images/dspost/dsp6009-Generalized-AI-Model-for-Prediction_hu_a01ee998e5e42b74.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6009-Generalized-AI-Model-for-Prediction_hu_a01ee998e5e42b74.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6009-Generalized-AI-Model-for-Prediction_hu_aa2a5bfde588223e.jpg"
+alt="Generalized AI Model for Prediction"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;p>Can we really Develop AI solutions that can predict human behavior? If you are not a technical person then don’t get overwhelmed by the next paragraph, you can read further, and it will make sense to you.&lt;/p>
+&lt;p>We know the basic equation, y = mx + c. This comes from algebra and trigonometry. Here, y is the predicted value, and x is the input. The x can be a simple scalar value or a vector. Similarly, m is the coefficient in this equation, and it can be a simple scalar value or a vector. If m or x is a vector, then it can hold multiple values. The value of m corresponding to x is also called slope in trigonometry. If a plane is 2 dimensional, then you have one m and one x. But if a plane is complex, and it has, let us say, 10 dimensions then it has 9 m and 9 x. 10th dimensions is predicted by these 9 m and 9 x, using the earlier formula. How that multiplication happens is easy for those who know vector and matrix multiplication, but for others, it is really complicated. So, you can leave it for the time being.&lt;/p></description></item><item><title>What Are Transformers in AI</title><link>https://dasarpai.github.io/dsblog/what-are-transformers-in-ai/</link><pubDate>Tue, 03 Aug 2021 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/what-are-transformers-in-ai/</guid><description>&lt;p>
+&lt;figure>
+&lt;img class="my-0 rounded-md" loading="lazy" src="https://dasarpai.github.io/assets/images/dspost/dsp6031-What-are-Transformers-in-AI.jpg" alt="What-are-Transformers-in-AI" />
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">What Are Transformers in AI
+&lt;div id="what-are-transformers-in-ai" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-are-transformers-in-ai" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">Transformer Architecture
+&lt;div id="transformer-architecture" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#transformer-architecture" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>
+&lt;figure>
+&lt;img class="my-0 rounded-md" loading="lazy" src="https://dasarpai.github.io/assets/images/dspost/transformer/transformer-arch.jpg" alt="Transformer" />
+&lt;/figure>
+&lt;/p>
+&lt;h2 class="relative group">Background
+&lt;div id="background" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#background" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>Whether GPT, ChatGPT, DALL-E, Whisper, Satablity AI or whatever significant you see in the AI worlds nowdays it is because of Transformer Architecture. Transformers are a type of neural network architecture that have several properties that make them effective for modeling data with long-range dependencies. They generally feature a combination of multi-headed attention mechanisms, residual connections, layer normalization, feedforward connections, and positional embeddings.&lt;/p></description></item><item><title>How Naive Bayes Classifier Works</title><link>https://dasarpai.github.io/dsblog/how-naive-bayes-classifier-works/</link><pubDate>Wed, 31 Mar 2021 15:50:00 +0530</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/how-naive-bayes-classifier-works/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6005-How-Naive-Bayes-Work-for-Recommendation_hu_f96ac40976ac79af.jpg 330w,
+/images/dspost/dsp6005-How-Naive-Bayes-Work-for-Recommendation_hu_1378870aec1e7c5f.jpg 660w,
+/images/dspost/dsp6005-How-Naive-Bayes-Work-for-Recommendation_hu_5c202233d8d52062.jpg 1024w,
+/images/dspost/dsp6005-How-Naive-Bayes-Work-for-Recommendation_hu_7d66e5ee683abb41.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6005-How-Naive-Bayes-Work-for-Recommendation_hu_7d66e5ee683abb41.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6005-How-Naive-Bayes-Work-for-Recommendation_hu_1378870aec1e7c5f.jpg"
+alt="Naive Bayes"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">How Naive Bayes Classifier Works?
+&lt;div id="how-naive-bayes-classifier-works" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#how-naive-bayes-classifier-works" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">Naive Bayes classifier example
+&lt;div id="naive-bayes-classifier-example" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#naive-bayes-classifier-example" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>In this presentation, I am not going into the depth of the Naive Bayes algorithm. I am assuming you have heard this term many times but are not able to visualize it mentally or struggling to comprehend this. If that is the case, then you are on the right page.&lt;/p></description></item><item><title>What is XAI?</title><link>https://dasarpai.github.io/dsblog/what-is-xai/</link><pubDate>Fri, 15 May 2020 15:50:00 +0530</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/what-is-xai/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6003-XAI_hu_fb340baa0775c5aa.jpg 330w,
+/images/dspost/dsp6003-XAI_hu_ff32bc29f0193cd4.jpg 660w,
+/images/dspost/dsp6003-XAI_hu_c35a645fddbebe26.jpg 1024w,
+/images/dspost/dsp6003-XAI_hu_c3532de6a67de322.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6003-XAI_hu_c3532de6a67de322.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6003-XAI_hu_ff32bc29f0193cd4.jpg"
+alt="XAI"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">What is XAI?
+&lt;div id="what-is-xai" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-is-xai" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">XAI in Simple Language!
+&lt;div id="xai-in-simple-language" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#xai-in-simple-language" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>The discipline of Data Science and AI has introduced many terms into discussions that might seem complicated at first. In reality, many of these terms are intuitive and straightforward when considered from a natural intelligence perspective. However, from a technological standpoint, they can be complex. To understand XAI, let’s explore a few examples.&lt;/p></description></item></channel></rss>

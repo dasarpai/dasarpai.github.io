@@ -1,0 +1,1149 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Cloud Computing on dasarpAI</title><link>https://dasarpai.github.io/categories/cloud-computing/</link><description>Recent content in Cloud Computing on dasarpAI</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>hari@dasarpai.com (Dr. Hari Thapliyaal)</managingEditor><webMaster>hari@dasarpai.com (Dr. Hari Thapliyaal)</webMaster><copyright>© 2027 Dr. Hari Thapliyaal</copyright><lastBuildDate>Thu, 16 Apr 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://dasarpai.github.io/categories/cloud-computing/index.xml" rel="self" type="application/rss+xml"/><item><title>Experimenting with Vertex AI: A Practical Guide from Account Setup to First Model Call</title><link>https://dasarpai.github.io/dsblog/experimenting-with-vertexai/</link><pubDate>Thu, 16 Apr 2026 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/experimenting-with-vertexai/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6290-experimenting-with-vertexai_hu_6e759f34c3e6f318.jpg 330w,
+/images/dspost/dsp6290-experimenting-with-vertexai_hu_b925f58c7d7e579e.jpg 660w,
+/images/dspost/dsp6290-experimenting-with-vertexai_hu_4d99f7ac5e47fddc.jpg 1024w,
+/images/dspost/dsp6290-experimenting-with-vertexai_hu_da6bee9b2941225f.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6290-experimenting-with-vertexai_hu_da6bee9b2941225f.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6290-experimenting-with-vertexai_hu_b925f58c7d7e579e.jpg"
+alt="Experimenting with Vertex AI: A Practical Guide from Account Setup to First Model Call"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Experimenting with Vertex AI: A Practical Guide from Account Setup to First Model Call
+&lt;div id="experimenting-with-vertex-ai-a-practical-guide-from-account-setup-to-first-model-call" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#experimenting-with-vertex-ai-a-practical-guide-from-account-setup-to-first-model-call" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">1. Introduction
+&lt;div id="1-introduction" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#1-introduction" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>Vertex AI is Google Cloud’s unified AI and machine learning platform. It supports experimentation with Gemini models, open models, partner models, embeddings, image generation, video generation, speech models, custom ML models, and enterprise AI workflows.&lt;/p></description></item><item><title>Exploring Hosting Types</title><link>https://dasarpai.github.io/dsblog/exploring-hosting-types/</link><pubDate>Sun, 23 Mar 2025 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/exploring-hosting-types/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6249-exploring-hosting-types_hu_7248277baf7c984d.jpg 330w,
+/images/dspost/dsp6249-exploring-hosting-types_hu_4aa297a5ee3379d2.jpg 660w,
+/images/dspost/dsp6249-exploring-hosting-types_hu_e2ed9e113765ff19.jpg 1024w,
+/images/dspost/dsp6249-exploring-hosting-types_hu_8d497acc2da97b02.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6249-exploring-hosting-types_hu_8d497acc2da97b02.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6249-exploring-hosting-types_hu_4aa297a5ee3379d2.jpg"
+alt="Exploring Hosting Types"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Exploring Hosting Types
+&lt;div id="exploring-hosting-types" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#exploring-hosting-types" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">Hosting by Infrastructure Types
+&lt;div id="hosting-by-infrastructure-types" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#hosting-by-infrastructure-types" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>There are several &lt;strong>types of hosting&lt;/strong> available in the market, each suited to different needs, from small personal websites to large enterprise applications. Here&amp;rsquo;s a breakdown of the &lt;strong>main types of hosting by Infrastructure&lt;/strong>, along with the &lt;strong>major players&lt;/strong> in each category:&lt;/p></description></item><item><title>Rethinking AI Infrastructure: Advantages of On-Prem Over Cloud Solutions</title><link>https://dasarpai.github.io/dsblog/cloud-vs-on-premse-ai-solutions-and-infrastructures/</link><pubDate>Wed, 08 Jan 2025 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/cloud-vs-on-premse-ai-solutions-and-infrastructures/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6199-Rethinking-AI-Infrastructure-Advantages-of-On-Prem-Over-Cloud-Solutions_hu_4f6884953a10b57f.jpg 330w,
+/images/dspost/dsp6199-Rethinking-AI-Infrastructure-Advantages-of-On-Prem-Over-Cloud-Solutions_hu_7f44acadf3a7974c.jpg 660w,
+/images/dspost/dsp6199-Rethinking-AI-Infrastructure-Advantages-of-On-Prem-Over-Cloud-Solutions_hu_646b04a4c8201922.jpg 1024w,
+/images/dspost/dsp6199-Rethinking-AI-Infrastructure-Advantages-of-On-Prem-Over-Cloud-Solutions_hu_40717a056b00d5c1.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6199-Rethinking-AI-Infrastructure-Advantages-of-On-Prem-Over-Cloud-Solutions_hu_40717a056b00d5c1.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6199-Rethinking-AI-Infrastructure-Advantages-of-On-Prem-Over-Cloud-Solutions_hu_7f44acadf3a7974c.jpg"
+alt="Cloud vs On-Premse AI Solutions and Infrastructures"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Rethinking AI Infrastructure: Advantages of On-Prem Over Cloud Solutions
+&lt;div id="rethinking-ai-infrastructure-advantages-of-on-prem-over-cloud-solutions" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#rethinking-ai-infrastructure-advantages-of-on-prem-over-cloud-solutions" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">Why Not to Use Cloud AI Solutions?
+&lt;div id="why-not-to-use-cloud-ai-solutions" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#why-not-to-use-cloud-ai-solutions" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>There are valid reasons for considering alternatives to cloud-based infrastructure when developing AI products or working with sensitive organizational data. Here are some key factors:&lt;/p></description></item><item><title>Serverless LLM Deployment Platform</title><link>https://dasarpai.github.io/dsblog/serverless-llm-deployment/</link><pubDate>Sun, 08 Dec 2024 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/serverless-llm-deployment/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6185-Serverless-LLM-Deployment_hu_f2ef7558a1233b31.jpg 330w,
+/images/dspost/dsp6185-Serverless-LLM-Deployment_hu_cffe8a2d7e3cbd27.jpg 660w,
+/images/dspost/dsp6185-Serverless-LLM-Deployment_hu_747abff377a7535c.jpg 1024w,
+/images/dspost/dsp6185-Serverless-LLM-Deployment_hu_3506ebb4c6cbdf99.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6185-Serverless-LLM-Deployment_hu_3506ebb4c6cbdf99.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6185-Serverless-LLM-Deployment_hu_cffe8a2d7e3cbd27.jpg"
+alt="Serverless-LLM-Deployment"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Serverless LLM Deployment Platform
+&lt;div id="serverless-llm-deployment-platform" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#serverless-llm-deployment-platform" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">&lt;strong>Microsoft&amp;rsquo;s Serverless LLM Deployment Platform&lt;/strong>
+&lt;div id="microsoft" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#microsoft" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;h3 class="relative group">&lt;strong>Azure OpenAI Service&lt;/strong>
+&lt;div id="azure-openai-service" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#azure-openai-service" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h3>
+&lt;p>&lt;strong>Azure OpenAI Service&lt;/strong> is Microsoft&amp;rsquo;s answer to serverless LLM deployment. It provides access to powerful language models, including OpenAI&amp;rsquo;s GPT-4, GPT-3.5, Codex, and DALL-E, within the Azure ecosystem. It simplifies the process of integrating and deploying LLMs in a serverless manner.&lt;/p></description></item><item><title>Microsoft AI Products</title><link>https://dasarpai.github.io/dsblog/microsoft-ai-products/</link><pubDate>Sat, 07 Dec 2024 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/microsoft-ai-products/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6184-Microsoft-AI-Products_hu_d8a37d451dfd1b4a.jpg 330w,
+/images/dspost/dsp6184-Microsoft-AI-Products_hu_dc752a766f0c221a.jpg 660w,
+/images/dspost/dsp6184-Microsoft-AI-Products_hu_f21d7b7c6da13a4e.jpg 1024w,
+/images/dspost/dsp6184-Microsoft-AI-Products_hu_3ffaf0f3dd290dd8.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6184-Microsoft-AI-Products_hu_3ffaf0f3dd290dd8.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6184-Microsoft-AI-Products_hu_dc752a766f0c221a.jpg"
+alt="Microsoft-AI-Products"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Microsoft AI Products
+&lt;div id="microsoft-ai-products" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#microsoft-ai-products" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>Microsoft offers several tools and platforms for AI and machine learning, comparable to Google&amp;rsquo;s Vertex AI and Google AI Studio. These tools are integrated within Microsoft Azure, its cloud computing platform, and are designed for various user profiles, ranging from data scientists and ML engineers to business analysts and citizen developers.&lt;/p></description></item><item><title>Google AI Studio vs Vertex AI</title><link>https://dasarpai.github.io/dsblog/google-ai-studio-vs-vertexai/</link><pubDate>Fri, 06 Dec 2024 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/google-ai-studio-vs-vertexai/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6183-Google-AI-Studio-vs-VertexAI_hu_3c4187dea66c163e.jpg 330w,
+/images/dspost/dsp6183-Google-AI-Studio-vs-VertexAI_hu_36ba5ecf7d2b5c5c.jpg 660w,
+/images/dspost/dsp6183-Google-AI-Studio-vs-VertexAI_hu_156784d09c03f1f.jpg 1024w,
+/images/dspost/dsp6183-Google-AI-Studio-vs-VertexAI_hu_c5672c447bb1950f.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6183-Google-AI-Studio-vs-VertexAI_hu_c5672c447bb1950f.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6183-Google-AI-Studio-vs-VertexAI_hu_36ba5ecf7d2b5c5c.jpg"
+alt="Google AI Studio vs Vertex AI"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Google AI Studio vs Vertex AI
+&lt;div id="google-ai-studio-vs-vertex-ai" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#google-ai-studio-vs-vertex-ai" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>Google AI Studio is the simpler tool. Vertex AI is the production platform.&lt;/p>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>&lt;/th>
+&lt;th>Google AI Studio&lt;/th>
+&lt;th>Vertex AI&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>Who it is for&lt;/td>
+&lt;td>Analysts and people who want a guided tool&lt;/td>
+&lt;td>Developers and data scientists&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>GCP project&lt;/td>
+&lt;td>A simpler layer on Vertex, inside Google Cloud&lt;/td>
+&lt;td>Yes. This is the Google Cloud ML platform.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>What you leave with&lt;/td>
+&lt;td>A prototype&lt;/td>
+&lt;td>A deployed model&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;p>The difference between &lt;strong>Vertex AI&lt;/strong> and &lt;strong>Google AI Studio&lt;/strong> lies in their scope, functionality, and target audiences within Google&amp;rsquo;s suite of AI tools.&lt;/p></description></item><item><title>Introduction to Container Registry</title><link>https://dasarpai.github.io/dsblog/introduction-to-container-registry/</link><pubDate>Sun, 20 Oct 2024 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/introduction-to-container-registry/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6167-Introduction-to-Container-Registry_hu_7cee1e2036320bc4.jpg 330w,
+/images/dspost/dsp6167-Introduction-to-Container-Registry_hu_10cbf4d3d3286989.jpg 660w,
+/images/dspost/dsp6167-Introduction-to-Container-Registry_hu_71d49afdd0b4e28a.jpg 1024w,
+/images/dspost/dsp6167-Introduction-to-Container-Registry_hu_31675c279018a8f7.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6167-Introduction-to-Container-Registry_hu_31675c279018a8f7.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6167-Introduction-to-Container-Registry_hu_10cbf4d3d3286989.jpg"
+alt="Introduction to Container Registry"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Introduction to Container Registry
+&lt;div id="introduction-to-container-registry" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#introduction-to-container-registry" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">What is Container Registry?
+&lt;div id="what-is-container-registry" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-is-container-registry" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>A container registry is a central store or service where container images are stored, managed and distributed. Container images are packaged applications that include the code, dependencies, libraries and configuration to run in any environment that supports containerization, like Docker or Kubernetes.&lt;/p></description></item><item><title>AI/ML with Oracle Cloud</title><link>https://dasarpai.github.io/dsblog/ai-ml-with-oracle-cloud/</link><pubDate>Sat, 19 Oct 2024 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/ai-ml-with-oracle-cloud/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6166-AI-ML-With-Oracle-Cloud_hu_af36097105c53788.jpg 330w,
+/images/dspost/dsp6166-AI-ML-With-Oracle-Cloud_hu_855adfafa1feab98.jpg 660w,
+/images/dspost/dsp6166-AI-ML-With-Oracle-Cloud_hu_aa3dce08bceda965.jpg 1024w,
+/images/dspost/dsp6166-AI-ML-With-Oracle-Cloud_hu_7e435b859b5bdf53.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6166-AI-ML-With-Oracle-Cloud_hu_7e435b859b5bdf53.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6166-AI-ML-With-Oracle-Cloud_hu_855adfafa1feab98.jpg"
+alt="AI/ML with Oracle Cloud"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">AI/ML with Oracle Cloud
+&lt;div id="aiml-with-oracle-cloud" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#aiml-with-oracle-cloud" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">&lt;a href="https://docs.oracle.com/en-us/iaas/Content/services.htm" target="_blank">Oracle Infrastructure Services&lt;/a>
+&lt;div id="oracle-infrastructure-services" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#oracle-infrastructure-services" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>Register for &lt;a href="https://www.oracle.com/cloud/free/?source=:ow:o:h:po:OHPPanel1nav0625&amp;amp;intcmp=:ow:o:h:po:OHPPanel1nav0625" target="_blank">Oracle Cloud Free Tier&lt;/a>&lt;/p>
+&lt;h2 class="relative group">Oracle AI Main services
+&lt;div id="oracle-ai-main-services" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#oracle-ai-main-services" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>&lt;a href="https://cloud.oracle.com/digital-assistant/oda-instances?region=ap-mumbai-1" target="_blank">Digital Assistant&lt;/a>&lt;/li>
+&lt;li>&lt;a href="https://docs.oracle.com/en-us/iaas/Content/document-understanding/using/home.htm" target="_blank">Document Understanding&lt;/a>&lt;/li>
+&lt;li>&lt;a href="https://docs.oracle.com/en-us/iaas/language/using/pretrain-models.htm#lang-detect" target="_blank">Language&lt;/a>&lt;/li>
+&lt;li>&lt;a href="https://docs.oracle.com/en-us/iaas/Content/vision/using/pretrained-model-using-image.htm" target="_blank">Vision&lt;/a>&lt;/li>
+&lt;li>&lt;a href="https://docs.oracle.com/en-us/iaas/Content/speech/home.htm" target="_blank">Speech&lt;/a>&lt;/li>
+&lt;li>&lt;a href="https://docs.oracle.com/en-us/iaas/Content/Streaming/home.htm" target="_blank">Stream&lt;/a>&lt;/li>
+&lt;li>&lt;a href="https://docs.oracle.com/en-us/iaas/process-automation/oci-process-automation/overview-oci-process-automation.html" target="_blank">Cloud Infra Automation&lt;/a>&lt;/li>
+&lt;/ul>
+&lt;h2 class="relative group">&lt;a href="https://docs.oracle.com/en-us/iaas/Content/generative-ai/home.htm" target="_blank">Generative AI&lt;/a>
+&lt;div id="generative-ai" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#generative-ai" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>Generative AI is a fully managed Oracle Cloud Infrastructure service that provides a set of state-of-the-art, customizable large language models (LLMs) that cover a wide range of use cases, including chat, text generation, summarization, and creating text embeddings.&lt;/p></description></item><item><title>Exploring Google Firebase</title><link>https://dasarpai.github.io/dsblog/exploring-firebase/</link><pubDate>Sat, 12 Oct 2024 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/exploring-firebase/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6159-Exploring-Firebase_hu_b3f028b858ac80d6.jpg 330w,
+/images/dspost/dsp6159-Exploring-Firebase_hu_d44523a4b43dcaf9.jpg 660w,
+/images/dspost/dsp6159-Exploring-Firebase_hu_aca9110248c50304.jpg 1024w,
+/images/dspost/dsp6159-Exploring-Firebase_hu_744e824cd18140bc.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6159-Exploring-Firebase_hu_744e824cd18140bc.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6159-Exploring-Firebase_hu_d44523a4b43dcaf9.jpg"
+alt="Exploring Firebase"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Exploring Firebase
+&lt;div id="exploring-firebase" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#exploring-firebase" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>Firebase is a set of backend pieces for a web or mobile app.&lt;/p>
+&lt;p>To deploy only the composite indexes in your repo (not Hosting, Functions, or rules):&lt;/p>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-bash" data-lang="bash">&lt;span class="line">&lt;span class="cl">firebase deploy --only firestore:indexes
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>That command reads &lt;code>firestore.indexes.json&lt;/code> and pushes just those Firestore indexes.&lt;/p>
+&lt;p>These are the products people look up first:&lt;/p></description></item><item><title>Navigating Google Cloud Security: Key Components, Roles, and Best Practices</title><link>https://dasarpai.github.io/dsblog/google-cloud-security-components/</link><pubDate>Sat, 28 Sep 2024 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/google-cloud-security-components/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6147-Google-Cloud-Security-Components_hu_8648c2dd8b2be2d3.jpg 330w,
+/images/dspost/dsp6147-Google-Cloud-Security-Components_hu_a6c94205211eb843.jpg 660w,
+/images/dspost/dsp6147-Google-Cloud-Security-Components_hu_94225aa60d91a980.jpg 1024w,
+/images/dspost/dsp6147-Google-Cloud-Security-Components_hu_190e6acec8d4752.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6147-Google-Cloud-Security-Components_hu_190e6acec8d4752.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6147-Google-Cloud-Security-Components_hu_a6c94205211eb843.jpg"
+alt="Navigating Google Cloud Security"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Navigating Google Cloud Security
+&lt;div id="navigating-google-cloud-security" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#navigating-google-cloud-security" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">Is this article for me?
+&lt;div id="is-this-article-for-me" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#is-this-article-for-me" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>If you are looking answers of these questions then continue reading.&lt;/p>
+&lt;ul>
+&lt;li>What are various components of GCP security architecture?&lt;/li>
+&lt;li>What is overall hierarchy of GCP Security Components?&lt;/li>
+&lt;li>What are Principal, Permission, Roles and Policies in GCP and how are they interconnected?&lt;/li>
+&lt;li>Can you give examples of Permissions in GCP Security architecture?&lt;/li>
+&lt;li>What are different types of resources available on GCP?&lt;/li>
+&lt;li>Can you help me visualizing organization, folders and project of GCP?&lt;/li>
+&lt;/ul>
+&lt;h2 class="relative group">Question: What are various components of GCP security architecture?
+&lt;div id="question-what-are-various-components-of-gcp-security-architecture" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#question-what-are-various-components-of-gcp-security-architecture" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>Google Cloud Platform (GCP) has a complex security architecture that consists of various components. Here’s a list of key components and their hierarchy in GCP&amp;rsquo;s security model:&lt;/p></description></item><item><title>GenAI Capabilities from AWS, Azure and GCP</title><link>https://dasarpai.github.io/dsblog/genai-capabilities-from-aws+gcp+azure/</link><pubDate>Wed, 25 Sep 2024 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/genai-capabilities-from-aws+gcp+azure/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6144-GenAI-Capabilities-from-AWS&amp;#43;GCP&amp;#43;Azure_hu_6cd1887e6a28f026.jpg 330w,
+/images/dspost/dsp6144-GenAI-Capabilities-from-AWS&amp;#43;GCP&amp;#43;Azure_hu_f644162ffe24c557.jpg 660w,
+/images/dspost/dsp6144-GenAI-Capabilities-from-AWS&amp;#43;GCP&amp;#43;Azure_hu_701cb507d1cdc02f.jpg 1024w,
+/images/dspost/dsp6144-GenAI-Capabilities-from-AWS&amp;#43;GCP&amp;#43;Azure_hu_af4b43afffea132d.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6144-GenAI-Capabilities-from-AWS&amp;#43;GCP&amp;#43;Azure_hu_af4b43afffea132d.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6144-GenAI-Capabilities-from-AWS&amp;#43;GCP&amp;#43;Azure_hu_f644162ffe24c557.jpg"
+alt="GenAI Capabilities from AWS, Azure, and Google Cloud"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">The Battle for AI Supremacy: GenAI Capabilities from AWS, Azure, and Google Cloud
+&lt;div id="the-battle-for-ai-supremacy-genai-capabilities-from-aws-azure-and-google-cloud" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#the-battle-for-ai-supremacy-genai-capabilities-from-aws-azure-and-google-cloud" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">Is this Article for me?
+&lt;div id="is-this-article-for-me" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#is-this-article-for-me" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>If you are looking for answer of following questions then this article is for you, else you can skip this.&lt;/p></description></item><item><title>Serverless databases</title><link>https://dasarpai.github.io/dsblog/serverless-databases/</link><pubDate>Tue, 23 Jul 2024 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/serverless-databases/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6125-Serverless-databases_hu_43cbbb5761997ad8.jpg 330w,
+/images/dspost/dsp6125-Serverless-databases_hu_cd1fa42ac1918c21.jpg 660w,
+/images/dspost/dsp6125-Serverless-databases_hu_3aaca25621e0eaba.jpg 1024w,
+/images/dspost/dsp6125-Serverless-databases_hu_7f5c175771c1be78.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6125-Serverless-databases_hu_7f5c175771c1be78.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6125-Serverless-databases_hu_cd1fa42ac1918c21.jpg"
+alt="Serverless-databases"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Serverless databases
+&lt;div id="serverless-databases" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#serverless-databases" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>A &lt;strong>serverless database&lt;/strong> is a type of database service that automatically manages infrastructure and scaling, allowing developers to focus solely on building applications without having to worry about server provisioning, capacity planning, or database maintenance.&lt;/p>
+&lt;h3 class="relative group">Key Characteristics of Serverless Databases:
+&lt;div id="key-characteristics-of-serverless-databases" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#key-characteristics-of-serverless-databases" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h3>
+&lt;ol>
+&lt;li>
+&lt;p>&lt;strong>Automatic Scaling&lt;/strong>:&lt;/p></description></item><item><title>Google Cloud APIs</title><link>https://dasarpai.github.io/dsblog/google-cloud-apis/</link><pubDate>Fri, 28 Jul 2023 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/google-cloud-apis/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6082-Google-API-Services_hu_4d5f7ddd7d1f56cb.jpg 330w,
+/images/dspost/dsp6082-Google-API-Services_hu_e5f793ce6b5b2c60.jpg 660w,
+/images/dspost/dsp6082-Google-API-Services_hu_9192112a2d28280f.jpg 1024w,
+/images/dspost/dsp6082-Google-API-Services_hu_7845458098ff35a5.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6082-Google-API-Services_hu_7845458098ff35a5.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6082-Google-API-Services_hu_e5f793ce6b5b2c60.jpg"
+alt="Google Cloud APIs"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Google Cloud APIs
+&lt;div id="google-cloud-apis" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#google-cloud-apis" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">Introduction
+&lt;div id="introduction" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#introduction" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>Hundreds of services from Google are available to consumers as API. Every API has a specific purpose. Over a period of time, google keeps clubbing these API endpoints (a url/place where a service is available), cleaning their code and improving the capabilities of these services. Therefore, sometimes it looks endpoint or pip package is the same, but its API name is different. Recently when google clubbed their many AI APIs they are moved under VertexAI and API endpoint changed to aiplatform.googleapi.com. To bring some clarity for my own sake and some of you may like this, I wrote this article.&lt;/p></description></item><item><title>Model Tuning with VertexAI</title><link>https://dasarpai.github.io/dsblog/model-tuning-with-vertexai/</link><pubDate>Mon, 24 Jul 2023 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/model-tuning-with-vertexai/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6081-Model-Tuning-with-VertexAI_hu_5c144b135180f658.jpg 330w,
+/images/dspost/dsp6081-Model-Tuning-with-VertexAI_hu_2bc9830e493df7e9.jpg 660w,
+/images/dspost/dsp6081-Model-Tuning-with-VertexAI_hu_777c2d4d4d5e8a3.jpg 1024w,
+/images/dspost/dsp6081-Model-Tuning-with-VertexAI_hu_86df5585e7e4311c.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6081-Model-Tuning-with-VertexAI_hu_86df5585e7e4311c.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6081-Model-Tuning-with-VertexAI_hu_2bc9830e493df7e9.jpg"
+alt="Model Tuning with VertexAI"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Tuning Large Language Model with VertexAI
+&lt;div id="tuning-large-language-model-with-vertexai" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#tuning-large-language-model-with-vertexai" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">Why Model Tuning?
+&lt;div id="why-model-tuning" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#why-model-tuning" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>Tuning is required when you want the model to learn something niche or specific that deviates from general language patterns.&lt;/p></description></item><item><title>Database and Analytics Product Services from Google Azure AWS</title><link>https://dasarpai.github.io/dsblog/database-and-analytics-product-services-from-google-azure-aws/</link><pubDate>Fri, 21 Jul 2023 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/database-and-analytics-product-services-from-google-azure-aws/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6079-Database-and-Analytics-Product-Services-from-Google-Azure-AWS_hu_53a23f84e7e15807.jpg 330w,
+/images/dspost/dsp6079-Database-and-Analytics-Product-Services-from-Google-Azure-AWS_hu_a9d7a193c83f5d8d.jpg 660w,
+/images/dspost/dsp6079-Database-and-Analytics-Product-Services-from-Google-Azure-AWS_hu_709c119c413dcac3.jpg 1024w,
+/images/dspost/dsp6079-Database-and-Analytics-Product-Services-from-Google-Azure-AWS_hu_37a08d2f01c105cf.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6079-Database-and-Analytics-Product-Services-from-Google-Azure-AWS_hu_37a08d2f01c105cf.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6079-Database-and-Analytics-Product-Services-from-Google-Azure-AWS_hu_a9d7a193c83f5d8d.jpg"
+alt="Database and Analytics Product Services from Google Azure AWS"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Database and Analytics Product Services from Google Azure AWS
+&lt;div id="database-and-analytics-product-services-from-google-azure-aws" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#database-and-analytics-product-services-from-google-azure-aws" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">Database Tools/Services
+&lt;div id="database-toolsservices" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#database-toolsservices" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Sno&lt;/th>
+&lt;th>Amazon&lt;/th>
+&lt;th>Azure&lt;/th>
+&lt;th>Microsoft&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>1.&lt;/td>
+&lt;td>&lt;a href="https://aws.amazon.com/rds/aurora/?nc2=h_ql_prod_db_aa" target="_blank">Amazon Aurora : High performance managed relational database with full MySQL and PostgreSQL compatibility&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://console.cloud.google.com/sql?authuser=3&amp;amp;project=test-project-gcp-360004" target="_blank">SQL : Managed MySQL, PostgreSQL, SQL Server&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-us/products/azure-sql/" target="_blank">Azure SQL : Migrate, modernize, and innovate on the modern SQL family of cloud databases&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>2.&lt;/td>
+&lt;td>&lt;a href="https://aws.amazon.com/rds/aurora/serverless/?nc2=h_ql_prod_db_aav2" target="_blank">Amazon Aurora Serverless V2 : Instantly scale to &amp;gt;100,000 transactions per second&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://console.cloud.google.com/datastore?authuser=3&amp;amp;project=test-project-gcp-360004" target="_blank">Datastore : NoSQL database for your web and mobile apps&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-us/products/cosmos-db/" target="_blank">Azure Cosmos DB : Build or modernize scalable, high-performance apps&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>3.&lt;/td>
+&lt;td>&lt;a href="https://aws.amazon.com/documentdb/?nc2=h_ql_prod_db_doc" target="_blank">Amazon DocumentDB (with MongoDB compatibility) : Fully managed document database&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://console.cloud.google.com/firestore?authuser=3&amp;amp;project=test-project-gcp-360004" target="_blank">Firestore : Serverless NoSQL document DB&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-us/products/azure-sql/database/" target="_blank">Azure SQL Database : Build apps that scale with managed and intelligent SQL database in the cloud&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>4.&lt;/td>
+&lt;td>&lt;a href="https://aws.amazon.com/dynamodb/?nc2=h_ql_prod_db_ddb" target="_blank">Amazon DynamoDB : Managed NoSQL database&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://console.cloud.google.com/spanner?authuser=3&amp;amp;project=test-project-gcp-360004" target="_blank">Spanner : Horizontally scalable relational DB&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-us/products/postgresql/" target="_blank">Azure Database for PostgreSQL : Fully managed, intelligent, and scalable PostgreSQL&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>5.&lt;/td>
+&lt;td>&lt;a href="https://aws.amazon.com/elasticache/?nc2=h_ql_prod_db_elc" target="_blank">Amazon ElastiCache : In-memory caching service&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://console.cloud.google.com/bigtable?authuser=3&amp;amp;project=test-project-gcp-360004" target="_blank">Bigtable : Petabyte-scale, low-latency, non-relational&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-us/products/azure-sql/managed-instance/" target="_blank">Azure SQL Managed Instance : Modernize SQL Server applications with a managed, always-up-to-date SQL instance in the cloud&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>6.&lt;/td>
+&lt;td>&lt;a href="https://aws.amazon.com/keyspaces/?nc2=h_ql_prod_db_mcs" target="_blank">Amazon Keyspaces (for Apache Cassandra) : Managed Cassandra-compatible database&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://console.cloud.google.com/memorystore?authuser=3&amp;amp;project=test-project-gcp-360004" target="_blank">Memorystore : Managed Redis and Memcached&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-us/services/mysql/" target="_blank">Azure Database for MySQL : Fully managed, scalable MySQL Database&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>7.&lt;/td>
+&lt;td>&lt;a href="https://aws.amazon.com/memorydb/?nc2=h_ql_prod_db_memdb" target="_blank">Amazon MemoryDB for Redis : Redis-compatible, durable, in-memory database that delivers ultra-fast performance&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://console.cloud.google.com/dbmigration?authuser=3&amp;amp;project=test-project-gcp-360004" target="_blank">Database Migration : Cloud SQL migrations simplified&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-us/products/virtual-machines/sql-server/" target="_blank">SQL Server on Azure Virtual Machines : Migrate SQL Server workloads to the cloud at lower total cost of ownership (TCO)&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>8.&lt;/td>
+&lt;td>&lt;a href="https://aws.amazon.com/neptune/?nc2=h_ql_prod_db_nep" target="_blank">Amazon Neptune : Fully managed graph database service&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://console.cloud.google.com/marketplace/product/mongodb/mdb-atlas-self-service?authuser=3&amp;amp;project=test-project-gcp-360004" target="_blank">MongoDB Atlas : JSON-like data models, querying, &amp;amp; scaling&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-us/products/cache/" target="_blank">Azure Cache for Redis : Accelerate apps with high-throughput, low-latency data caching&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>9.&lt;/td>
+&lt;td>&lt;a href="https://aws.amazon.com/qldb/?nc2=h_ql_prod_db_qldb" target="_blank">Amazon Quantum Ledger Database (QLDB) : Fully managed ledger database&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://console.cloud.google.com/marketplace/product/endpoints/prod.n4gcp.neo4j.io?authuser=3&amp;amp;project=test-project-gcp-360004" target="_blank">Neo4j Aura : Integrated, fully managed graph databases&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-us/products/database-migration/" target="_blank">Azure Database Migration Service : Accelerate your data migration to Azure&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>10.&lt;/td>
+&lt;td>&lt;a href="https://aws.amazon.com/rds/?nc2=h_ql_prod_db_rds" target="_blank">Amazon RDS : Managed relational database service for MySQL, PostgreSQL, Oracle, SQL Server, and MariaDB&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://console.cloud.google.com/marketplace/product/redis-marketplace-isaas/redis-enterprise-cloud-flexible-plan?authuser=3&amp;amp;project=test-project-gcp-360004" target="_blank">Redis Enterprise : Robust in-memory database platform&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-us/services/managed-instance-apache-cassandra/" target="_blank">Azure Managed Instance for Apache Cassandra : Modernize Cassandra data clusters with a managed instance in the cloud&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>11.&lt;/td>
+&lt;td>&lt;a href="https://aws.amazon.com/rds/outposts/?nc2=h_ql_prod_db_rdsvm" target="_blank">Amazon RDS on Outposts : Automate on-premises database management&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://console.cloud.google.com/alloydb?authuser=3&amp;amp;project=test-project-gcp-360004" target="_blank">AlloyDB : Enterprise-grade, PostgreSQL-compatible databases&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-us/services/mariadb/" target="_blank">Azure Database for MariaDB : Deploy applications to the cloud with enterprise-ready, fully managed community MariaDB&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>12.&lt;/td>
+&lt;td>&lt;a href="https://aws.amazon.com/redshift/?nc2=h_ql_prod_db_rs" target="_blank">Amazon Redshift : Fast, simple, cost-effective data warehousing&lt;/a>&lt;/td>
+&lt;td>&lt;/td>
+&lt;td>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>13.&lt;/td>
+&lt;td>&lt;a href="https://aws.amazon.com/timestream/?nc2=h_ql_prod_db_ts" target="_blank">Amazon Timestream : Fully managed time series database&lt;/a>&lt;/td>
+&lt;td>&lt;/td>
+&lt;td>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>14.&lt;/td>
+&lt;td>&lt;a href="https://aws.amazon.com/dms/?nc2=h_ql_prod_db_dbm" target="_blank">AWS Database Migration Service : Migrate databases with minimal downtime&lt;/a>&lt;/td>
+&lt;td>&lt;/td>
+&lt;td>&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h2 class="relative group">Data Analytics Tools/Services
+&lt;div id="data-analytics-toolsservices" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#data-analytics-toolsservices" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Sno&lt;/th>
+&lt;th>Amazon&lt;/th>
+&lt;th>Azure&lt;/th>
+&lt;th>Microsoft&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>1.&lt;/td>
+&lt;td>&lt;a href="https://aws.amazon.com/athena/?nc2=h_ql_prod_an_ath" target="_blank">Amazon Athena : Query data in S3 using SQL&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://console.cloud.google.com/alloydb?authuser=3&amp;amp;project=test-project-gcp-360004" target="_blank">BigQuery : Data warehouse for business agility and insights.&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-us/products/synapse-analytics/" target="_blank">Azure Synapse Analytics : Limitless analytics with unmatched time to insight&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>2.&lt;/td>
+&lt;td>&lt;a href="https://aws.amazon.com/cloudsearch/?nc2=h_ql_prod_an_cs" target="_blank">Amazon Cloud : SearchManaged search service&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://console.cloud.google.com/alloydb?authuser=3&amp;amp;project=test-project-gcp-360004" target="_blank">Looker : Platform for BI, data applications, and embedded analytics.&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-us/products/databricks/" target="_blank">Azure Databricks : Design AI with Apache Spark™-based analytics&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>3.&lt;/td>
+&lt;td>&lt;a href="https://aws.amazon.com/datazone/?nc2=h_ql_prod_an_dz" target="_blank">Amazon DataZone (Preview) : Unlock data across organizational boundaries with built-in governance&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://console.cloud.google.com/alloydb?authuser=3&amp;amp;project=test-project-gcp-360004" target="_blank">Dataflow : Streaming analytics for stream and batch processing.&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-us/products/purview/" target="_blank">Microsoft Purview : Govern, protect, and manage your data estate&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>4.&lt;/td>
+&lt;td>&lt;a href="https://aws.amazon.com/opensearch-service/?nc2=h_ql_prod_an_es" target="_blank">Amazon OpenSearch Service : Search, visualize, and analyze up to petabytes of text and unstructured data&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://console.cloud.google.com/alloydb?authuser=3&amp;amp;project=test-project-gcp-360004" target="_blank">Pub/Sub : Messaging service for event ingestion and delivery.&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-us/products/data-factory/" target="_blank">Azure Data Factory : Hybrid data integration at enterprise scale, made easy&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>5.&lt;/td>
+&lt;td>&lt;a href="https://aws.amazon.com/emr/?nc2=h_ql_prod_an_emr" target="_blank">Amazon EMR : Easily run big data frameworks&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://console.cloud.google.com/alloydb?authuser=3&amp;amp;project=test-project-gcp-360004" target="_blank">Dataproc : Service for running Apache Spark and Apache Hadoop clusters.&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-us/products/hdinsight/" target="_blank">HDInsight : Provision cloud Hadoop, Spark, R Server, HBase, and Storm clusters&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>6.&lt;/td>
+&lt;td>&lt;a href="https://aws.amazon.com/finspace/?nc2=h_ql_prod_an_fs" target="_blank">Amazon FinSpace : Analytics for the financial services industry&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://console.cloud.google.com/alloydb?authuser=3&amp;amp;project=test-project-gcp-360004" target="_blank">Cloud Data Fusion : Data integration for building and managing data pipelines.&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-us/products/stream-analytics/" target="_blank">Azure Stream Analytics : Real-time analytics on fast-moving streaming data&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>7.&lt;/td>
+&lt;td>&lt;a href="https://aws.amazon.com/kinesis/?nc2=h_ql_prod_an_kin" target="_blank">Amazon Kinesis : Analyze real-time video and data streams&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://console.cloud.google.com/alloydb?authuser=3&amp;amp;project=test-project-gcp-360004" target="_blank">Cloud Composer : Workflow orchestration service built on Apache Airflow.&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-us/products/machine-learning/" target="_blank">Azure Machine Learning : Build, train, and deploy models from the cloud to the edge&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>8.&lt;/td>
+&lt;td>&lt;a href="https://aws.amazon.com/msk/?nc2=h_ql_prod_an_msak" target="_blank">Amazon Managed Streaming for Apache Kafka : Fully managed Apache Kafka service&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://console.cloud.google.com/alloydb?authuser=3&amp;amp;project=test-project-gcp-360004" target="_blank">Dataprep : Service to prepare data for analysis and machine learning.&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-us/products/analysis-services/" target="_blank">Azure Analysis Services : Enterprise-grade analytics engine as a service&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>9.&lt;/td>
+&lt;td>&lt;a href="https://aws.amazon.com/redshift/?nc2=h_ql_prod_an_rs" target="_blank">Amazon Redshift : Fast, simple, cost-effective data warehousing&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://console.cloud.google.com/alloydb?authuser=3&amp;amp;project=test-project-gcp-360004" target="_blank">Dataplex : Intelligent data fabric for unifying data management across silos.&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-us/products/storage/data-lake-storage/" target="_blank">Azure Data Lake Storage : Scalable, secure data lake for high-performance analytics&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>10.&lt;/td>
+&lt;td>&lt;a href="https://aws.amazon.com/quicksight/?nc2=h_ql_prod_an_qs" target="_blank">Amazon QuickSight : Fast business analytics service&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://console.cloud.google.com/alloydb?authuser=3&amp;amp;project=test-project-gcp-360004" target="_blank">Looker Studio : Interactive data suite for dashboarding, reporting, and analytics.&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-us/products/data-explorer/" target="_blank">Azure Data Explorer : Fast and highly scalable data exploration service&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>11.&lt;/td>
+&lt;td>&lt;a href="https://aws.amazon.com/clean-rooms/?nc2=h_ql_prod_an_cr" target="_blank">AWS Clean Rooms : Match, analyze, and collaborate on datasets–without sharing or revealing underlying data&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://console.cloud.google.com/alloydb?authuser=3&amp;amp;project=test-project-gcp-360004" target="_blank">Analytics Hub : Service for securely and efficiently exchanging data analytics assets.&lt;/a>&lt;/td>
+&lt;td>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>12.&lt;/td>
+&lt;td>&lt;a href="https://aws.amazon.com/data-exchange/?nc2=h_ql_prod_an_dex" target="_blank">AWS Data Exchange : Find, subscribe to, and use third-party data in the cloud&lt;/a>&lt;/td>
+&lt;td>&lt;/td>
+&lt;td>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>13.&lt;/td>
+&lt;td>&lt;a href="https://aws.amazon.com/datapipeline/?nc2=h_ql_prod_an_dp" target="_blank">AWS Data Pipeline : Orchestration service for periodic, data-driven workflows&lt;/a>&lt;/td>
+&lt;td>&lt;/td>
+&lt;td>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>14.&lt;/td>
+&lt;td>&lt;a href="https://aws.amazon.com/glue/?nc2=h_ql_prod_an_glu" target="_blank">AWS Glue : Simple, scalable, and serverless data integration&lt;/a>&lt;/td>
+&lt;td>&lt;/td>
+&lt;td>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>15.&lt;/td>
+&lt;td>&lt;a href="https://aws.amazon.com/lake-formation/?nc2=h_ql_prod_an_lkf" target="_blank">AWS Lake Formation : Build, manage, and secure your data lake&lt;/a>&lt;/td>
+&lt;td>&lt;/td>
+&lt;td>&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h2 class="relative group">Related reading
+&lt;div id="related-reading" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#related-reading" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>&lt;a href="https://dasarpai.github.io/dsblog/datalake-vs-data-warehouse/">Data Lake vs Data Warehouse vs Data Mart vs Lakehouse&lt;/a> — concepts behind the lake, warehouse, and lakehouse rows in the tables above&lt;/li>
+&lt;li>&lt;a href="https://dasarpai.github.io/dsblog/serverless-databases/">Serverless databases&lt;/a> — Aurora Serverless, BigQuery, and similar managed offerings&lt;/li>
+&lt;li>&lt;a href="https://dasarpai.github.io/dsblog/selecting-database-for-project/">Selecting Database for Project&lt;/a> — how to choose among the options listed here&lt;/li>
+&lt;/ul>
+&lt;p>&lt;strong>Author&lt;/strong>&lt;br>
+Dr Hari Thapliyaal&lt;br>
+dasarpai.com&lt;br>
+linkedin.com/in/harithapliyal&lt;/p></description></item><item><title>AI Product and Services from Google, Azure and AWS</title><link>https://dasarpai.github.io/dsblog/ai-product-and-services-from-google-azure-and-aws/</link><pubDate>Thu, 20 Jul 2023 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/ai-product-and-services-from-google-azure-and-aws/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6078-AI-Product-and-Services-from-Google-Azure-and-AWS_hu_8aa0ae5d768d84fa.jpg 330w,
+/images/dspost/dsp6078-AI-Product-and-Services-from-Google-Azure-and-AWS_hu_a58295e90cf6ec0a.jpg 660w,
+/images/dspost/dsp6078-AI-Product-and-Services-from-Google-Azure-and-AWS_hu_9e57cb0724bb3fbe.jpg 1024w,
+/images/dspost/dsp6078-AI-Product-and-Services-from-Google-Azure-and-AWS_hu_1f42487cd0b6bb57.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6078-AI-Product-and-Services-from-Google-Azure-and-AWS_hu_1f42487cd0b6bb57.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6078-AI-Product-and-Services-from-Google-Azure-and-AWS_hu_a58295e90cf6ec0a.jpg"
+alt="AI Product and Services from Google, Azure and AWS"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">AI Product and Services from Google, Azure and AWS
+&lt;div id="ai-product-and-services-from-google-azure-and-aws" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#ai-product-and-services-from-google-azure-and-aws" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Sno&lt;/th>
+&lt;th>Azure&lt;/th>
+&lt;th>Google&lt;/th>
+&lt;th>AWS&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>1.&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-in/products/cognitive-services/anomaly-detector/" target="_blank">Anomaly Detector:&lt;/a> Easily add anomaly detection capabilities to your apps.&lt;/td>
+&lt;td>AutoML: Custom low-code models &lt;a href="https://cloud.google.com/vertex-ai/docs/training/training" target="_blank">Doc&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://us-east-1.console.aws.amazon.com/a2i/home?region=us-east-1" target="_blank">Amazon Augmented AI&lt;/a> : Easily implement human review of machine learning predictions&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>2.&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-in/products/bot-services/" target="_blank">Azure Bot Service:&lt;/a> Build conversational AI experiences for your customers&lt;/td>
+&lt;td>Cloud TPU: Hardware acceleration for ML &lt;a href="https://cloud.google.com/tpu/" target="_blank">Link&lt;/a> &lt;a href="https://cloud.google.com/tpu/docs/" target="_blank">Doc&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://us-east-1.console.aws.amazon.com/bedrock/home?region=us-east-1" target="_blank">Amazon Bedrock&lt;/a> : The easiest way to build and scale generative AI applications with foundation models (FMs).&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>3.&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-in/products/search/" target="_blank">Azure Cognitive Search:&lt;/a> Enterprise scale search for app development&lt;/td>
+&lt;td>Cloud Translation: Language detection and translation &lt;a href="https://cloud.google.com/translate/" target="_blank">Link&lt;/a> &lt;a href="https://cloud.google.com/translate/docs/" target="_blank">Doc&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://us-east-1.console.aws.amazon.com/codeguru/home?region=us-east-1" target="_blank">Amazon CodeGuru&lt;/a> : Intelligent recommendations for building and running modern applications&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>4.&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-in/products/databricks/" target="_blank">Azure Databricks:&lt;/a> Design AI with Apache Spark™-based analytics&lt;/td>
+&lt;td>Cloud Vision: Image recognition and classification &lt;a href="https://cloud.google.com/vision/" target="_blank">Link&lt;/a> &lt;a href="https://cloud.google.com/vision/docs/" target="_blank">Doc&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://us-east-1.console.aws.amazon.com/comprehendmedical/home?region=us-east-1" target="_blank">Amazon Comprehend Medical&lt;/a> : Amazon Comprehend Medical uses machine learning to extract insights and relationships from medical text.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>5.&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-in/products/machine-learning/" target="_blank">Azure Machine Learning:&lt;/a> Enterprise-grade machine learning service to build and deploy models faster&lt;/td>
+&lt;td>Contact Center AI: AI in your contact center &lt;a href="https://cloud.google.com/solutions/contact-center/" target="_blank">Link&lt;/a> &lt;a href="https://cloud.google.com/solutions/contact-center/" target="_blank">Doc&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://us-east-1.console.aws.amazon.com/comprehend/home?region=us-east-1" target="_blank">Amazon Comprehend&lt;/a> : Analyze Unstructured Text&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>6.&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-in/services/open-datasets/" target="_blank">Azure Open Datasets:&lt;/a> Cloud platform to host and share curated open datasets to accelerate development of machine learning models&lt;/td>
+&lt;td>Deep Learning Containers: Preconfigured containers for deep learning &lt;a href="https://cloud.google.com/ai-platform/deep-learning-containers/" target="_blank">Link&lt;/a> &lt;a href="https://cloud.google.com/ai-platform/deep-learning-containers/docs/" target="_blank">Doc&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://us-east-1.console.aws.amazon.com/deepcomposer/home?region=us-east-1" target="_blank">AWS DeepComposer&lt;/a> : AWS DeepComposer allows developers of all skill levels to get started with Generative AI.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>7.&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-in/products/cognitive-services/" target="_blank">Azure Cognitive Services:&lt;/a> Deploy high-quality AI models as APIs&lt;/td>
+&lt;td>Deep Learning VM Images: Preconfigured VMs for deep learning &lt;a href="https://cloud.google.com/deep-learning-vm/" target="_blank">Link&lt;/a> &lt;a href="https://cloud.google.com/deep-learning-vm/docs/" target="_blank">Doc&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://us-east-1.console.aws.amazon.com/deeplens/home?region=us-east-1" target="_blank">AWS DeepLens&lt;/a> : Deep Learning Enabled Video Camera&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>8.&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-in/services/video-indexer/" target="_blank">Azure Video Analyzer for Media:&lt;/a> Unlock video insights&lt;/td>
+&lt;td>Dialogflow: Create conversational interfaces &lt;a href="https://cloud.google.com/dialogflow-enterprise/" target="_blank">Link&lt;/a> &lt;a href="https://cloud.google.com/dialogflow-enterprise/docs/" target="_blank">Doc&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://us-east-1.console.aws.amazon.com/deepracer/home?region=us-east-1" target="_blank">AWS DeepRacer&lt;/a> : Fully autonomous 1/18th scale race car, driven by machine learning&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>9.&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-in/products/cognitive-services/content-safety/" target="_blank">Content Moderator GA:&lt;/a> Automated image, text and video moderation&lt;/td>
+&lt;td>Document AI: Analyze, classify, search documents &lt;a href="https://cloud.google.com/solutions/document-understanding/" target="_blank">Link&lt;/a> &lt;a href="https://cloud.google.com/document-understanding/docs/" target="_blank">Doc&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://us-east-1.console.aws.amazon.com/devops-guru/home?region=us-east-1" target="_blank">Amazon DevOps Guru&lt;/a> : ML-powered cloud operations service to improve application availability.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>10.&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-in/products/cognitive-services/custom-vision-service/" target="_blank">Custom Vision:&lt;/a> Easily customise your own state-of-the-art computer vision models for your unique use case&lt;/td>
+&lt;td>Recommendations AI: Create custom recommendations &lt;a href="https://cloud.google.com/recommendations/" target="_blank">Link&lt;/a> &lt;a href="https://cloud.google.com/recommendations-ai/docs/" target="_blank">Doc&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://us-east-1.console.aws.amazon.com/forecast/home?region=us-east-1" target="_blank">Amazon Forecast&lt;/a> : Amazon Forecast is a fully-managed service for accurate time-series forecasting&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>11.&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-in/products/virtual-machines/data-science-virtual-machines/" target="_blank">Data Science Virtual Machines:&lt;/a> Rich pre-configured environment for AI development&lt;/td>
+&lt;td>Speech-To-Text: Convert audio to text &lt;a href="https://cloud.google.com/speech/" target="_blank">Link&lt;/a> &lt;a href="https://cloud.google.com/speech/docs/" target="_blank">Doc&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://us-east-1.console.aws.amazon.com/frauddetector/home?region=us-east-1" target="_blank">Amazon Fraud Detector&lt;/a> : Detect more online fraud faster using machine learning&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>12.&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-in/products/form-recognizer/" target="_blank">Azure Form Recogniser:&lt;/a> Accelerate information extraction from documents&lt;/td>
+&lt;td>Talent Solutions: Job search with ML &lt;a href="https://cloud.google.com/job-discovery/" target="_blank">Link&lt;/a> &lt;a href="https://cloud.google.com/job-discovery/docs/" target="_blank">Doc&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://us-east-1.console.aws.amazon.com/healthlake/home?region=us-east-1" target="_blank">Amazon HealthLake&lt;/a> : Making sense of health data&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>13.&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-in/products/immersive-reader/" target="_blank">Azure Immersive Reader:&lt;/a> Empower users of all ages and abilities to read and comprehend text&lt;/td>
+&lt;td>Text-To-Speech: Convert text to audio &lt;a href="https://cloud.google.com/text-to-speech/" target="_blank">Link&lt;/a> &lt;a href="https://cloud.google.com/text-to-speech/docs/" target="_blank">Doc&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://us-east-1.console.aws.amazon.com/kendra/home?region=us-east-1" target="_blank">Amazon Kendra&lt;/a> : Highly accurate enterprise search service powered by machine learning&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>14.&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-in/products/kinect-dk/" target="_blank">Kinect DK:&lt;/a> Build computer vision and speech models using a developer kit with advanced AI sensors&lt;/td>
+&lt;td>Vertex AI Data Labeling: Data labeling by humans &lt;a href="https://cloud.google.com/data-labeling/docs/" target="_blank">Doc&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://us-east-1.console.aws.amazon.com/lexv2/home?region=us-east-1" target="_blank">Amazon Lex&lt;/a> : Build Voice and Text Chatbots&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>15.&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-in/products/cognitive-services/conversational-language-understanding/" target="_blank">Language Understanding:&lt;/a> Teach your apps to understand commands from your users&lt;/td>
+&lt;td>Vertex AI Edge Manager: Deploy monitor edge inferences &lt;a href="https://https://cloud.google.com/vertex-ai/docs/" target="_blank">Doc&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://us-east-1.console.aws.amazon.com/lookoutequipment/home?region=us-east-1" target="_blank">Amazon Lookout for Equipment&lt;/a> : Detect abnormal equipment behavior by analyzing sensor data&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>16.&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-in/products/genomics/" target="_blank">Microsoft Genomics:&lt;/a> Power genome sequencing and research insights&lt;/td>
+&lt;td>Vertex AI Feature Store: Managed ML feature repository &lt;a href="https://cloud.google.com/vertex-ai/docs/featurestore" target="_blank">Link&lt;/a> &lt;a href="https://cloud.google.com/vertex-ai/docs/featurestore/overview" target="_blank">Doc&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://us-east-1.console.aws.amazon.com/lookoutmetrics/home?region=us-east-1" target="_blank">Amazon Lookout for Metrics&lt;/a> : Accurately detect anomalies in your business metrics and quickly understand why&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>17.&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-in/products/cognitive-services/personalizer/" target="_blank">Personaliser:&lt;/a> An AI service that delivers a personalised user experience&lt;/td>
+&lt;td>Vertex AI Matching Engine: Vector similarity searches &lt;a href="https://cloud.google.com/vertex-ai/docs/matching-engine" target="_blank">Link&lt;/a> &lt;a href="https://cloud.google.com/vertex-ai/docs/matching-engine" target="_blank">Doc&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://us-east-1.console.aws.amazon.com/lookoutvision/home?region=us-east-1" target="_blank">Amazon Lookout for Vision&lt;/a> : Identify defects using computer vision to automate quality inspection.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>18.&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-in/services/project-bonsai/" target="_blank">Project Bonsai:&lt;/a> Create intelligent industrial control systems using simulations&lt;/td>
+&lt;td>Vertex AI Model Monitoring: Monitor models for skew/drift &lt;a href="https://cloud.google.com/vertex-ai/docs/model-monitoring" target="_blank">Link&lt;/a> &lt;a href="https://cloud.google.com/vertex-ai/docs/model-monitoring/overview" target="_blank">Doc&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://us-east-1.console.aws.amazon.com/monitron/home?region=us-east-1" target="_blank">Amazon Monitron&lt;/a> : End-to-end system for equipment monitoring&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>19.&lt;/td>
+&lt;td>&lt;a href="https://docs.microsoft.com/en-in/azure/cognitive-services/QnAMaker/Overview/overview" target="_blank">QnA Maker:&lt;/a> Distill information into conversational, easy-to-navigate answers&lt;/td>
+&lt;td>Vertex AI Pipelines: Hosted ML workflows &lt;a href="https://cloud.google.com/ai-platform/pipelines/" target="_blank">Link&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://us-east-1.console.aws.amazon.com/omics/home?region=us-east-1" target="_blank">Amazon Omics&lt;/a> : Transform omics data into insights.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>20.&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-in/products/cognitive-services/speaker-recognition/" target="_blank">Speaker Recognition:&lt;/a> A Speech service feature that verifies and identifies speakers&lt;/td>
+&lt;td>Vertex AI Predictions: Autoscaled model serving &lt;a href="https://cloud.google.com/ai-platform/prediction/docs/overview" target="_blank">Doc&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://us-east-1.console.aws.amazon.com/panorama/home?region=us-east-1" target="_blank">AWS Panorama&lt;/a> : Enabling computer vision applications at the edge&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>21.&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-in/products/cognitive-services/speech-to-text/" target="_blank">Speech to Text:&lt;/a> A Speech service feature that accurately converts spoken audio to text&lt;/td>
+&lt;td>Vertex AI Tensorboard: Managed TensorBoard for ML-experiment Visualization &lt;a href="https://cloud.google.com/vertex-ai/docs/experiments" target="_blank">Link&lt;/a> &lt;a href="https://cloud.google.com/vertex-ai/docs/experiments/tensorboard-overview" target="_blank">Doc&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://us-east-1.console.aws.amazon.com/personalize/home?region=us-east-1" target="_blank">Amazon Personalize&lt;/a> : Amazon Personalize helps you easily add real-time recommendations to your apps&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>22.&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-in/products/cognitive-services/speech-translation/" target="_blank">Speech Translation:&lt;/a> Easily integrate real-time speech translation to your app&lt;/td>
+&lt;td>Vertex AI Training: Distributed AI training &lt;a href="https://cloud.google.com/ai-platform/training/docs/overview" target="_blank">Doc&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://us-east-1.console.aws.amazon.com/polly/home?region=us-east-1" target="_blank">Amazon Polly&lt;/a> : Turn Text into Lifelike Speech&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>23.&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-in/products/cognitive-services/language-service/" target="_blank">Cognitive Service for Language:&lt;/a> Add natural language capabilities with a single API call&lt;/td>
+&lt;td>Vertex AI Vizier: black-box hyperparameter tuning &lt;a href="https://cloud.google.com/vertex-ai/docs/vizier/overview" target="_blank">Link&lt;/a> &lt;a href="https://cloud.google.com/vertex-ai/docs/vizier" target="_blank">Doc&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://us-east-1.console.aws.amazon.com/rekognition/home?region=us-east-1" target="_blank">Amazon Rekognition&lt;/a> : Search and Analyze Images&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>24.&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-in/services/cognitive-services/text-to-speech/" target="_blank">Text to Speech:&lt;/a> A Speech service feature that converts text to lifelike speech&lt;/td>
+&lt;td>Vertex AI Workbench:Jupyter-based environment for Data Science &lt;a href="https://cloud.google.com/vertex-ai-workbench" target="_blank">Link&lt;/a> &lt;a href="https://cloud.google.com/vertex-ai/docs/workbench" target="_blank">Doc&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://us-east-1.console.aws.amazon.com/sagemaker/home?region=us-east-1" target="_blank">Amazon SageMaker&lt;/a> : Build, Train, and Deploy Machine Learning Models&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>25.&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-in/services/cognitive-services/translator/" target="_blank">Translator:&lt;/a> Easily conduct machine translation with a simple REST API call&lt;/td>
+&lt;td>Vertex Explainable AI: Understand ML model predictions &lt;a href="https://cloud.google.com/vertex-ai/docs/explainable-ai/overview" target="_blank">Link&lt;/a> &lt;a href="https://cloud.google.com/vertex-ai/docs/explainable-ai" target="_blank">Doc&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://us-east-1.console.aws.amazon.com/textract/home?region=us-east-1" target="_blank">Amazon Textract&lt;/a> : Easily extract text and data from virtually any document&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>26.&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-in/products/metrics-advisor/" target="_blank">Azure Metrics Advisor:&lt;/a> An AI service that monitors metrics and diagnoses issues&lt;/td>
+&lt;td>Vertex ML Metadata: Artifact, lineage, and execution tracking &lt;a href="https://cloud.google.com/vertex-ai/docs/ml-metadata" target="_blank">Link&lt;/a> &lt;a href="https://cloud.google.com/vertex-ai/docs/ml-metadata/introduction" target="_blank">Doc&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://us-east-1.console.aws.amazon.com/transcribe/home?region=us-east-1" target="_blank">Amazon Transcribe&lt;/a> : Powerful Speech Recognition&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>27.&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-in/products/bot-services/health-bot/" target="_blank">Health Bot:&lt;/a> A managed service purpose-built for development of virtual healthcare assistants&lt;/td>
+&lt;td>Vision Product Search: Visual search for products &lt;a href="https://cloud.google.com/vision/product-search/docs/" target="_blank">Doc&lt;/a>&lt;/td>
+&lt;td>&lt;a href="https://us-east-1.console.aws.amazon.com/translate/home?region=us-east-1" target="_blank">Amazon Translate&lt;/a> : Powerful Neural Machine Translation&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>28.&lt;/td>
+&lt;td>&lt;a href="https://aka.ms/ScalerHomepage" target="_blank">Azure Applied AI Services:&lt;/a> Specialised services that enable organisations to accelerate time to value in applying AI to solve common scenarios&lt;/td>
+&lt;td>&lt;/td>
+&lt;td>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>29.&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-in/products/cognitive-services/openai-service/" target="_blank">Azure OpenAI Service:&lt;/a> Apply advanced coding and language models to a variety of use cases&lt;/td>
+&lt;td>&lt;/td>
+&lt;td>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>30.&lt;/td>
+&lt;td>&lt;a href="https://azure.microsoft.com/en-in/products/cognitive-services/vision-services/" target="_blank">Azure Cognitive Services for Vision:&lt;/a> Unlock insights from image and video content with AI&lt;/td>
+&lt;td>&lt;/td>
+&lt;td>&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;p>&lt;strong>Author&lt;/strong>&lt;br>
+Dr Hari Thapliyaal&lt;br>
+dasarpai.com&lt;br>
+linkedin.com/in/harithapliyal&lt;/p></description></item><item><title>AWS SageMaker Jumpstart Models</title><link>https://dasarpai.github.io/dsblog/aws-sagemaker-jumpstart-models/</link><pubDate>Tue, 18 Jul 2023 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/aws-sagemaker-jumpstart-models/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6076-AWS-SageMaker-Jumpstart-Models_hu_eda640ffd96c8eb4.jpg 330w,
+/images/dspost/dsp6076-AWS-SageMaker-Jumpstart-Models_hu_49328155e6d394ba.jpg 660w,
+/images/dspost/dsp6076-AWS-SageMaker-Jumpstart-Models_hu_9ef908964e11a816.jpg 1024w,
+/images/dspost/dsp6076-AWS-SageMaker-Jumpstart-Models_hu_f8fc3b9a391b4835.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6076-AWS-SageMaker-Jumpstart-Models_hu_f8fc3b9a391b4835.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6076-AWS-SageMaker-Jumpstart-Models_hu_49328155e6d394ba.jpg"
+alt="AWS SageMaker Jumpstart Models"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">AWS SageMaker Jumpstart Models
+&lt;div id="aws-sagemaker-jumpstart-models" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#aws-sagemaker-jumpstart-models" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>As of 17-Jul-23, AWS Sagemaker has 463 models in its Model Zoo. They call these models as Jumstart Models. What are the capabilities of these models, who are the developer of these models, where these models are hosted in given in the table below.&lt;/p></description></item><item><title>Model Garden of VertexAI</title><link>https://dasarpai.github.io/dsblog/model-garden-of-vertexai/</link><pubDate>Wed, 21 Jun 2023 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/model-garden-of-vertexai/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6065-Model-Garden-of-VertexAI_hu_23d38c4062aab8d6.jpg 330w,
+/images/dspost/dsp6065-Model-Garden-of-VertexAI_hu_fcf2c9d69a998e6a.jpg 660w,
+/images/dspost/dsp6065-Model-Garden-of-VertexAI_hu_3a254c457443cca2.jpg 1024w,
+/images/dspost/dsp6065-Model-Garden-of-VertexAI_hu_a8ac589bf1b5dd43.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6065-Model-Garden-of-VertexAI_hu_a8ac589bf1b5dd43.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6065-Model-Garden-of-VertexAI_hu_fcf2c9d69a998e6a.jpg"
+alt="All Resources to Learn Data Science"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Model Garden of VertexAI:
+&lt;div id="model-garden-of-vertexai" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#model-garden-of-vertexai" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">Unlocking the Power of Google&amp;rsquo;s VertexAI: Exploring the World of Pre-Built Models for AI Tasks
+&lt;div id="unlocking-the-power-of-googles-vertexai-exploring-the-world-of-pre-built-models-for-ai-tasks" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#unlocking-the-power-of-googles-vertexai-exploring-the-world-of-pre-built-models-for-ai-tasks" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;h2 class="relative group">Introduction:
+&lt;div id="introduction" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#introduction" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>Artificial Intelligence (AI) has transformed numerous industries, from healthcare and finance to e-commerce, logistic, eduction and entertainment. But the complexity of developing machine learning models often poses a challenge. As the demand for AI-powered solutions continues to rise, data scientists seek efficient ways to leverage pre-trained models or build custom models to address specific tasks. In this regard, Google&amp;rsquo;s VertexAI emerges as a robust platform that offers an extensive selection of pre-built models for a wide range of AI tasks. VertexAI platform has revolutionized the landscape by seamlessly leveraging LLM (Large Language Models) and Prompt Engineering techniques to perform complex machine learning tasks effortlessly. With VertexAI, data scientists can harness the power of state-of-the-art language models, such as LLM, to accelerate their ML development process. Additionally, the innovative concept of Prompt Engineering enables users to effectively communicate with the models, guiding them to deliver precise and accurate results. From computer vision and natural language processing to speech processing and structured tabular data analysis, Vertex AI&amp;rsquo;s repertoire includes over 100 models catering to diverse application domains. This article explores how Vertex AI, through its integration of LLM and Prompt Engineering, empowers users to effortlessly tackle intricate machine learning tasks across diverse domains, revolutionizing the AI development experience.&lt;/p></description></item><item><title>A Comprehensive Guide to 210+ AWS Services</title><link>https://dasarpai.github.io/dsblog/aws-cloud-service-catalog/</link><pubDate>Tue, 06 Jun 2023 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/aws-cloud-service-catalog/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6063-AWS-Cloud-Service-Catalog_hu_b5f152949d4ec536.jpg 330w,
+/images/dspost/dsp6063-AWS-Cloud-Service-Catalog_hu_6065d3b3a6558507.jpg 660w,
+/images/dspost/dsp6063-AWS-Cloud-Service-Catalog_hu_5908997f53550295.jpg 1024w,
+/images/dspost/dsp6063-AWS-Cloud-Service-Catalog_hu_543e1a02b09f48c8.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6063-AWS-Cloud-Service-Catalog_hu_543e1a02b09f48c8.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6063-AWS-Cloud-Service-Catalog_hu_6065d3b3a6558507.jpg"
+alt="AWS Cloud Service Catalog"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">A Comprehensive Guide to 210+ AWS Services
+&lt;div id="a-comprehensive-guide-to-210-aws-services" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#a-comprehensive-guide-to-210-aws-services" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>&lt;strong>Exploring 210+ Cloud Services and Their Purposes&lt;/strong>&lt;br>
+All these services are availalbe at &lt;a href="https://us-east-1.console.aws.amazon.com/console/services?region=us-east-1" target="_blank">Link&lt;/a>&lt;/p>
+&lt;h2 class="relative group">Introduction
+&lt;div id="introduction" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#introduction" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>Amazon Web Services (AWS) is a suite of cloud computing services that runs on the same infrastructure that Amazon uses for its e-commerce website. AWS offers a broad set of global compute, storage, database, AI, analytics, application, and deployment services that help organizations move faster, lower IT costs, and scale applications.&lt;/p></description></item><item><title>Unlocking the Power of Azure- Exploring 300+ Cloud Services and Their Purposes</title><link>https://dasarpai.github.io/dsblog/azure-cloud-service-catalog/</link><pubDate>Tue, 06 Jun 2023 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/azure-cloud-service-catalog/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6062-Azure-Cloud-Service-Catalog_hu_cedfac65e5101686.jpg 330w,
+/images/dspost/dsp6062-Azure-Cloud-Service-Catalog_hu_d7509ecf53d3963d.jpg 660w,
+/images/dspost/dsp6062-Azure-Cloud-Service-Catalog_hu_56f5c5f96bbed39.jpg 1024w,
+/images/dspost/dsp6062-Azure-Cloud-Service-Catalog_hu_1598c1fbc585215b.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6062-Azure-Cloud-Service-Catalog_hu_1598c1fbc585215b.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6062-Azure-Cloud-Service-Catalog_hu_d7509ecf53d3963d.jpg"
+alt="Azure Cloud Service Catalog:"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Unlocking the Power of Azure
+&lt;div id="unlocking-the-power-of-azure" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#unlocking-the-power-of-azure" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>&lt;strong>Exploring 300+ Cloud Services and Their Purposes&lt;/strong>&lt;br>
+All these services are availalbe at &lt;a href="https://azure.microsoft.com/en-in/products/" target="_blank">Link:&lt;/a>&lt;/p>
+&lt;h2 class="relative group">Introduction
+&lt;div id="introduction" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#introduction" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>Embracing the cloud has become an integral part of modern businesses, and Microsoft Azure stands out as a leading player in the realm of cloud computing. With a staggering portfolio of over 300+ cloud services, Azure offers a rich and diverse ecosystem to meet the ever-evolving needs of organizations across the globe. However, navigating through this extensive array of services can be a daunting task, as it is often challenging to grasp the purpose and potential of each offering. In this comprehensive guide, we aim to unravel the mysteries of Azure and shed light on the vast landscape of its cloud services. Join me on a journey of discovery as we explore, demystify, and showcase the range of Azure&amp;rsquo;s offerings, empowering you to make informed decisions and harness the full power of the Azure.&lt;/p></description></item><item><title>Google Cloud Service Catalog - A Comprehensive Overview of 250+ Google Cloud Services</title><link>https://dasarpai.github.io/dsblog/google-cloud-service-catalog/</link><pubDate>Mon, 05 Jun 2023 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/google-cloud-service-catalog/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6061-Google-Cloud-Service-Catalog_hu_a1367664b306fe81.jpg 330w,
+/images/dspost/dsp6061-Google-Cloud-Service-Catalog_hu_222a4d6e2b9b0b80.jpg 660w,
+/images/dspost/dsp6061-Google-Cloud-Service-Catalog_hu_50d5ff3ad23ce4e3.jpg 1024w,
+/images/dspost/dsp6061-Google-Cloud-Service-Catalog_hu_615ec5372b6ade07.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6061-Google-Cloud-Service-Catalog_hu_615ec5372b6ade07.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6061-Google-Cloud-Service-Catalog_hu_222a4d6e2b9b0b80.jpg"
+alt="Google Cloud Service Catalog"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Google Cloud Service Catalog
+&lt;div id="google-cloud-service-catalog" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#google-cloud-service-catalog" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;p>&lt;strong>A Comprehensive Overview of 250+ Google Cloud Services&lt;/strong>&lt;br>
+All these services are availalbe at &lt;a href="https://cloud.google.com" target="_blank">Link&lt;/a>&lt;/p>
+&lt;h2 class="relative group">Introduction
+&lt;div id="introduction" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#introduction" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>In the ever-evolving landscape of cloud computing, Google Cloud entered recently compare to AWS and Azure. But it stands out as a prominent player, offering a vast array of services and solutions to empower businesses and developers. With over 250+ services available, navigating the expansive Google Cloud ecosystem can be a daunting task. However, understanding these services and their functionalities is crucial for harnessing the full potential of the platform and provide the right technical solution of any business problem. In this comprehensive guide, I will take you through the diverse landscape of Google Cloud services, shedding light on their purposes. Whether you are a seasoned cloud professional or new to the Google Cloud environment, this article aims to demystify the complexity and provide you with valuable insights into the extensive toolkit Google Cloud has to offer. You can bookmark this page for future reference.&lt;/p></description></item></channel></rss>

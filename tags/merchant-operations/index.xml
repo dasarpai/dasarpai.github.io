@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Merchant Operations on dasarpAI</title><link>https://dasarpai.github.io/tags/merchant-operations/</link><description>Recent content in Merchant Operations on dasarpAI</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>hari@dasarpai.com (Dr. Hari Thapliyaal)</managingEditor><webMaster>hari@dasarpai.com (Dr. Hari Thapliyaal)</webMaster><copyright>© 2027 Dr. Hari Thapliyaal</copyright><lastBuildDate>Thu, 02 Jul 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://dasarpai.github.io/tags/merchant-operations/index.xml" rel="self" type="application/rss+xml"/><item><title>Payment Reconciliation</title><link>https://dasarpai.github.io/finblog/payment-reconciliation/</link><pubDate>Thu, 02 Jul 2026 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/finblog/payment-reconciliation/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/finblog/8508-Payment-Reconciliation_hu_5f5784a4ad766b9e.jpg 330w,
+/images/finblog/8508-Payment-Reconciliation_hu_65610e6eeb51e461.jpg 660w,
+/images/finblog/8508-Payment-Reconciliation_hu_5dd2ab1c00e308c.jpg 1024w,
+/images/finblog/8508-Payment-Reconciliation_hu_79d428e58d14db18.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/finblog/8508-Payment-Reconciliation_hu_79d428e58d14db18.jpg"
+src="https://dasarpai.github.io/images/finblog/8508-Payment-Reconciliation_hu_65610e6eeb51e461.jpg"
+alt="Payment Reconciliation"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;p>&lt;strong>Part 5 of the &lt;em>Complete Guide to Reconciliation Systems in BFSI&lt;/em>&lt;/strong>&lt;/p>
+&lt;p>A customer buys a USD 120 jacket from an online merchant. The checkout page says “payment successful.” The customer&amp;rsquo;s banking application shows a debit. The merchant order system marks the order paid. Yet the merchant&amp;rsquo;s bank account receives no USD 120 credit that day.&lt;/p>
+&lt;p>Nothing in that description proves money is missing.&lt;/p></description></item></channel></rss>

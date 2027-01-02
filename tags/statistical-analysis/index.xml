@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Statistical Analysis on dasarpAI</title><link>https://dasarpai.github.io/tags/statistical-analysis/</link><description>Recent content in Statistical Analysis on dasarpAI</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>hari@dasarpai.com (Dr. Hari Thapliyaal)</managingEditor><webMaster>hari@dasarpai.com (Dr. Hari Thapliyaal)</webMaster><copyright>© 2027 Dr. Hari Thapliyaal</copyright><lastBuildDate>Mon, 21 Aug 2023 00:00:00 +0000</lastBuildDate><atom:link href="https://dasarpai.github.io/tags/statistical-analysis/index.xml" rel="self" type="application/rss+xml"/><item><title>Machine Learning Metrics</title><link>https://dasarpai.github.io/dsblog/machine-learning-metrics/</link><pubDate>Mon, 21 Aug 2023 00:00:00 +0000</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/machine-learning-metrics/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6092-Machine-Learning-Metrics_hu_83b70ace325d45de.jpg 330w,
+/images/dspost/dsp6092-Machine-Learning-Metrics_hu_e0bd300bf9014f99.jpg 660w,
+/images/dspost/dsp6092-Machine-Learning-Metrics_hu_f566cf6978fb7289.jpg 1024w,
+/images/dspost/dsp6092-Machine-Learning-Metrics_hu_987e594c3473c57d.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6092-Machine-Learning-Metrics_hu_987e594c3473c57d.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6092-Machine-Learning-Metrics_hu_e0bd300bf9014f99.jpg"
+alt="Comprehensive Glossary of LLM"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Machine Learning Metrics
+&lt;div id="machine-learning-metrics" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#machine-learning-metrics" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">Introduction
+&lt;div id="introduction" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#introduction" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>In Machine Learning projects whether classical machine learning, deep learning, computer vision, speech processing, NLP, or any other ML project we keep building different models with different datasets. But how to know that for a particular problem model X is the best one? For that, we need to evaluate these models against certain metrics. What metrics we pick, depends upon the problem statement, data imbalance, type of data, etc. In this article, we will explore an exhaustive list of ML Metrics.&lt;/p></description></item><item><title>Timeseries Interview Questions</title><link>https://dasarpai.github.io/dsblog/timeseries-interview-questions/</link><pubDate>Sun, 08 Jan 2023 15:50:00 +0530</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/timeseries-interview-questions/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6023-Timeseries-Interview-Questions_hu_acdddbb9846ebc47.jpg 330w,
+/images/dspost/dsp6023-Timeseries-Interview-Questions_hu_578299702494ccb2.jpg 660w,
+/images/dspost/dsp6023-Timeseries-Interview-Questions_hu_15d13be993e9cc8a.jpg 1024w,
+/images/dspost/dsp6023-Timeseries-Interview-Questions_hu_ebfabbbf8f05e41.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6023-Timeseries-Interview-Questions_hu_ebfabbbf8f05e41.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6023-Timeseries-Interview-Questions_hu_578299702494ccb2.jpg"
+alt="Timeseries Interview Questions"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Timeseries Interview Questions
+&lt;div id="timeseries-interview-questions" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#timeseries-interview-questions" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;h2 class="relative group">What are the characterstics of time series data?
+&lt;div id="what-are-the-characterstics-of-time-series-data" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#what-are-the-characterstics-of-time-series-data" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>Time series data is a series of data points collected over time. Some characteristics of time series data include:&lt;/p></description></item><item><title>Linear Regression Interview Questions</title><link>https://dasarpai.github.io/dsblog/linear-regression-interview-questions/</link><pubDate>Sat, 07 Jan 2023 15:50:00 +0530</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/linear-regression-interview-questions/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6022-Linear-Regression-Interview-Questions_hu_c1e09157d1855c45.jpg 330w,
+/images/dspost/dsp6022-Linear-Regression-Interview-Questions_hu_ffd746316875ddcf.jpg 660w,
+/images/dspost/dsp6022-Linear-Regression-Interview-Questions_hu_2b68023c054b096b.jpg 1024w,
+/images/dspost/dsp6022-Linear-Regression-Interview-Questions_hu_143686f7618d882d.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6022-Linear-Regression-Interview-Questions_hu_143686f7618d882d.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6022-Linear-Regression-Interview-Questions_hu_ffd746316875ddcf.jpg"
+alt="Prompt Engineering for GPT4"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Linear Regression Interview Questions and Answers
+&lt;div id="linear-regression-interview-questions-and-answers" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#linear-regression-interview-questions-and-answers" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;blockquote>
+&lt;p>In this question-answer article, I will try that the start of every answer from example rather than theory (some unavoidable variation may be possible). I firmly believe if examples are clear, human mind is smart enough in generlization and creating theories.&lt;/p></description></item><item><title>Statistics Interview Question for Data Scientist</title><link>https://dasarpai.github.io/dsblog/statistics-interview-question-for-data-scientist/</link><pubDate>Fri, 06 Jan 2023 15:50:00 +0530</pubDate><author>hari@dasarpai.com (Dr. Hari Thapliyaal)</author><guid>https://dasarpai.github.io/dsblog/statistics-interview-question-for-data-scientist/</guid><description>&lt;p>
+&lt;figure>
+&lt;img
+class="my-0 rounded-md"
+loading="lazy"
+srcset="
+/images/dspost/dsp6025-Statistics-Interview-Question-for-Data-Scientist_hu_1ec0e6d9ae9adc53.jpg 330w,
+/images/dspost/dsp6025-Statistics-Interview-Question-for-Data-Scientist_hu_fa6f1c71d22f3e9d.jpg 660w,
+/images/dspost/dsp6025-Statistics-Interview-Question-for-Data-Scientist_hu_df770f6101ed8eef.jpg 1024w,
+/images/dspost/dsp6025-Statistics-Interview-Question-for-Data-Scientist_hu_158bfc1d99e73eca.jpg 2x"
+data-zoom-src="https://dasarpai.github.io/images/dspost/dsp6025-Statistics-Interview-Question-for-Data-Scientist_hu_158bfc1d99e73eca.jpg"
+src="https://dasarpai.github.io/images/dspost/dsp6025-Statistics-Interview-Question-for-Data-Scientist_hu_fa6f1c71d22f3e9d.jpg"
+alt="Statistics Interview Question for Data Scientist"
+/>
+&lt;/figure>
+&lt;/p>
+&lt;h1 class="relative group">Statistics Interview Question for Data Scientist
+&lt;div id="statistics-interview-question-for-data-scientist" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+style="text-decoration-line: none !important;" href="#statistics-interview-question-for-data-scientist" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h1>
+&lt;blockquote>
+&lt;p>In this question-answer blog, I will try to answer that every question starts with an example rather than a theory or definition (some unavoidable variation may be possible). I firmly believe if examples are clear, then a human mind is smart enough in generalizing, creating theories and definitions.&lt;/p></description></item></channel></rss>
